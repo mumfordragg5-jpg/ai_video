@@ -1,0 +1,24 @@
+# Python & OS
+__pycache__/
+*.py[cod]
+*.tmp
+.DS_Store
+Thumbs.db
+.venv/
+venv/
+
+# Local heavyweight tools & downloaded models (auto-installed via setup_env.ps1)
+.tools/node_modules/
+.tools/kokoro_models/
+
+# Reproducible intermediate build artifacts (keep final out/*.mp4 and out/cover_*.jpg in repo!)
+episodes/*/build_segs/
+episodes/*/rendered_plates/
+episodes/*/audio/
+demos/*/build/
+
+# Secrets & local env overrides
+.env
+.env.local
+*.key
+cookies/
