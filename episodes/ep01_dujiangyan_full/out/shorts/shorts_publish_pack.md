@@ -4,7 +4,7 @@
 
 ---
 
-## Short #1：火烧水激劈开玉垒山（`54.83s` · `5.44 MB` · QC PASS）
+## Short #1：火烧水激劈开玉垒山（`49.73s` · `11.81 MB` · `-14.0 LUFS` · QC PASS）
 - **视频文件**：[short01_fire_and_ice_rock.mp4](file:///D:/work_file/ai_video/ai_video/episodes/ep01_dujiangyan_full/out/shorts/short01_fire_and_ice_rock.mp4)
 - **外挂字幕**：[short01_fire_and_ice_rock.srt](file:///D:/work_file/ai_video/ai_video/episodes/ep01_dujiangyan_full/out/shorts/short01_fire_and_ice_rock.srt)
 - **抽帧质检条**：[qc_short01_fire_and_ice_rock_strip.jpg](file:///D:/work_file/ai_video/ai_video/episodes/ep01_dujiangyan_full/out/shorts/qc_short01_fire_and_ice_rock_strip.jpg)
@@ -15,15 +15,15 @@
   ```text
   In 256 BC—1,000 years before gunpowder—Chinese engineer Li Bing carved a 20-meter-wide, 40-meter-deep channel through solid bedrock using only pine bonfires and freezing glacier water.
 
-  Watch the full 18-minute engineering breakdown of Dujiangyan on Bronze & Jade!
+  Watch the full 16-minute engineering breakdown of Dujiangyan on Bronze & Jade!
 
   #AncientEngineering #Dujiangyan #HistoryOfEngineering #ChinaHistory #Shorts
   ```
-- **置顶评论**：`8 years of burning bedrock all night and hurling glacier water at dawn—no explosives needed. Full 18-minute breakdown is linked above!`
+- **置顶评论**：`8 years of burning bedrock all night and hurling glacier water at dawn—no explosives needed. Full 16-minute breakdown is linked above!`
 
 ---
 
-## Short #2：河底埋“卧铁”反偷工减料（`54.86s` · `4.46 MB` · QC PASS）
+## Short #2：河底埋“卧铁”反偷工减料（`49.97s` · `9.10 MB` · `-14.0 LUFS` · QC PASS）
 - **视频文件**：[short02_buried_iron_bars.mp4](file:///D:/work_file/ai_video/ai_video/episodes/ep01_dujiangyan_full/out/shorts/short02_buried_iron_bars.mp4)
 - **外挂字幕**：[short02_buried_iron_bars.srt](file:///D:/work_file/ai_video/ai_video/episodes/ep01_dujiangyan_full/out/shorts/short02_buried_iron_bars.srt)
 - **抽帧质检条**：[qc_short02_buried_iron_bars_strip.jpg](file:///D:/work_file/ai_video/ai_video/episodes/ep01_dujiangyan_full/out/shorts/qc_short02_buried_iron_bars_strip.jpg)
@@ -34,15 +34,15 @@
   ```text
   Most ancient canals silted up and collapsed over time. Dujiangyan kept operating for 2,280 years because engineers buried heavy iron bars (Wotie) beneath the riverbed: keep dredging until your shovel hits iron. No bar exposed, no approval.
 
-  Watch the full 18-minute engineering breakdown on Bronze & Jade!
+  Watch the full 16-minute engineering breakdown on Bronze & Jade!
 
   #AncientEngineering #Dujiangyan #EngineeringGenius #HistoryFacts #Shorts
   ```
-- **置顶评论**：`Would modern infrastructure last 2,000 years if contractors had to hit buried iron bars to pass inspection? Full 18-minute episode on the channel!`
+- **置顶评论**：`Would modern infrastructure last 2,000 years if contractors had to hit buried iron bars to pass inspection? Full 16-minute episode on the channel!`
 
 ---
 
-## Short #3：2008 年 8.0 级汶川大地震考验（`57.71s` · `4.31 MB` · 待随正片同步重跑响度与修订标题）
+## Short #3：2008 年 8.0 级汶川大地震考验（`52.63s` · `10.19 MB` · `-14.0 LUFS` · QC PASS）
 - **视频文件**：[short03_2008_earthquake.mp4](file:///D:/work_file/ai_video/ai_video/episodes/ep01_dujiangyan_full/out/shorts/short03_2008_earthquake.mp4)
 - **外挂字幕**：[short03_2008_earthquake.srt](file:///D:/work_file/ai_video/ai_video/episodes/ep01_dujiangyan_full/out/shorts/short03_2008_earthquake.srt)
 - **抽帧质检条**：[qc_short03_2008_earthquake_strip.jpg](file:///D:/work_file/ai_video/ai_video/episodes/ep01_dujiangyan_full/out/shorts/qc_short03_2008_earthquake_strip.jpg)
@@ -53,11 +53,11 @@
   ```text
   On May 12, 2008, the Magnitude 8.0 Wenchuan earthquake struck just 21 km (13 miles) from Dujiangyan. Modern concrete towers collapsed—yet the core headworks of this 2,280-year-old damless irrigation system stayed standing, with only minor cracks on Yuzui quickly repaired.
 
-  Watch the full 18-minute physics breakdown on Bronze & Jade!
+  Watch the full 16-minute physics breakdown on Bronze & Jade!
 
   #Dujiangyan #AncientEngineering #EarthquakeEngineering #ChinaHistory #Shorts
   ```
-- **置顶评论**：`No tall rigid dam holding back a mountain of water = nothing catastrophic to burst. Watch the full 18-minute breakdown linked on the channel!`
+- **置顶评论**：`No tall rigid dam holding back a mountain of water = nothing catastrophic to burst. Watch the full 16-minute breakdown linked on the channel!`
 
 ---
 

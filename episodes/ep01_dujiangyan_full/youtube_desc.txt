@@ -6,12 +6,12 @@ In this full engineering breakdown, we unpack every physical mechanism behind th
 
 ⏱️ CHAPTERS:
 00:00 - The 2,280-Year-Old Machine Without a Dam
-02:00 - Why Every Rigid Dam on the Min River Failed
-04:23 - Yuzui: Bamboo Cages & Self-Sorting Fluid Physics
-07:13 - Feishayan: The Gravity Safety Valve & 3D Flow Demo
-09:25 - Baopingkou: Carving Solid Rock With Fire & Ice Water
-12:12 - Suixiu & Wotie: The Buried Iron Bars That Outlived Empires
-14:57 - The Empire Granary & The 2008 Magnitude 8.0 Earthquake Test
+01:49 - Why Every Rigid Dam on the Min River Failed
+03:59 - Yuzui: Bamboo Cages & Self-Sorting Fluid Physics
+06:34 - Feishayan: The Gravity Safety Valve & 3D Flow Demo
+08:34 - Baopingkou: Carving Solid Rock With Fire & Ice Water
+11:06 - Suixiu & Wotie: The Buried Iron Bars That Outlived Empires
+13:36 - The Empire Granary & The 2008 Magnitude 8.0 Earthquake Test
 
 📚 PRIMARY SOURCES & ENGINEERING REFERENCES:
 • Chang Qu (Jin Dynasty), Huayang Guozhi (Records of Huayang)

@@ -13,9 +13,16 @@ const { spawn } = require('node:child_process');
 const { once } = require('node:events');
 const { chromium } = require('playwright-core');
 
+const REPO_ROOT = path.resolve(__dirname, '..');
+const epDir = path.resolve(process.argv[2] || path.join(REPO_ROOT, 'episodes', 'ep01_dujiangyan_pilot'));
+const outMp4 = process.argv[3] || path.join(epDir, 'build_segs', '04_05_yuzui_continuous.mp4');
+const sb = JSON.parse(fs.readFileSync(path.join(epDir, 'storyboard.json'), 'utf8').replace(/^\uFEFF/, ''));
+
 const W = 1280;
 const H = 720;
-const FPS = 30;
+const OUT_W = Number(sb.width || 1280);
+const OUT_H = Number(sb.height || 720);
+const FPS = Number(sb.fps || 30);
 
 function findBrowser() {
   const candidates = [
@@ -29,11 +36,6 @@ function findBrowser() {
   }
   return undefined;
 }
-
-const REPO_ROOT = path.resolve(__dirname, '..');
-const epDir = path.resolve(process.argv[2] || path.join(REPO_ROOT, 'episodes', 'ep01_dujiangyan_pilot'));
-const outMp4 = process.argv[3] || path.join(epDir, 'build_segs', '04_05_yuzui_continuous.mp4');
-const sb = JSON.parse(fs.readFileSync(path.join(epDir, 'storyboard.json'), 'utf8'));
 
 const s05Idx = sb.shots.findIndex(
   (s) => s.id === 's05_diagram_yuzui' || (s.custom_anim_script && s.custom_anim_script.includes('render_yuzui_anim'))
@@ -53,11 +55,13 @@ const bgUri = `data:image/jpeg;base64,${fs.readFileSync(bgPath).toString('base64
 
 const html = `<!doctype html><html><head><meta charset="utf-8"><style>
 html, body { margin: 0; padding: 0; overflow: hidden; background: #F8F5EC; }
-canvas { display: block; width: ${W}px; height: ${H}px; }
+canvas { display: block; width: ${OUT_W}px; height: ${OUT_H}px; }
 </style></head><body>
-<canvas id="c" width="${W}" height="${H}"></canvas>
+<canvas id="c" width="${OUT_W}" height="${OUT_H}"></canvas>
 <script>
 const W = ${W}, H = ${H};
+const OUT_W = ${OUT_W}, OUT_H = ${OUT_H};
+const SCALE_X = OUT_W / W, SCALE_Y = OUT_H / H;
 const T_SPLIT = ${tSplit.toFixed(4)};
 const T_FLOOD = ${tFlood.toFixed(4)};
 const TOTAL = ${totalDur.toFixed(4)};
@@ -253,7 +257,9 @@ window.initAnim = async () => {
     const panX = -28 * smoothstep(T_SPLIT, TOTAL, t);
     const panY = -12 * smoothstep(T_SPLIT, TOTAL, t);
 
-    ctx.clearRect(0, 0, W, H);
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    ctx.clearRect(0, 0, OUT_W, OUT_H);
+    ctx.setTransform(SCALE_X, 0, 0, SCALE_Y, 0, 0);
     ctx.save();
     ctx.translate(W / 2 + panX, H / 2 + panY);
     ctx.scale(zoom, zoom);
@@ -400,7 +406,7 @@ window.initAnim = async () => {
       });
     }
 
-    return ctx.getImageData(0, 0, W, H).data;
+    return ctx.getImageData(0, 0, OUT_W, OUT_H).data;
   };
 };
 </script>
@@ -410,7 +416,7 @@ const ff = spawn(
   'ffmpeg',
   [
     '-v', 'error', '-y',
-    '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', `${W}x${H}`, '-r', String(FPS), '-i', 'pipe:0',
+    '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', `${OUT_W}x${OUT_H}`, '-r', String(FPS), '-i', 'pipe:0',
     '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-preset', 'medium', '-crf', '18',
     '-movflags', '+faststart',
     outMp4,
@@ -442,7 +448,7 @@ const srv = http.createServer((req, res) => {
     req.on('data', (c) => { n += c.length; });
     req.pipe(ff.stdin, { end: false });
     req.on('end', () => {
-      if (n !== W * H * 4) {
+      if (n !== OUT_W * OUT_H * 4) {
         bad = true;
         res.statusCode = 400;
       } else if (++got % 90 === 0 || got === totalFrames) {
@@ -464,7 +470,7 @@ const srv = http.createServer((req, res) => {
   await once(srv, 'listening');
   const exe = findBrowser();
   browser = await chromium.launch({ ...(exe ? { executablePath: exe } : {}), headless: true });
-  const page = await browser.newPage({ viewport: { width: W, height: H } });
+  const page = await browser.newPage({ viewport: { width: OUT_W, height: OUT_H } });
   page.on('pageerror', (e) => { console.error(e); bad = true; });
   await page.goto('http://127.0.0.1:' + srv.address().port, { waitUntil: 'load' });
   await page.evaluate(async () => { await window.initAnim(); });

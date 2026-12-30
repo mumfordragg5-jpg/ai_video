@@ -1,27 +1,29 @@
 # 成片交付与发布报告 · Bronze & Jade EP01 Full
 
-> **篇目主题**：《The 2,280-Year-Old Machine That Still Feeds 10 Million People — Without a Dam》（都江堰完整深度版 · 7 章节 152 镜）  
-> **频道定位**：Bronze & Jade（英文古代历史、古代生存与古代工程纪录片）  
-> **交付日期**：2026-12-30 ｜ **最终质检结论**：✅ **双成片 + 双封面 + 字幕零遮挡全项 PASS**
+> **篇目主题**：《The 2,280-Year-Old Machine That Still Feeds 10 Million People — Without a Dam》（都江堰完整深度版 v2.0 · 7 章节 152 镜 · 原生 1080p）  
+> **频道定位**：Bronze & Jade（`@BronzeAndJade` · 英文古代历史、古代生存与古代工程纪录片）  
+> **交付日期**：2026-12-30 ｜ **最终质检结论**：✅ **v2.0 全项 PASS（原生 1080p + Ken Burns + `-14.1 LUFS` + 222/222 字幕坐标零重叠 + 3 条 `-14.0 LUFS` Shorts）**
 
 ---
 
-## 一、成片技术指标与交付物
+## 一、成片技术指标与交付物（v2.0 正式首发版）
 
 | 项目 | 交付规格 / 实测数值 |
 |---|---|
-| **带硬字幕终版成片（主推发布）** | [final_dujiangyan_full_subtitled.mp4](file:///D:/work_file/ai_video/ai_video/episodes/ep01_dujiangyan_full/out/final_dujiangyan_full_subtitled.mp4)（**81.81 MB**） |
-| **纯净无字幕母版成片** | [final_dujiangyan_full.mp4](file:///D:/work_file/ai_video/ai_video/episodes/ep01_dujiangyan_full/out/final_dujiangyan_full.mp4)（**75.41 MB**） |
-| **独立外挂字幕文件** | [final_dujiangyan_full.srt](file:///D:/work_file/ai_video/ai_video/episodes/ep01_dujiangyan_full/out/final_dujiangyan_full.srt)（223 条字幕块，覆盖 152/152 镜，单行 ≤ 48 字符，双行上限） |
-| **视频画面规格** | `1280×720`（16:9 HD）、`30 fps`、`H.264 (High)`、总帧数 **32,067 帧** |
-| **精确成片时长** | **17:49**（`1068.87s`） |
-| **音频母带规格** | `AAC 44.1 kHz 2ch`；本地 CosyVoice3-0.5B 真人声纹克隆旁白 + 低频环境声效与电影感母带混音；音画同步误差 **`sync_diff = 0.006s`** |
+| **无字幕原生 1080p 母版（YouTube 主推：配外挂 SRT 支持多语翻译）** | [final_dujiangyan_full.mp4](file:///D:/work_file/ai_video/ai_video/episodes/ep01_dujiangyan_full/out/final_dujiangyan_full.mp4)（**308.35 MB**，`2,458 kbps`） |
+| **带硬字幕原生 1080p 成片（常驻字幕 / 备选发布）** | [final_dujiangyan_full_subtitled.mp4](file:///D:/work_file/ai_video/ai_video/episodes/ep01_dujiangyan_full/out/final_dujiangyan_full_subtitled.mp4)（**321.10 MB**，`2,568 kbps`） |
+| **独立外挂字幕文件** | [final_dujiangyan_full.srt](file:///D:/work_file/ai_video/ai_video/episodes/ep01_dujiangyan_full/out/final_dujiangyan_full.srt)（222 条字幕块，覆盖 152/152 镜，单行 ≤ 48 字符，双行上限） |
+| **视频画面规格** | **原生 `1920×1080`**（16:9 Full HD）、`30 fps`、`H.264 (High)`、总帧数 **29,179 帧**；纯画面 `scene` 全部启用交替 1.5× 超采样 Ken Burns 运镜 + 章节 0.25s 淡入 |
+| **精确成片时长与语速** | **16:13**（`972.60s`，较 v1 收紧 96 秒，语速 `1.08×` / `~136 WPM` 紧凑纪录片节奏） |
+| **音频母带与响度实测** | `AAC 44.1 kHz 2ch 192 kbps`；CosyVoice3 真人声纹 + 章节渐变低频氛围 Pad（`7.5%` + 50% 侧链闪避）+ 两遍式 EBU R128 标准化：**实测 `I = -14.1 LUFS`、`LRA = 4.3 LU`、`Peak = -1.2 dBFS`**（PASS）；`sync_diff = 0.031s` |
 | **第 1 帧亮场校验** | `Frame 1 mean_luma = 69.8`（首帧即满幅震撼标题卡，零黑屏、零延迟淡入） |
+| **字幕防遮挡数学校验** | `06_qc_check.py --ass` 逐条校验 **`222/222` 条字幕坐标（`PlayResY=1080`）：`0 overlaps`，最小 UI 净空 `+6px`** |
 | **双规格高清封面** | 16:9 YouTube 封面：[cover_16x9.jpg](file:///D:/work_file/ai_video/ai_video/episodes/ep01_dujiangyan_full/out/cover_16x9.jpg)（`1280×720`, 295 KB）<br>3:4 竖版安全区封面：[cover_3x4.jpg](file:///D:/work_file/ai_video/ai_video/episodes/ep01_dujiangyan_full/out/cover_3x4.jpg)（`1080×1440`, 268 KB） |
+| **3 条 9:16 竖版引流 Shorts（全部 `-14.0 LUFS` + 连续氛围底噪）** | [short01_fire_and_ice_rock.mp4](file:///D:/work_file/ai_video/ai_video/episodes/ep01_dujiangyan_full/out/shorts/short01_fire_and_ice_rock.mp4)（49.73s）· [short02_buried_iron_bars.mp4](file:///D:/work_file/ai_video/ai_video/episodes/ep01_dujiangyan_full/out/shorts/short02_buried_iron_bars.mp4)（49.97s）· [short03_2008_earthquake.mp4](file:///D:/work_file/ai_video/ai_video/episodes/ep01_dujiangyan_full/out/shorts/short03_2008_earthquake.mp4)（52.63s）· [宣发包](file:///D:/work_file/ai_video/ai_video/episodes/ep01_dujiangyan_full/out/shorts/shorts_publish_pack.md) |
 | **时间轴快照与分镜资产** | [storyboard_cosyvoice.json](file:///D:/work_file/ai_video/ai_video/episodes/ep01_dujiangyan_full/storyboard_cosyvoice.json) · [script_plan.json](file:///D:/work_file/ai_video/ai_video/episodes/ep01_dujiangyan_full/script_plan.json)（8 母图 + 152 镜，2,210 词） |
-| **宣发与切片配套文档** | [youtube_desc.txt](file:///D:/work_file/ai_video/ai_video/episodes/ep01_dujiangyan_full/youtube_desc.txt)（精确校准 7 章时间戳）· [shorts_hooks.md](file:///D:/work_file/ai_video/ai_video/episodes/ep01_dujiangyan_full/shorts_hooks.md)（3 条 Shorts 爆款切片脚本） |
+| **宣发与切片配套文档** | [youtube_desc.txt](file:///D:/work_file/ai_video/ai_video/episodes/ep01_dujiangyan_full/youtube_desc.txt)（已按 v2.0 16:13 精确校准 7 章时间戳）· [shorts_hooks.md](file:///D:/work_file/ai_video/ai_video/episodes/ep01_dujiangyan_full/shorts_hooks.md) |
 | **全片 12 格抽帧质检表** | [qc_final_dujiangyan_full_subtitled_contact_sheet.jpg](file:///D:/work_file/ai_video/ai_video/episodes/ep01_dujiangyan_full/out/qc_final_dujiangyan_full_subtitled_contact_sheet.jpg) |
-| **综合质检结论** | ✅ **PASS**（净版 & 字幕版双双通过 `06_qc_check.py` 自动化校验 + 人工逐帧抽检零瑕疵） |
+| **综合质检结论** | ✅ **v2.0 全部自动门禁（响度 / 音画同步 / 首帧亮度 / ASS 222条坐标）+ 人工抽帧复检 PASS** |
 
 ---
 
@@ -52,12 +54,9 @@
    - 接入 Three.js 3D 飞沙堰高水位自动溢流片段，将抽象的古代水力学具象为“无需闸门与电力的重力安全阀”。
 4. **布局感知避让字幕系统（`pipeline/07_subtitles.py`）**：
    - 全片 152 镜自动拆分为 223 条英文硬字幕（单行 ≤ 48 字符、最多 2 行），并按镜头叠层自动切换 `Default` / `AboveFooter` / `AboveStats` 三档高度；
-   - 抽帧质检中发现 `s115_six_word_maxim` 的双行数据卡片边缘略微靠近字幕后，第一时间将 `AboveStats` 上抬至 `MarginV=146`（1080p 等比 `MarginV=219`）并重烧复检，经 12 格联系表及 `s115` 1:1 原像素局部复检确认无重叠，同时后续已在 `06_qc_check.py --ass` 接入全量 `223/223` 字幕坐标数学碰撞校验。
-5. **一手史料与现代工程数据双校验**：
-   - 全文史实锚定晋代常璩《华阳国志》、汉代司马迁《史记·河渠书》、UNESCO 世界遗产官方档案（青城山与都江堰灌溉系统）及 2008 年汶川 8.0 级地震后水利基础设施评估报告（震中距都江堰仅约 21 km / 13 miles，三大主体工程整体稳固、鱼嘴局部裂缝迅速修复，今仍灌溉超 53 万公顷良田、惠及超 1,000 万人）。
-
-> [!IMPORTANT]
-> **v2.0 质量复盘待办（发片前必做）**：本首版成片混音实测响度为 `-21.5 LUFS`（低于 YouTube `-14 LUFS` 标准），且旁白/数据卡中 `s004`、`s144`、`s145` 及 Short #3 顶栏存在 3 处偏绝对化表述。管线现已全面升级至 [PRODUCTION_STANDARDS.md](file:///D:/work_file/ai_video/ai_video/docs/PRODUCTION_STANDARDS.md)（新增两遍式 `-14 LUFS`、增量配音缓存、Ken Burns 运镜与 `06_qc_check.py` 响度+坐标门禁），待 Bronze & Jade 独立 YouTube 账号注册完毕、正式上传前执行一次增量修订重跑即可达到满分发布态。
+   - 抽帧质检与 `06_qc_check.py --ass` 实测覆盖全部 `222/222` 条 1080p 原生矢量字幕，`0 overlaps`（最小 UI 净空 `+6px`），同时结合 12 格全片联系表人工抽检确认清晰锐利。
+5. **一手史料与现代工程数据双校验（v2.0 已清零绝对化夸大）**：
+   - 全文史实锚定晋代常璩《华阳国志》、汉代司马迁《史记·河渠书》、UNESCO 世界遗产官方档案及 2008 年汶川 8.0 级地震后水利评估报告；已修正 `s004`、`s144`、`s145` 数据卡（`STANDING CORE HEADWORKS / RAPID POST-QUAKE REPAIR`）及 Short #3 标题，通过 `validate_plan.py` 反绝对化校验零告警。
 
 ---
 
@@ -71,22 +70,22 @@
   ```
 - **简介与精确校准章节时间戳**：已写入 [youtube_desc.txt](file:///D:/work_file/ai_video/ai_video/episodes/ep01_dujiangyan_full/youtube_desc.txt)（支持 `--descf` 直传，YouTube 自动渲染章节进度条）：
   - `00:00` - The 2,280-Year-Old Machine Without a Dam
-  - `02:00` - Why Every Rigid Dam on the Min River Failed
-  - `04:23` - Yuzui: Bamboo Cages & Self-Sorting Fluid Physics
-  - `07:13` - Feishayan: The Gravity Safety Valve & 3D Flow Demo
-  - `09:25` - Baopingkou: Carving Solid Rock With Fire & Ice Water
-  - `12:12` - Suixiu & Wotie: The Buried Iron Bars That Outlived Empires
-  - `14:57` - The Empire Granary & The 2008 Magnitude 8.0 Earthquake Test
+  - `01:49` - Why Every Rigid Dam on the Min River Failed
+  - `03:59` - Yuzui: Bamboo Cages & Self-Sorting Fluid Physics
+  - `06:34` - Feishayan: The Gravity Safety Valve & 3D Flow Demo
+  - `08:34` - Baopingkou: Carving Solid Rock With Fire & Ice Water
+  - `11:06` - Suixiu & Wotie: The Buried Iron Bars That Outlived Empires
+  - `13:36` - The Empire Granary & The 2008 Magnitude 8.0 Earthquake Test
 - **推荐标签（Tags）**：
   ```text
   Ancient Engineering,Dujiangyan,History of Engineering,China History,Fluid Dynamics,Li Bing,Ancient Technology,Hydraulic Engineering,Documentary,Bronze and Jade
   ```
-- **YouTube `sau` 一键上传/定时排期命令模板**（使用本地代理 `127.0.0.1:7897`；专属别名 **`BronzeAndJade`**，**严禁误用科技频道 `FrontierTechExplainer`**）：
+- **YouTube `sau` 一键上传/定时排期命令模板**（使用本地代理 `127.0.0.1:7897`；专属别名 **`BronzeAndJade`**，推荐优先上传无字幕原生 1080p `final_dujiangyan_full.mp4` + 后台挂 `final_dujiangyan_full.srt`，如需硬字幕则改传 `final_dujiangyan_full_subtitled.mp4`）：
   ```powershell
   cd D:\work_doc\CapCutDemo\YouTubeVideo\social-auto-upload
   sau youtube upload-video `
     --account BronzeAndJade `
-    --file "D:\work_file\ai_video\ai_video\episodes\ep01_dujiangyan_full\out\final_dujiangyan_full_subtitled_1080p_upload.mp4" `
+    --file "D:\work_file\ai_video\ai_video\episodes\ep01_dujiangyan_full\out\final_dujiangyan_full.mp4" `
     --thumbnail "D:\work_file\ai_video\ai_video\episodes\ep01_dujiangyan_full\out\cover_16x9.jpg" `
     --title "The 2,280-Year-Old Machine That Still Feeds 10 Million People — Without a Dam" `
     --descf "D:\work_file\ai_video\ai_video\episodes\ep01_dujiangyan_full\youtube_desc.txt" `

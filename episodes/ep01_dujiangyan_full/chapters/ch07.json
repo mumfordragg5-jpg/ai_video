@@ -146,7 +146,7 @@
     "image_file": "frames/s144_gravity_never_breaks.jpg",
     "image_prompt": "Keep the exact solid bedrock gorge of Baopingkou from image 1 in radiant afternoon light, showing calm clear teal water gliding steadily through the deep natural stone throat toward the sunlit plains. Empty scene with no characters.",
     "pad_after_sec": 0.35,
-    "narration": "Anchored to bedrock, the low earth-and-stone levee flexed with tremors and never stopped flowing."
+    "narration": "Anchored to bedrock, the low earth-and-stone levee flexed with tremors and held its ground."
   },
   {
     "id": "s145_disaster_lifeline",
@@ -159,8 +159,8 @@
       "sub": "13 MILES FROM MAGNITUDE 8.0 EPICENTER",
       "items": [
         { "num": "21 km", "label": "FROM EPICENTER" },
-        { "num": "INTACT", "label": "ALL 3 CORE WORKS" },
-        { "num": "0 MIN", "label": "FLOW DOWNTIME" }
+        { "num": "STANDING", "label": "CORE HEADWORKS" },
+        { "num": "RAPID", "label": "POST-QUAKE REPAIR" }
       ]
     },
     "narration": "During disaster relief, that two-thousand-year-old lifeline kept water and crops alive across Sichuan.",

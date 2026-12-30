@@ -18,9 +18,10 @@ episodes/*/rendered_plates/
 episodes/*/audio/
 demos/*/build/
 
-# Reproducible >100MB upscaled upload masters (exceeds GitHub 100MB limit) & Shorts temp overlays
+# Reproducible >100MB full-length 1080p masters (exceeds GitHub 100MB limit; keep pilot & <50MB Shorts) & Shorts temp overlays
 episodes/*/out/*_1080p_upload.mp4
 episodes/*/out/*_1440p_upload.mp4
+episodes/ep01_dujiangyan_full/out/final_dujiangyan_full*.mp4
 episodes/*/out/shorts/_overlays/
 episodes/*/out/shorts/*.ass
 

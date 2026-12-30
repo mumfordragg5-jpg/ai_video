@@ -61,17 +61,26 @@ def main():
         print(f"Loaded {ch_path.name}: {len(ch_shots)} shots")
         all_shots.extend(ch_shots)
 
+    # Tighten non-finale tail silences to v2.0 standard (0.22s; opening 0.30s; finale 1.10s)
+    for idx, s in enumerate(all_shots):
+        if idx == 0:
+            s["pad_after_sec"] = 0.30
+        elif idx == len(all_shots) - 1:
+            s["pad_after_sec"] = 1.10
+        else:
+            s["pad_after_sec"] = min(float(s.get("pad_after_sec", 0.22)), 0.22)
+
     plan = {
         "episode_id": "ep01_dujiangyan_full",
         "channel": "BRONZE & JADE",
-        "title": "The 2,200-Year-Old Machine That Still Feeds 10 Million People — Without a Dam",
+        "title": "The 2,280-Year-Old Machine That Still Feeds 10 Million People — Without a Dam",
         "fps": 30,
-        "width": 1280,
-        "height": 720,
+        "width": 1920,
+        "height": 1080,
         "voice": "cosyvoice:Fun-CosyVoice3-0.5B",
         "kokoro_voice": "am_michael",
         "kokoro_speed": 1.12,
-        "cosyvoice_speed": 1.0,
+        "cosyvoice_speed": 1.08,
         "lead_in_sec": 0.25,
         "cover": {
             "year_text": "256 BC",

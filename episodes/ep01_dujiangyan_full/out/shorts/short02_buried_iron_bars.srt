@@ -1,72 +1,72 @@
 1
-00:00:00,040 --> 00:00:02,761
+00:00:00,040 --> 00:00:02,552
 Other empires built
 one-time monuments.
 
 2
-00:00:02,761 --> 00:00:06,478
+00:00:02,552 --> 00:00:05,984
 Dujiangyan turned annual
 maintenance into sacred law.
 
 3
-00:00:06,688 --> 00:00:08,109
+00:00:06,074 --> 00:00:07,391
 Every late autumn,
 
 4
-00:00:08,109 --> 00:00:10,740
+00:00:07,391 --> 00:00:09,830
 crews dropped
 wooden macha tripods
 
 5
-00:00:10,740 --> 00:00:13,679
+00:00:09,830 --> 00:00:12,553
 across the Inner
 River to drain it dry.
 
 6
-00:00:13,889 --> 00:00:16,723
+00:00:12,643 --> 00:00:15,265
 Digging freezing
 mud is brutal work.
 
 7
-00:00:16,723 --> 00:00:20,342
+00:00:15,265 --> 00:00:18,612
 How do you stop crews
 from quitting too shallow?
 
 8
-00:00:20,552 --> 00:00:24,934
+00:00:18,702 --> 00:00:22,752
 Their fix was genius:
 bury permanent depth markers—
 
 9
-00:00:24,934 --> 00:00:28,635
+00:00:22,752 --> 00:00:26,173
 later cast as heavy
 iron bars called wotie.
 
 10
-00:00:28,845 --> 00:00:34,561
+00:00:26,263 --> 00:00:31,552
 The rule was foolproof: keep
 digging until shovels hit iron.
 
 11
-00:00:34,561 --> 00:00:37,348
+00:00:31,552 --> 00:00:34,132
 No bar exposed, no approval.
 
 12
-00:00:37,558 --> 00:00:42,431
+00:00:34,222 --> 00:00:38,727
 Erwang Temple carved the entire
 manual in six characters:
 
 13
-00:00:42,431 --> 00:00:45,768
+00:00:38,727 --> 00:00:41,813
 deeply dredge shoals,
 keep weirs low.
 
 14
-00:00:46,028 --> 00:00:50,738
+00:00:41,903 --> 00:00:46,269
 Deep channels pull sixty
 percent of spring water.
 
 15
-00:00:50,738 --> 00:00:54,690
+00:00:46,269 --> 00:00:49,932
 Low Feishayan lets
 summer floods escape.
