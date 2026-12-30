@@ -55,6 +55,7 @@ function renderSceneStatsHtml(shot, imgUri, w, h) {
     .map((it) => `<div class="pill-card"><span class="num">${esc(it.num)}</span><span class="lbl">${esc(it.label)}</span></div>`)
     .join('');
 
+  const s = (px) => Math.round(px * (h / 720));
   return `<!DOCTYPE html><html><head><meta charset="utf-8"><style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -70,27 +71,27 @@ function renderSceneStatsHtml(shot, imgUri, w, h) {
       background: linear-gradient(180deg, rgba(16,22,28,0.18) 0%, rgba(16,22,28,0.0) 45%, rgba(12,17,22,0.82) 100%);
     }
     .loc-badge {
-      position: absolute; top: 34px; left: 36px;
+      position: absolute; top: ${s(34)}px; left: ${s(36)}px;
       background: rgba(30, 35, 42, 0.86);
-      border-left: 6px solid #D97736;
-      padding: 12px 22px 13px 18px; border-radius: 8px;
-      box-shadow: 0 6px 20px rgba(0,0,0,0.34);
+      border-left: ${s(6)}px solid #D97736;
+      padding: ${s(12)}px ${s(22)}px ${s(13)}px ${s(18)}px; border-radius: ${s(8)}px;
+      box-shadow: 0 ${s(6)}px ${s(20)}px rgba(0,0,0,0.34);
     }
-    .loc-top { font-size: 30px; font-weight: 800; color: #FFFFFF; letter-spacing: 1px; line-height: 1.1; }
-    .loc-sub { margin-top: 4px; font-size: 15px; font-weight: 600; color: #E2C58B; letter-spacing: 1.8px; }
+    .loc-top { font-size: ${s(30)}px; font-weight: 800; color: #FFFFFF; letter-spacing: ${s(1)}px; line-height: 1.1; }
+    .loc-sub { margin-top: ${s(4)}px; font-size: ${s(15)}px; font-weight: 600; color: #E2C58B; letter-spacing: ${(1.8 * h / 720).toFixed(1)}px; }
     .bottom-bar {
-      position: absolute; left: 52px; right: 52px; bottom: 34px;
-      display: grid; grid-template-columns: repeat(${cols}, 1fr); gap: 20px;
+      position: absolute; left: ${s(52)}px; right: ${s(52)}px; bottom: ${s(34)}px;
+      display: grid; grid-template-columns: repeat(${cols}, 1fr); gap: ${s(20)}px;
     }
     .pill-card {
       background: rgba(24, 30, 38, 0.88);
-      border: 2px solid rgba(232, 190, 110, 0.85);
-      border-radius: 12px; padding: 14px 20px;
-      display: flex; align-items: baseline; justify-content: center; gap: 12px;
-      box-shadow: 0 10px 24px rgba(0,0,0,0.42);
+      border: ${Math.max(2, s(2))}px solid rgba(232, 190, 110, 0.85);
+      border-radius: ${s(12)}px; padding: ${s(14)}px ${s(20)}px;
+      display: flex; align-items: baseline; justify-content: center; gap: ${s(12)}px;
+      box-shadow: 0 ${s(10)}px ${s(24)}px rgba(0,0,0,0.42);
     }
-    .num { font-size: 36px; font-weight: 900; color: #7CE0D3; line-height: 1; }
-    .lbl { font-size: 16px; font-weight: 800; color: #F5EFE2; letter-spacing: 1.5px; }
+    .num { font-size: ${s(36)}px; font-weight: 900; color: #7CE0D3; line-height: 1; }
+    .lbl { font-size: ${s(16)}px; font-weight: 800; color: #F5EFE2; letter-spacing: ${(1.5 * h / 720).toFixed(1)}px; }
   </style></head><body>
     <img class="bg" src="${imgUri}" />
     <div class="scrim"></div>
@@ -103,6 +104,7 @@ function renderSceneStatsHtml(shot, imgUri, w, h) {
 }
 
 function renderSceneHtml(shot, imgUri, w, h) {
+  const s = (px) => Math.round(px * (h / 720));
   let overlayHtml = '';
 
   if (shot.title_overlay) {
@@ -121,7 +123,7 @@ function renderSceneHtml(shot, imgUri, w, h) {
     const b = shot.badge;
     const accent = b.accent || '#D97736';
     overlayHtml += `
-      <div class="loc-badge" style="border-left: 6px solid ${accent};">
+      <div class="loc-badge" style="border-left: ${s(6)}px solid ${accent};">
         <div class="loc-top">${esc(b.top)}</div>
         <div class="loc-sub">${esc(b.sub)}</div>
       </div>
@@ -152,49 +154,49 @@ function renderSceneHtml(shot, imgUri, w, h) {
       background: linear-gradient(180deg, rgba(12,18,26,0.72) 0%, rgba(12,18,26,0.28) 44%, rgba(12,18,26,0.0) 75%);
     }
     .hero-wrap {
-      position: absolute; top: 38px; left: 0; right: 0;
+      position: absolute; top: ${s(38)}px; left: 0; right: 0;
       display: flex; flex-direction: column; align-items: center; text-align: center;
     }
     .hero-kicker {
       background: rgba(20, 26, 32, 0.84);
-      border: 1.5px solid rgba(226, 185, 107, 0.78);
-      color: #F4D799; font-size: 15px; font-weight: 700;
-      letter-spacing: 3.2px; padding: 6px 18px; border-radius: 999px;
-      margin-bottom: 14px; box-shadow: 0 4px 16px rgba(0,0,0,0.4);
+      border: ${(1.5 * h / 720).toFixed(1)}px solid rgba(226, 185, 107, 0.78);
+      color: #F4D799; font-size: ${s(15)}px; font-weight: 700;
+      letter-spacing: ${(3.2 * h / 720).toFixed(1)}px; padding: ${s(6)}px ${s(18)}px; border-radius: 999px;
+      margin-bottom: ${s(14)}px; box-shadow: 0 ${s(4)}px ${s(16)}px rgba(0,0,0,0.4);
     }
     .hero-title {
-      font-size: 92px; font-weight: 900; letter-spacing: 6px; line-height: 1.0;
+      font-size: ${s(92)}px; font-weight: 900; letter-spacing: ${s(6)}px; line-height: 1.0;
       color: #FFFFFF;
-      text-shadow: 0 4px 0 #1B2632, 0 10px 28px rgba(0,0,0,0.75), 0 0 32px rgba(235, 178, 84, 0.45);
+      text-shadow: 0 ${s(4)}px 0 #1B2632, 0 ${s(10)}px ${s(28)}px rgba(0,0,0,0.75), 0 0 ${s(32)}px rgba(235, 178, 84, 0.45);
     }
     .hero-sub {
-      margin-top: 8px; font-size: 26px; font-weight: 800; letter-spacing: 5px;
-      color: #7CE0D3; text-shadow: 0 3px 14px rgba(0,0,0,0.9);
+      margin-top: ${s(8)}px; font-size: ${s(26)}px; font-weight: 800; letter-spacing: ${s(5)}px;
+      color: #7CE0D3; text-shadow: 0 ${s(3)}px ${s(14)}px rgba(0,0,0,0.9);
     }
     .loc-badge {
-      position: absolute; top: 34px; left: 36px;
+      position: absolute; top: ${s(34)}px; left: ${s(36)}px;
       background: rgba(34, 38, 44, 0.84);
-      padding: 12px 22px 13px 18px; border-radius: 8px;
-      box-shadow: 0 6px 20px rgba(0,0,0,0.32);
+      padding: ${s(12)}px ${s(22)}px ${s(13)}px ${s(18)}px; border-radius: ${s(8)}px;
+      box-shadow: 0 ${s(6)}px ${s(20)}px rgba(0,0,0,0.32);
     }
-    .loc-top { font-size: 32px; font-weight: 800; color: #FFFFFF; letter-spacing: 1px; line-height: 1.1; }
-    .loc-sub { margin-top: 4px; font-size: 16px; font-weight: 600; color: #D8DCE2; letter-spacing: 1.8px; }
+    .loc-top { font-size: ${s(32)}px; font-weight: 800; color: #FFFFFF; letter-spacing: ${s(1)}px; line-height: 1.1; }
+    .loc-sub { margin-top: ${s(4)}px; font-size: ${s(16)}px; font-weight: 600; color: #D8DCE2; letter-spacing: ${(1.8 * h / 720).toFixed(1)}px; }
     .diag-lbl {
       position: absolute; transform: translate(-50%, -50%);
       font-family: "Segoe UI", Arial, sans-serif;
-      font-weight: 800; letter-spacing: 1.4px; white-space: nowrap;
-      border: 2.5px solid #1E1E1E; border-radius: 8px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.14);
+      font-weight: 800; letter-spacing: ${(1.4 * h / 720).toFixed(1)}px; white-space: nowrap;
+      border: ${(2.5 * h / 720).toFixed(1)}px solid #1E1E1E; border-radius: ${s(8)}px;
+      box-shadow: 0 ${s(4)}px ${s(12)}px rgba(0,0,0,0.14);
     }
-    .diag-lbl.header { background: #22262C; color: #F9F5EB; font-size: 24px; padding: 8px 22px; }
-    .diag-lbl.tag_blue { background: #DCEEF8; color: #163B52; font-size: 18px; padding: 7px 15px; }
-    .diag-lbl.tag_amber { background: #F6E4C8; color: #543211; font-size: 18px; padding: 7px 15px; }
+    .diag-lbl.header { background: #22262C; color: #F9F5EB; font-size: ${s(24)}px; padding: ${s(8)}px ${s(22)}px; }
+    .diag-lbl.tag_blue { background: #DCEEF8; color: #163B52; font-size: ${s(18)}px; padding: ${s(7)}px ${s(15)}px; }
+    .diag-lbl.tag_amber { background: #F6E4C8; color: #543211; font-size: ${s(18)}px; padding: ${s(7)}px ${s(15)}px; }
     .end-footer {
-      position: absolute; bottom: 26px; left: 50%; transform: translateX(-50%);
+      position: absolute; bottom: ${s(26)}px; left: 50%; transform: translateX(-50%);
       background: rgba(24, 28, 34, 0.86);
-      border: 1.5px solid rgba(226, 185, 107, 0.7);
-      color: #F4D799; font-size: 18px; font-weight: 800;
-      letter-spacing: 3.5px; padding: 8px 26px; border-radius: 6px;
+      border: ${(1.5 * h / 720).toFixed(1)}px solid rgba(226, 185, 107, 0.7);
+      color: #F4D799; font-size: ${s(18)}px; font-weight: 800;
+      letter-spacing: ${(3.5 * h / 720).toFixed(1)}px; padding: ${s(8)}px ${s(26)}px; border-radius: ${s(6)}px;
     }
   </style></head><body>
     <img class="bg" src="${imgUri}" />
@@ -283,7 +285,7 @@ function renderCover3x4Html(imgUri, coverCfg) {
 
 async function main() {
   const epDir = path.resolve(process.argv[2] || path.join(REPO_ROOT, 'episodes', 'ep01_dujiangyan_pilot'));
-  const sb = JSON.parse(fs.readFileSync(path.join(epDir, 'storyboard.json'), 'utf8'));
+  const sb = JSON.parse(fs.readFileSync(path.join(epDir, 'storyboard.json'), 'utf8').replace(/^\uFEFF/, ''));
   const platesDir = path.join(epDir, 'rendered_plates');
   const outDir = path.join(epDir, 'out');
   fs.mkdirSync(platesDir, { recursive: true });

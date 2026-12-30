@@ -69,7 +69,7 @@ powershell -ExecutionPolicy Bypass -File .\pipeline\run_episode.ps1 `
 CosyVoice 语速可在 `script_plan.json` 中通过 `cosyvoice_speed` 单独设置，默认是 `1.0`。
 如果显存或驱动不适合半精度，可在总装命令中增加 `-CosyVoiceFP32`。
 
-> 详细 5060 Ti 工作站配置见 [SETUP_5060Ti.md](SETUP_5060Ti.md)，完整项目规划见 [PLAN.md](PLAN.md)，**端到端全流程生产 SOP（离线生图 → CosyVoice → 1080p 原生矢量字幕上传母版 → 9:16 Shorts 切片）** 见 [docs/END_TO_END_WORKFLOW.md](docs/END_TO_END_WORKFLOW.md)，基础协议速查见 [docs/PIPELINE_GUIDE.md](docs/PIPELINE_GUIDE.md)。
+> 详细 5060 Ti 工作站配置见 [SETUP_5060Ti.md](SETUP_5060Ti.md)，完整项目规划见 [PLAN.md](PLAN.md)，**硬性质量标准与避坑总纲（v2.0）** 见 [docs/PRODUCTION_STANDARDS.md](docs/PRODUCTION_STANDARDS.md)，**端到端全流程 SOP** 见 [docs/END_TO_END_WORKFLOW.md](docs/END_TO_END_WORKFLOW.md)，基础协议速查见 [docs/PIPELINE_GUIDE.md](docs/PIPELINE_GUIDE.md)。
 
 ---
 
@@ -109,6 +109,7 @@ ai_video/
 │  └─ ep01_dujiangyan_full/         # 首条 17:49 完整长片（152 镜、双封面、3 条 9:16 Shorts、完整宣发交付报告）
 └─ docs/
    ├─ competition_report.md         # YouTube 英文中国历史赛道 32 频道竞品验证报告
+   ├─ PRODUCTION_STANDARDS.md       # 硬性制作质量标准与防坑总纲（响度/史实/运镜/1080p/Shorts/账号隔离）
    ├─ END_TO_END_WORKFLOW.md        # 端到端完整制作流程 SOP（离线生图 / CosyVoice / 1080p 上传母版 / Shorts / Git 规范）
    └─ PIPELINE_GUIDE.md             # 工业化制作基础协议速查（剧本 Schema、生图一致法、避坑）
 ```

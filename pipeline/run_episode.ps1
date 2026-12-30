@@ -16,6 +16,9 @@ param(
     [string]$CosyVoiceModelDir = "",
     [string]$CosyVoicePromptWav = "",
     [switch]$CosyVoiceFP32,
+    [switch]$ForceTTS,
+    [ValidateSet("kenburns", "static")]
+    [string]$Motion = "kenburns",
     [switch]$WithSubtitles,
     [string]$SubtitledOutName = "",
     [string]$StoryboardCopy = ""
@@ -55,6 +58,9 @@ if (-not $SkipTTS) {
     if ($StoryboardCopy) {
         $ttsArgs += @("--storyboard-copy", $StoryboardCopy)
     }
+    if ($ForceTTS) {
+        $ttsArgs += "--force-tts"
+    }
     & $ProjectPython @ttsArgs
     if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 } else {
@@ -65,8 +71,8 @@ Write-Host "=== [2/$TotalSteps] Clean Studio Audio Mixing ===" -ForegroundColor 
 & $ProjectPython "$RepoRoot\pipeline\04_mix_audio.py" $EpPath
 if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
-Write-Host "=== [3/$TotalSteps] Render UI Overlays, Continuous Animations, Covers & Assemble MP4 ===" -ForegroundColor Cyan
-& $ProjectPython "$RepoRoot\pipeline\05_assemble_video.py" $EpPath --out-name $OutName
+Write-Host "=== [3/$TotalSteps] Render UI Overlays, Continuous Animations, Covers & Assemble MP4 (motion=$Motion) ===" -ForegroundColor Cyan
+& $ProjectPython "$RepoRoot\pipeline\05_assemble_video.py" $EpPath --out-name $OutName --motion $Motion
 if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
 $FinalSubtitledName = ""
@@ -88,7 +94,10 @@ if (-not $SkipQC) {
     if ($WithSubtitles) {
         $subStem = [System.IO.Path]::GetFileNameWithoutExtension($FinalSubtitledName)
         $subSheet = "qc_${subStem}_contact_sheet.jpg"
-        & $ProjectPython "$RepoRoot\pipeline\06_qc_check.py" $EpPath --video-name $FinalSubtitledName --qc-sheet-name $subSheet
+        $assFile = Join-Path $EpPath "build_segs\${OutStem}_subtitles.ass"
+        $subQcArgs = @("$RepoRoot\pipeline\06_qc_check.py", $EpPath, "--video-name", $FinalSubtitledName, "--qc-sheet-name", $subSheet)
+        if (Test-Path $assFile) { $subQcArgs += @("--ass", $assFile) }
+        & $ProjectPython @subQcArgs
         if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
     }
 }

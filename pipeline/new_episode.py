@@ -29,11 +29,12 @@ def create_episode(ep_id: str, title: str, year: str, subtitle: str):
         "channel": "BRONZE & JADE",
         "title": title,
         "fps": 30,
-        "width": 1280,
-        "height": 720,
+        "width": 1920,
+        "height": 1080,
         "voice": "kokoro:am_michael",
         "kokoro_voice": "am_michael",
         "kokoro_speed": 1.12,
+        "cosyvoice_speed": 1.08,
         "cover": {
             "year_text": year,
             "badge_text": subtitle.upper()[:16],
@@ -57,7 +58,7 @@ def create_episode(ep_id: str, title: str, year: str, subtitle: str):
                 "use_character": True,
                 "image_file": "frames/s01_hook.jpg",
                 "image_prompt": "Wide establishing scene matching m1_main_location with dramatic weather and the bamboo-hat stickman protagonist looking out over the scene.",
-                "pad_after_sec": 0.45,
+                "pad_after_sec": 0.30,
                 "title_overlay": {
                     "kicker": f"BRONZE & JADE  •  ANCIENT HISTORY  •  {year}",
                     "title": title.split(":")[0][:18].upper(),
@@ -74,7 +75,7 @@ def create_episode(ep_id: str, title: str, year: str, subtitle: str):
                 "use_character": True,
                 "image_file": "frames/s02_scene_example.jpg",
                 "image_prompt": "Same m1_main_location layout, showing the protagonist demonstrating the first key step.",
-                "pad_after_sec": 0.35,
+                "pad_after_sec": 0.22,
                 "badge": {"top": year, "sub": "NORTHERN PLAINS", "accent": "#D97736"},
                 "narration": "Keep each narration line concise so shots cut naturally every 3.5 to 5 seconds."
             },
@@ -82,7 +83,7 @@ def create_episode(ep_id: str, title: str, year: str, subtitle: str):
                 "id": "s03_stats_overlay",
                 "visual_type": "scene_stats",
                 "image_file": "frames/s02_scene_example.jpg",
-                "pad_after_sec": 0.40,
+                "pad_after_sec": 0.25,
                 "stats_overlay": {
                     "top": "KEY ENGINEERING SPECS",
                     "sub": f"{year}  •  HISTORICAL RECORD",

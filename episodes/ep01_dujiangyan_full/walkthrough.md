@@ -52,15 +52,18 @@
    - 接入 Three.js 3D 飞沙堰高水位自动溢流片段，将抽象的古代水力学具象为“无需闸门与电力的重力安全阀”。
 4. **布局感知避让字幕系统（`pipeline/07_subtitles.py`）**：
    - 全片 152 镜自动拆分为 223 条英文硬字幕（单行 ≤ 48 字符、最多 2 行），并按镜头叠层自动切换 `Default` / `AboveFooter` / `AboveStats` 三档高度；
-   - 抽帧质检中发现 `s115_six_word_maxim` 的双行数据卡片边缘略微靠近字幕后，第一时间将 `AboveStats` 上抬至 `MarginV=146` 并重烧复检，确认全片 32,067 帧字幕与所有 UI 卡片、底栏、数据标签 **零重叠**。
+   - 抽帧质检中发现 `s115_six_word_maxim` 的双行数据卡片边缘略微靠近字幕后，第一时间将 `AboveStats` 上抬至 `MarginV=146`（1080p 等比 `MarginV=219`）并重烧复检，经 12 格联系表及 `s115` 1:1 原像素局部复检确认无重叠，同时后续已在 `06_qc_check.py --ass` 接入全量 `223/223` 字幕坐标数学碰撞校验。
 5. **一手史料与现代工程数据双校验**：
-   - 全文史实锚定晋代常璩《华阳国志》、汉代司马迁《史记·河渠书》、UNESCO 世界遗产官方档案（青城山与都江堰灌溉系统）及 2008 年汶川 8.0 级地震后水利基础设施评估报告（震中距都江堰仅约 21 km / 13 miles，灌区供水零中断，今仍灌溉超 53 万公顷良田、养育超 1,000 万人）。
+   - 全文史实锚定晋代常璩《华阳国志》、汉代司马迁《史记·河渠书》、UNESCO 世界遗产官方档案（青城山与都江堰灌溉系统）及 2008 年汶川 8.0 级地震后水利基础设施评估报告（震中距都江堰仅约 21 km / 13 miles，三大主体工程整体稳固、鱼嘴局部裂缝迅速修复，今仍灌溉超 53 万公顷良田、惠及超 1,000 万人）。
+
+> [!IMPORTANT]
+> **v2.0 质量复盘待办（发片前必做）**：本首版成片混音实测响度为 `-21.5 LUFS`（低于 YouTube `-14 LUFS` 标准），且旁白/数据卡中 `s004`、`s144`、`s145` 及 Short #3 顶栏存在 3 处偏绝对化表述。管线现已全面升级至 [PRODUCTION_STANDARDS.md](file:///D:/work_file/ai_video/ai_video/docs/PRODUCTION_STANDARDS.md)（新增两遍式 `-14 LUFS`、增量配音缓存、Ken Burns 运镜与 `06_qc_check.py` 响度+坐标门禁），待 Bronze & Jade 独立 YouTube 账号注册完毕、正式上传前执行一次增量修订重跑即可达到满分发布态。
 
 ---
 
 ## 四、多平台一键发布文案（全套宣发包）
 
-### A 套：YouTube 出海主频道包（主发平台 · `FrontierTechExplainer` / Bronze & Jade）
+### A 套：YouTube 出海主频道包（主发平台 · Bronze & Jade 独立频道，账号待注册）
 
 - **主标题（80 字符，严控 < 100 字符）**：
   ```text
@@ -78,19 +81,19 @@
   ```text
   Ancient Engineering,Dujiangyan,History of Engineering,China History,Fluid Dynamics,Li Bing,Ancient Technology,Hydraulic Engineering,Documentary,Bronze and Jade
   ```
-- **YouTube `sau` 一键上传/定时排期命令模板**（使用本地代理 `127.0.0.1:7897`）：
+- **YouTube `sau` 一键上传/定时排期命令模板**（使用本地代理 `127.0.0.1:7897`；请替换为 Bronze & Jade 注册后的独立账号别名，**严禁误用科技频道 `FrontierTechExplainer`**）：
   ```powershell
   cd D:\work_doc\CapCutDemo\YouTubeVideo\social-auto-upload
   sau youtube upload-video `
-    --account FrontierTechExplainer `
-    --file "D:\work_file\ai_video\ai_video\episodes\ep01_dujiangyan_full\out\final_dujiangyan_full_subtitled.mp4" `
+    --account <BRONZE_JADE_ACCOUNT> `
+    --file "D:\work_file\ai_video\ai_video\episodes\ep01_dujiangyan_full\out\final_dujiangyan_full_subtitled_1080p_upload.mp4" `
     --thumbnail "D:\work_file\ai_video\ai_video\episodes\ep01_dujiangyan_full\out\cover_16x9.jpg" `
     --title "The 2,280-Year-Old Machine That Still Feeds 10 Million People — Without a Dam" `
     --descf "D:\work_file\ai_video\ai_video\episodes\ep01_dujiangyan_full\youtube_desc.txt" `
     --tags "Ancient Engineering,Dujiangyan,History of Engineering,China History,Fluid Dynamics,Li Bing,Ancient Technology,Documentary" `
     --visibility public
   ```
-- **配套 3 条 Shorts 引流切片钩子**：详见 [shorts_hooks.md](file:///D:/work_file/ai_video/ai_video/episodes/ep01_dujiangyan_full/shorts_hooks.md)（火烧水激劈山 / 河底卧铁防偷工减料 / 2008 年 8.0 级地震零停机）。
+- **配套 3 条 Shorts 引流切片钩子**：详见 [shorts_hooks.md](file:///D:/work_file/ai_video/ai_video/episodes/ep01_dujiangyan_full/shorts_hooks.md)（火烧水激劈山 / 河底卧铁防偷工减料 / 2008 年 8.0 级地震考验）。
 
 ---
 
@@ -101,12 +104,12 @@
 
 #### 1. 快手（`ks` · 严格遵循「【大标题】+ 痛点悬念 + 硬核要点 + 严格 ≤ 3 标签」）
 ```text
-【2280年没修一座大坝，都江堰凭什么顶住8.0级大地震？】古代巴比伦和罗马的宏大运河早已淤塞消亡，为什么公元前256年李冰修建的都江堰至今仍在灌溉53万公顷良田、养活上千万人？17分钟硬核工程拆解：① 柔性竹笼卵石（竹笼杩槎）泄压抗震；② 鱼嘴弯道环流实现四六分水、二八排沙；③ 飞沙堰零电力离心自动泄洪；④ 火烧水激8年劈开玉垒山；⑤ 河底埋“卧铁”+岁修六字诀防止千秋偷工减料。这才是真正的顶级流体力学！ #都江堰 #古代工程 #硬核科普
+【2280年没修一座大坝，都江堰凭什么顶住8.0级大地震？】绝大多数古代大型水利工程早已淤塞荒废，为什么公元前256年李冰修建的都江堰至今仍在灌溉53万公顷良田、惠及上千万人？17分钟硬核工程拆解：① 柔性竹笼卵石（竹笼杩槎）泄压抗震；② 鱼嘴弯道环流实现四六分水、二八排沙；③ 飞沙堰零电力离心自动泄洪；④ 火烧水激8年劈开玉垒山；⑤ 河底埋“卧铁”+岁修六字诀防止千秋偷工减料。这才是真正的顶级流体力学！ #都江堰 #古代工程 #硬核科普
 ```
 
 #### 2. 微信视频号 / B站 / 抖音
 - **硬核爆款标题**：`不修大坝反而运行2280年？硬核拆解都江堰的流体物理与抗震奇迹！`
-- **黄金开场白（Hook）**：公元前 256 年，没有火药，没有钢筋混凝土，李冰只靠竹笼、卵石和河道弯道物理，在岷江造出一台至今仍在供水、连 2008 年 8.0 级大地震都没震停的“无坝水力机器”。
+- **黄金开场白（Hook）**：公元前 256 年，没有火药，没有钢筋混凝土，李冰只靠竹笼、卵石和河道弯道物理，在岷江造出一台至今仍在运转、连 2008 年 8.0 级大地震主体工程都稳稳扛住的“无坝水力机器”。
 - **核心看点要点**：
   - 为什么刚性高坝在泥沙汹涌的岷江必然崩溃，而“柔克刚”的竹笼卵石能自动贴合河床？
   - 鱼嘴如何利用弯道二次环流，枯水期自动六成入内江、洪水期自动六成排外江，并甩出 80% 泥沙？
@@ -120,7 +123,7 @@
 
 ### C 套：小红书 / 知乎 / 微信公众号（图文深度备用资产包）
 
-- **极客吸睛专栏标题**：`同样是两千年前的水利奇迹，为什么罗马输水道和巴比伦运河都死了，只有都江堰活到了今天？`
+- **极客吸睛专栏标题**：`绝大多数古代大型水利工程都淤塞荒废了，为什么两千多年前的都江堰能一直用到今天？`
 - **核心干货速记卡（适合截屏收藏）**：
   - **卡片 1｜无坝引水哲学**：不截断江水，而是用鱼嘴顺势分流，从根源避开“死坝必淤、高坝必溃”的工程宿命。
   - **卡片 2｜弯道排沙黑科技**：表层清水转向凹岸（内江），底层泥沙砾石受环流推向凸岸（外江）——零电机实现“四六分水、二八排沙”。

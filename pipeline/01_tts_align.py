@@ -12,6 +12,7 @@ Supports:
   - CosyVoice cross-lingual English narration from a local reference WAV
 """
 import argparse
+import hashlib
 import json
 import os
 import socket
@@ -288,42 +289,63 @@ def build_episode_narration(
     cosyvoice_prompt_wav: str | None = None,
     cosyvoice_fp32: bool = False,
     storyboard_copy: str | None = None,
+    force_tts: bool = False,
 ):
     plan_path = ep_dir / "script_plan.json"
-    plan = json.loads(plan_path.read_text(encoding="utf-8"))
+    plan = json.loads(plan_path.read_text(encoding="utf-8-sig"))
 
     audio_dir = ep_dir / "audio" / "lines"
     audio_dir.mkdir(parents=True, exist_ok=True)
+    cache_path = audio_dir / "tts_cache.json"
+    tts_cache: dict = {}
+    if not force_tts and cache_path.exists():
+        try:
+            tts_cache = json.loads(cache_path.read_text(encoding="utf-8-sig"))
+        except Exception:
+            tts_cache = {}
 
     voice = plan.get("kokoro_voice", "am_michael")
     fps = int(plan.get("fps", 30))
     target_sr = 44100
 
+    synthesizer = None
     if tts_backend == "kokoro":
         speed = float(plan.get("kokoro_speed", 1.12))
-        synthesizer = KokoroSynthesizer(voice=voice, speed=speed)
         voice_label = f"kokoro:{voice}"
+        cache_scope = f"kokoro|{voice}|{speed:.3f}"
     elif tts_backend == "cosyvoice":
-        speed = float(plan.get("cosyvoice_speed", 1.0))
+        # Default 1.08x raises CosyVoice3 from ~123 WPM into the ~135-145 WPM documentary sweet spot
+        speed = float(plan.get("cosyvoice_speed", 1.08))
         root, model_dir, prompt_wav = resolve_cosyvoice_config(
             cosyvoice_root,
             cosyvoice_model_dir,
             cosyvoice_prompt_wav,
         )
-        synthesizer = CosyVoiceSynthesizer(
-            root=root,
-            model_dir=model_dir,
-            prompt_wav=prompt_wav,
-            speed=speed,
-            fp16=not cosyvoice_fp32,
-        )
         voice_label = f"cosyvoice:{model_dir.name}"
+        cache_scope = f"cosyvoice|{model_dir.name}|{prompt_wav.name}|{speed:.3f}"
     else:
         raise ValueError(f"Unsupported TTS backend: {tts_backend}")
+
+    def ensure_synthesizer():
+        nonlocal synthesizer
+        if synthesizer is not None:
+            return synthesizer
+        if tts_backend == "kokoro":
+            synthesizer = KokoroSynthesizer(voice=voice, speed=speed)
+        else:
+            synthesizer = CosyVoiceSynthesizer(
+                root=root,
+                model_dir=model_dir,
+                prompt_wav=prompt_wav,
+                speed=speed,
+                fp16=not cosyvoice_fp32,
+            )
+        return synthesizer
 
     cursor = 0.0
     timeline_shots = []
     full_voice = []
+    cache_hits = 0
 
     # Small opening lead-in so Frame 1 hero title card hits cleanly
     lead_in_sec = float(plan.get("lead_in_sec", 0.25))
@@ -334,18 +356,32 @@ def build_episode_narration(
         sid = shot["id"]
         wav_path = audio_dir / f"{idx:02d}_{sid}.wav"
         display_voice = voice if tts_backend == "kokoro" else voice_label.split(":", 1)[1]
-        print(
-            f"[{idx + 1:02d}/{len(plan['shots'])}] {tts_backend} ({display_voice} @ {speed}x) -> {sid}",
-            flush=True,
-        )
         spoken = shot.get("tts_text") or shot["narration"]
-        samples, src_sr = synthesizer.create(spoken)
-        samples = to_44100(samples, src_sr, target_sr)
-        samples = trim_silence(samples, target_sr)
-        sf.write(str(wav_path), samples, target_sr, subtype="PCM_16")
+        sig = hashlib.sha256(f"{cache_scope}|{spoken}".encode("utf-8")).hexdigest()[:16]
+
+        cached = tts_cache.get(sid)
+        if not force_tts and cached and cached.get("sig") == sig and wav_path.exists():
+            samples, loaded_sr = sf.read(str(wav_path), dtype="float32")
+            if samples.ndim > 1:
+                samples = samples[:, 0]
+            if loaded_sr != target_sr:
+                samples = to_44100(samples, loaded_sr, target_sr)
+            cache_hits += 1
+            print(f"[{idx + 1:02d}/{len(plan['shots'])}] [CACHE] {sid} ({len(samples)/target_sr:.2f}s)", flush=True)
+        else:
+            print(
+                f"[{idx + 1:02d}/{len(plan['shots'])}] {tts_backend} ({display_voice} @ {speed}x) -> {sid}",
+                flush=True,
+            )
+            samples, src_sr = ensure_synthesizer().create(spoken)
+            samples = to_44100(samples, src_sr, target_sr)
+            samples = trim_silence(samples, target_sr)
+            sf.write(str(wav_path), samples, target_sr, subtype="PCM_16")
+            tts_cache[sid] = {"sig": sig, "wav": wav_path.name}
+            cache_path.write_text(json.dumps(tts_cache, indent=2, ensure_ascii=False), encoding="utf-8")
 
         speech_dur = len(samples) / target_sr
-        pad_after = float(shot.get("pad_after_sec", 0.35))
+        pad_after = float(shot.get("pad_after_sec", 0.22))
         min_dur = float(shot.get("min_dur_sec", 0.0))
         shot_dur = max(speech_dur + pad_after, min_dur)
 
@@ -398,7 +434,7 @@ def build_episode_narration(
     sb_json = json.dumps(storyboard, indent=2, ensure_ascii=False)
     sb_path = ep_dir / "storyboard.json"
     sb_path.write_text(sb_json, encoding="utf-8")
-    print(f"\nDONE! Total duration: {cursor:.2f}s ({storyboard['total_frames']} frames)")
+    print(f"\nDONE! Total duration: {cursor:.2f}s ({storyboard['total_frames']} frames) | cache_hits={cache_hits}/{len(plan['shots'])}")
     print(f"Wrote: {sb_path}")
     if storyboard_copy:
         copy_path = Path(storyboard_copy)
@@ -419,6 +455,7 @@ if __name__ == "__main__":
     parser.add_argument("--cosyvoice-prompt-wav", default=None, help="Reference audio file for CosyVoice cross-lingual TTS")
     parser.add_argument("--cosyvoice-fp32", action="store_true", help="Disable fp16 for CosyVoice")
     parser.add_argument("--storyboard-copy", default=None, help="Optional extra filename/path to persist a copy of storyboard.json")
+    parser.add_argument("--force-tts", action="store_true", help="Ignore per-shot TTS cache and regenerate every shot")
     args = parser.parse_args()
     if args.download_only:
         if args.tts_backend == "kokoro":
@@ -441,4 +478,5 @@ if __name__ == "__main__":
             cosyvoice_prompt_wav=args.cosyvoice_prompt_wav,
             cosyvoice_fp32=args.cosyvoice_fp32,
             storyboard_copy=args.storyboard_copy,
+            force_tts=args.force_tts,
         )

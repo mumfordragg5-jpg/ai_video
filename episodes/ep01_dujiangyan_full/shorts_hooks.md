@@ -12,13 +12,13 @@
 ## Short #2: The Buried Iron Bars That Kept a 2,200-Year-Old River Machine Alive
 - **Source Shots**: `s109_suixiu_ritual` → `s116_why_both_matter` + `s121`–`s126`
 - **Est. Length**: ~55s
-- **3-Second Hook**: *"Almost every Roman and Babylonian canal died. China's survived 2,280 years because of one genius anti-cheating trick."*
+- **3-Second Hook**: *"Most ancient canals silted up and collapsed. Dujiangyan kept working for 2,280 years because of one genius anti-cheating trick."*
 - **Visual Climax**: Drained winter riverbed (`s110`) → shovels clanking onto buried *Wotie* iron bars (`s113`) → six-character maxim stats card (`s115`) → rigid iron wall snapping under floods (`s123`).
 - **CTA**: Watch how gravity + winter habits outlasted modern dams.
 
-## Short #3: A Magnitude 8.0 Earthquake Struck 13 Miles Away — This 2,200-Year-Old Machine Never Stopped
-- **Source Shots**: `s005_quake_flashforward` + `s138_jump_to_2008` → `s145_disaster_lifeline`
-- **Est. Length**: ~48s
-- **3-Second Hook**: *"On May 12, 2008, an 8.0 earthquake flattened modern buildings just 13 miles away. This 256 BC machine never stopped for a single minute."*
-- **Visual Climax**: Quake shockwaves (`s139`) → hillside temples crumbling (`s140`) → Yuzui standing intact (`s142`) → 21 km / INTACT / 0 MIN downtime stats card (`s145`).
+## Short #3: A Magnitude 8.0 Earthquake Struck 13 Miles Away — This 256 BC Damless System Survived
+- **Source Shots**: `s138_jump_to_2008` → `s145_disaster_lifeline`
+- **Est. Length**: ~55s
+- **3-Second Hook**: *"On May 12, 2008, an 8.0 earthquake flattened modern buildings just 13 miles away. This 256 BC damless headworks stayed standing."*
+- **Visual Climax**: Quake shockwaves (`s139`) → hillside temples crumbling (`s140`) → Yuzui with only minor cracks while core works stood (`s142`) → disaster-relief lifeline stats card (`s145`).
 - **CTA**: See the full physics behind Dujiangyan's damless design.

@@ -32,8 +32,48 @@ def resolve_path(p_str: str, ep_dir: Path) -> Path:
     return REPO_ROOT / p
 
 
-def assemble(ep_dir: Path, out_name: str = "final_pilot.mp4"):
-    sb = json.loads((ep_dir / "storyboard.json").read_text(encoding="utf-8"))
+def build_kenburns_filter(shot_idx: int, w: int, h: int, fps: int, dur: float) -> str:
+    """
+    Smooth, subtle alternating documentary Ken Burns motion (max 5.5% travel)
+    with 1.5x supersampling prior to zoompan to eliminate integer subpixel jitter.
+    Alternates: 0=slow zoom-in, 1=gentle pan-right, 2=slow zoom-out, 3=gentle pan-left.
+    """
+    frames = max(1, int(round(dur * fps)))
+    denom = max(1, frames - 1)
+    ss_w = int(round(w * 1.5))
+    ss_h = int(round(h * 1.5))
+    mode = shot_idx % 4
+
+    if mode == 0:
+        # Subtle slow push-in (1.00 -> 1.055)
+        z = f"1.0+0.055*on/{denom}"
+        x = "iw/2-(iw/zoom/2)"
+        y = "ih/2-(ih/zoom/2)"
+    elif mode == 1:
+        # Subtle pan left -> right at fixed 1.055x zoom
+        z = "1.055"
+        x = f"(iw-iw/zoom)*on/{denom}"
+        y = "ih/2-(ih/zoom/2)"
+    elif mode == 2:
+        # Subtle slow pull-out (1.055 -> 1.00)
+        z = f"1.055-0.055*on/{denom}"
+        x = "iw/2-(iw/zoom/2)"
+        y = "ih/2-(ih/zoom/2)"
+    else:
+        # Subtle pan right -> left at fixed 1.055x zoom
+        z = "1.055"
+        x = f"(iw-iw/zoom)*(1-on/{denom})"
+        y = "ih/2-(ih/zoom/2)"
+
+    return (
+        f"scale={ss_w}:{ss_h}:flags=lanczos,"
+        f"zoompan=z='{z}':x='{x}':y='{y}':d={frames}:s={w}x{h}:fps={fps},"
+        f"format=yuv420p"
+    )
+
+
+def assemble(ep_dir: Path, out_name: str = "final_pilot.mp4", motion: str = "kenburns"):
+    sb = json.loads((ep_dir / "storyboard.json").read_text(encoding="utf-8-sig"))
     fps = int(sb["fps"])
     w, h = int(sb["width"]), int(sb["height"])
 
@@ -91,20 +131,53 @@ def assemble(ep_dir: Path, out_name: str = "final_pilot.mp4"):
         else:
             plate_png = plates_dir / f"{i:02d}_{sid}.png"
             assert plate_png.exists(), f"Missing rendered plate: {plate_png}"
-            vf_parts = [f"scale={w}:{h}", f"fps={fps}", "format=yuv420p"]
+            has_locked_ui = bool(
+                shot.get("badge")
+                or shot.get("title_overlay")
+                or shot.get("stats_overlay")
+                or shot.get("end_footer")
+                or shot.get("diagram_labels")
+            )
+            use_kb = (
+                motion == "kenburns"
+                and shot.get("visual_type") == "scene"
+                and not has_locked_ui
+                and shot.get("motion", "auto") != "static"
+            )
+            if use_kb:
+                vf_parts = [build_kenburns_filter(i, w, h, fps, dur)]
+            else:
+                vf_parts = [f"scale={w}:{h}:flags=lanczos", f"fps={fps}", "format=yuv420p"]
+
+            # Gentle 0.25s chapter fade-in (NEVER on shot 0 so Frame 1 stays full brightness!)
+            if i > 0 and (shot.get("music_cue") or shot.get("badge")):
+                vf_parts.append("fade=t=in:st=0:d=0.25")
             if i == len(sb["shots"]) - 1:
                 vf_parts.append(f"fade=t=out:st={max(0.1, dur - 0.45):.3f}:d=0.45")
             vf = ",".join(vf_parts)
-            run([
-                "ffmpeg", "-y", "-v", "error",
-                "-loop", "1", "-framerate", str(fps),
-                "-i", str(plate_png),
-                "-vf", vf,
-                "-t", f"{dur:.3f}",
-                "-c:v", "libx264", "-preset", "medium", "-crf", "18",
-                "-r", str(fps), "-pix_fmt", "yuv420p",
-                str(seg_mp4),
-            ])
+
+            if use_kb:
+                # Single-frame image input driven cleanly by zoompan's exact frame count
+                run([
+                    "ffmpeg", "-y", "-v", "error",
+                    "-i", str(plate_png),
+                    "-vf", vf,
+                    "-t", f"{dur:.3f}",
+                    "-c:v", "libx264", "-preset", "medium", "-crf", "18",
+                    "-r", str(fps), "-pix_fmt", "yuv420p",
+                    str(seg_mp4),
+                ])
+            else:
+                run([
+                    "ffmpeg", "-y", "-v", "error",
+                    "-loop", "1", "-framerate", str(fps),
+                    "-i", str(plate_png),
+                    "-vf", vf,
+                    "-t", f"{dur:.3f}",
+                    "-c:v", "libx264", "-preset", "medium", "-crf", "18",
+                    "-r", str(fps), "-pix_fmt", "yuv420p",
+                    str(seg_mp4),
+                ])
 
         concat_lines.append(f"file '{seg_mp4.as_posix()}'")
 
@@ -139,5 +212,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Render overlays & assemble episode MP4")
     parser.add_argument("episode_dir", nargs="?", default=str(REPO_ROOT / "episodes" / "ep01_dujiangyan_pilot"))
     parser.add_argument("--out-name", default="final_pilot.mp4", help="Output MP4 filename inside out/")
+    parser.add_argument("--motion", choices=["kenburns", "static"], default="kenburns", help="Subtle Ken Burns motion on pure scene shots (default: kenburns)")
     args = parser.parse_args()
-    assemble(Path(args.episode_dir).resolve(), out_name=args.out_name)
+    assemble(Path(args.episode_dir).resolve(), out_name=args.out_name, motion=args.motion)

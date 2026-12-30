@@ -74,6 +74,20 @@ AI_SLOP_PATTERNS = [
     r"\bmoreover\b",
 ]
 
+# Unhedged absolutist historical/engineering claims that invite comment-section fact-checkers
+OVERCLAIM_PATTERNS = [
+    r"\bnever stopped\b",
+    r"\bnot a single minute\b",
+    r"\b0\s*min\b",
+    r"\bzero downtime\b",
+    r"\bworld'?s oldest\b",
+    r"\bonly one (?:in history|left|that survived)\b",
+    r"\bevery (?:ancient|other) .*?\bdied\b",
+    r"\bcompletely intact\b",
+    r"\ball \d+ core works\b",
+    r"\b100%\b",
+]
+
 PROMPT_TEXT_RISK_PATTERNS = [
     r"\bwith (?:the )?(?:text|words|label|title|caption)\s+['\"]",
     r"\bwritten on\b",
@@ -150,6 +164,16 @@ def validate(
     if "cover" not in plan or not isinstance(plan["cover"], dict):
         warnings.append("Missing top-level 'cover' object for 16:9 and 3:4 cover rendering.")
 
+    # Native resolution & TTS pacing standards for new long-form episodes
+    if not pilot:
+        if int(plan.get("width", 0)) < 1920 or int(plan.get("height", 0)) < 1080:
+            warnings.append(
+                f"Canvas is {plan.get('width')}x{plan.get('height')}; recommend native 1920x1080 so Playwright overlays render without upscaling."
+            )
+        cosy_spd = plan.get("cosyvoice_speed")
+        if cosy_spd is not None and float(cosy_spd) <= 1.0:
+            warnings.append(f"cosyvoice_speed={cosy_spd} tends to pace slowly (~123 WPM); recommend 1.08-1.12.")
+
     # 2. Masters check
     masters_list = plan.get("masters", [])
     declared_masters: set[str] = set()
@@ -188,7 +212,10 @@ def validate(
     overlong_shots: list[str] = []
     missing_phonetics: list[str] = []
     slop_hits: list[str] = []
+    overclaim_hits: list[str] = []
     single_char_hints: list[str] = []
+    scene_image_owners: dict[str, str] = {}
+    duplicate_scene_imgs: list[str] = []
     need_gen_count = 0
 
     # Collect all image_files that will be produced by shots/masters with image_prompt
@@ -235,9 +262,9 @@ def validate(
         est_shot_sec = max(wc / words_per_sec + pad_after, float(shot.get("min_dur_sec", 0.0)))
         est_total_sec += est_shot_sec
 
-        if wc > 28:
-            errors.append(f"[{sid}] Narration too long ({wc} words > 28 hard max); split into 2 shots for pacing.")
-        elif wc > 23:
+        if wc > 26:
+            errors.append(f"[{sid}] Narration too long ({wc} words > 26 hard max); split into 2 shots for pacing.")
+        elif wc > 20:
             overlong_shots.append(f"{sid}({wc}w)")
         elif wc < 5 and not pilot:
             warnings.append(f"[{sid}] Very short narration ({wc} words); verify intentional rapid cut.")
@@ -247,6 +274,17 @@ def validate(
             m = re.search(pat, narration, re.I)
             if m:
                 slop_hits.append(f"{sid}:'{m.group(0)}'")
+
+        # Factual overclaim / absolutist claim detector (narration + stats_overlay)
+        claim_blob = narration
+        if isinstance(shot.get("stats_overlay"), dict):
+            claim_blob += " " + " ".join(
+                f"{it.get('num', '')} {it.get('label', '')}" for it in shot["stats_overlay"].get("items", [])
+            )
+        for pat in OVERCLAIM_PATTERNS:
+            m = re.search(pat, claim_blob, re.I)
+            if m:
+                overclaim_hits.append(f"{sid}:'{m.group(0)}'")
 
         # Chinese proper-noun phonetic coverage check
         for term, suggested in CHINESE_PHONETIC_WATCHLIST.items():
@@ -273,6 +311,11 @@ def validate(
             else:
                 img_path = ep_dir / img_rel
                 img_norm = str(img_rel).replace("\\", "/")
+                if vtype == "scene":
+                    if img_norm in scene_image_owners:
+                        duplicate_scene_imgs.append(f"{sid}=={scene_image_owners[img_norm]}({img_norm})")
+                    else:
+                        scene_image_owners[img_norm] = sid
                 prompt = (shot.get("image_prompt") or "").strip()
                 if not img_path.exists() and not prompt and not shot.get("custom_anim_script") and img_norm not in planned_images:
                     errors.append(f"[{sid}] Image '{img_rel}' does not exist and no 'image_prompt' is provided.")
@@ -312,15 +355,19 @@ def validate(
             warnings.append(
                 f"Estimated duration {est_total_sec/60:.1f} min ({est_total_sec:.0f}s) exceeds target {max_sec/60:.1f} min."
             )
-        if avg_shot_sec > 6.5:
-            warnings.append(f"Average shot pacing is slow ({avg_shot_sec:.2f}s/shot); recommend 3.5-5.5s/shot for YouTube retention.")
+        if avg_shot_sec > 5.8:
+            warnings.append(f"Average shot pacing is slow ({avg_shot_sec:.2f}s/shot); recommend 4.0-5.5s/shot for YouTube retention.")
 
     if overlong_shots:
-        warnings.append(f"Shots over 23 words ({len(overlong_shots)}): {', '.join(overlong_shots[:10])}")
+        warnings.append(f"Shots over 20 words ({len(overlong_shots)}): {', '.join(overlong_shots[:10])}")
     if missing_phonetics:
         warnings.append(f"Possible missing Chinese phonetic tts_text ({len(missing_phonetics)}): {', '.join(missing_phonetics[:10])}")
     if slop_hits:
         warnings.append(f"Anti-AI-slop phrase hits ({len(slop_hits)}): {', '.join(slop_hits[:10])}")
+    if overclaim_hits:
+        warnings.append(f"Factual overclaim/absolutism review ({len(overclaim_hits)}): {', '.join(overclaim_hits[:10])}")
+    if duplicate_scene_imgs:
+        warnings.append(f"Duplicate image_file reused across 'scene' shots ({len(duplicate_scene_imgs)}): {', '.join(duplicate_scene_imgs[:8])}")
     if single_char_hints:
         warnings.append(
             f"Single-character ComfyUI prompts without explicit 'ONLY ONE/single' guard ({len(single_char_hints)}): "

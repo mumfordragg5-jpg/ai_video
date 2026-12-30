@@ -35,6 +35,7 @@ function esc(str) {
 function buildOverlayHtml(item) {
   const stageY = Number(item.stage_y ?? 560);
   const stageH = Number(item.stage_h ?? 608);
+  const ctaTop = Number(item.cta_top ?? Math.min(1560, stageY + stageH + 322));
   const kicker = esc(item.kicker || 'BRONZE & JADE · ANCIENT ENGINEERING');
   const titleLine1 = esc(item.title_line1 || '');
   const titleLine2 = esc(item.title_line2 || '');
@@ -118,7 +119,7 @@ function buildOverlayHtml(item) {
     /* Bottom Funnel CTA (centered cleanly below subtitles, above YouTube/TikTok bottom description bar) */
     .cta-wrap {
       position: absolute;
-      top: 1490px; left: 56px; right: 56px;
+      top: ${ctaTop}px; left: 56px; right: 56px;
       display: flex; flex-direction: column; align-items: center; gap: 12px;
     }
     .cta-pill {

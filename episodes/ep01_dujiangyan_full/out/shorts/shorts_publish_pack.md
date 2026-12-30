@@ -32,7 +32,7 @@
 - **标题（77 字符）**：`The Ancient Anti-Cheating Trick That Kept a 2,280-Year-Old Machine Alive #shorts`
 - **简介 / Caption**：
   ```text
-  Almost every ancient canal in Babylon and Rome silted up and died. Dujiangyan survived 2,280 years because engineers buried heavy iron bars (Wotie) beneath the riverbed: keep dredging until your shovel hits iron. No bar exposed, no approval.
+  Most ancient canals silted up and collapsed over time. Dujiangyan kept operating for 2,280 years because engineers buried heavy iron bars (Wotie) beneath the riverbed: keep dredging until your shovel hits iron. No bar exposed, no approval.
 
   Watch the full 18-minute engineering breakdown on Bronze & Jade!
 
@@ -42,16 +42,16 @@
 
 ---
 
-## Short #3：2008 年 8.0 级汶川大地震零停机（`57.71s` · `4.31 MB` · QC PASS）
+## Short #3：2008 年 8.0 级汶川大地震考验（`57.71s` · `4.31 MB` · 待随正片同步重跑响度与修订标题）
 - **视频文件**：[short03_2008_earthquake.mp4](file:///D:/work_file/ai_video/ai_video/episodes/ep01_dujiangyan_full/out/shorts/short03_2008_earthquake.mp4)
 - **外挂字幕**：[short03_2008_earthquake.srt](file:///D:/work_file/ai_video/ai_video/episodes/ep01_dujiangyan_full/out/shorts/short03_2008_earthquake.srt)
 - **抽帧质检条**：[qc_short03_2008_earthquake_strip.jpg](file:///D:/work_file/ai_video/ai_video/episodes/ep01_dujiangyan_full/out/shorts/qc_short03_2008_earthquake_strip.jpg)
 
 ### YouTube Shorts / TikTok 英文宣发
-- **标题（83 字符）**：`An 8.0 Quake Hit 13 Miles Away — This 256 BC Machine Never Stopped Flowing #shorts`
+- **标题（79 字符）**：`An 8.0 Quake Hit 13 Miles Away — This 256 BC Damless System Survived #shorts`
 - **简介 / Caption**：
   ```text
-  On May 12, 2008, the Magnitude 8.0 Wenchuan earthquake struck just 21 km (13 miles) from Dujiangyan. Modern concrete towers collapsed—yet this 2,280-year-old damless river engine never stopped watering Sichuan for a single minute.
+  On May 12, 2008, the Magnitude 8.0 Wenchuan earthquake struck just 21 km (13 miles) from Dujiangyan. Modern concrete towers collapsed—yet the core headworks of this 2,280-year-old damless irrigation system stayed standing, with only minor cracks on Yuzui quickly repaired.
 
   Watch the full 18-minute physics breakdown on Bronze & Jade!
 

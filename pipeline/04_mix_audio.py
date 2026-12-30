@@ -1,12 +1,17 @@
 """
-Step 4 of Automated Pipeline: Clean Studio Audio Mixer (Data-Driven)
+Step 4 of Automated Pipeline: Clean Studio Audio Mixer (Data-Driven + EBU R128 -14 LUFS)
 - Studio-clean narrator voice as the absolute foreground (75Hz high-pass + peak leveling).
-- Subtle, velvety low-frequency pentatonic bronze harmonic pad (~6% floor, zero white-noise hiss).
+- Warm low-frequency pentatonic bronze harmonic pad (~7.5% floor with chapter-varied tonal roots
+  and smooth 50% sidechain ducking under speech — zero white-noise hiss, zero 18-min monotony).
 - Optional real recorded CC0 Foley WAV cues from `assets_shared/sfx_library/<name>.wav` when present.
 - Data-driven musical chapter accents read from `shot.music_cue` in storyboard.json.
+- Automatic two-pass EBU R128 loudness normalization (default -14.0 LUFS / -1.5 dBTP) via FFmpeg
+  so YouTube / Shorts playback matches commercial documentary loudness.
 """
 import argparse
 import json
+import re
+import subprocess
 from math import gcd
 from pathlib import Path
 
@@ -74,8 +79,126 @@ def load_real_sfx(name: str) -> np.ndarray | None:
     return data / peak * 0.6
 
 
-def mix_episode(ep_dir: Path, pad_level: float = 0.036):
-    sb = json.loads((ep_dir / "storyboard.json").read_text(encoding="utf-8"))
+def build_chapter_harmonic_pad(
+    total_n: int,
+    sb: dict,
+    pad_level: float,
+) -> tuple[np.ndarray, np.ndarray]:
+    """
+    Generate a velvety stereo low-frequency bronze harmonic pad whose tonal root
+    evolves smoothly across chapters (every chapter cue or ~180s) so long-form
+    15-20 minute videos avoid monotonous single-chord fatigue.
+    """
+    t_all = np.arange(total_n) / SR
+    if pad_level <= 0.0:
+        zeros = np.zeros(total_n, dtype=np.float64)
+        return zeros, zeros
+
+    # Warm pentatonic bass roots (D2, A1, G1, E2, C2) — subtle documentary shifts
+    roots = [73.42, 55.00, 65.41, 82.41, 61.74]
+
+    # Detect chapter boundaries from music_cue or badge transitions spaced >= 75s apart
+    boundaries = [0.0]
+    for shot in sb.get("shots", []):
+        st = float(shot.get("start_sec", 0.0))
+        if (shot.get("music_cue") or shot.get("badge")) and st - boundaries[-1] >= 75.0:
+            boundaries.append(st)
+    total_sec = total_n / SR
+    if len(boundaries) == 1 and total_sec > 200.0:
+        cur = 180.0
+        while cur < total_sec - 40.0:
+            boundaries.append(cur)
+            cur += 180.0
+    boundaries.append(total_sec)
+
+    pad_l = np.zeros(total_n, dtype=np.float64)
+    pad_r = np.zeros(total_n, dtype=np.float64)
+    xfade_n = int(3.0 * SR)
+
+    for seg_idx in range(len(boundaries) - 1):
+        f0 = roots[seg_idx % len(roots)]
+        i0 = max(0, int(round(boundaries[seg_idx] * SR)) - (xfade_n // 2 if seg_idx > 0 else 0))
+        i1 = min(total_n, int(round(boundaries[seg_idx + 1] * SR)) + (xfade_n // 2 if seg_idx < len(boundaries) - 2 else 0))
+        if i1 <= i0:
+            continue
+        ts = t_all[i0:i1]
+        lfo1 = 0.78 + 0.22 * np.sin(TAU * 0.07 * ts)
+        lfo2 = 0.82 + 0.18 * np.sin(TAU * 0.05 * ts + 1.4)
+        seg_l = (
+            0.55 * np.sin(TAU * f0 * ts)
+            + 0.30 * np.sin(TAU * (f0 * 1.498) * ts + 0.2)
+            + 0.16 * np.sin(TAU * (f0 * 2.000) * ts + 0.7)
+            + 0.08 * np.sin(TAU * (f0 * 2.997) * ts + 1.3)
+        ) * pad_level * lfo1
+        seg_r = (
+            0.55 * np.sin(TAU * f0 * ts + 0.08)
+            + 0.30 * np.sin(TAU * (f0 * 1.498) * ts + 0.5)
+            + 0.16 * np.sin(TAU * (f0 * 2.000) * ts + 1.1)
+            + 0.08 * np.sin(TAU * (f0 * 2.997) * ts + 1.9)
+        ) * pad_level * lfo2
+
+        env = np.ones(i1 - i0, dtype=np.float64)
+        if seg_idx > 0:
+            fn = min(xfade_n, len(env) // 2)
+            env[:fn] = np.linspace(0.0, 1.0, fn)
+        if seg_idx < len(boundaries) - 2:
+            fn = min(xfade_n, len(env) // 2)
+            env[-fn:] = np.linspace(1.0, 0.0, fn)
+
+        pad_l[i0:i1] += seg_l * env
+        pad_r[i0:i1] += seg_r * env
+
+    return pad_l, pad_r
+
+
+def apply_two_pass_loudnorm(
+    in_wav: Path,
+    out_wav: Path,
+    target_i: float = -14.0,
+    target_tp: float = -1.5,
+    target_lra: float = 7.0,
+) -> dict:
+    """Apply broadcast-accurate two-pass FFmpeg EBU R128 loudness normalization."""
+    p1_cmd = [
+        "ffmpeg", "-y", "-hide_banner",
+        "-i", str(in_wav),
+        "-af", f"loudnorm=I={target_i}:TP={target_tp}:LRA={target_lra}:print_format=json",
+        "-f", "null", "-",
+    ]
+    p1 = subprocess.run(p1_cmd, capture_output=True, text=True, check=True)
+    m = re.search(r"\{[^{}]*\"input_i\"[^{}]*\}", p1.stderr, re.S)
+    if not m:
+        raise RuntimeError(f"Failed to parse FFmpeg loudnorm pass-1 stats:\n{p1.stderr[-600:]}")
+    stats = json.loads(m.group(0))
+
+    af = (
+        f"loudnorm=I={target_i}:TP={target_tp}:LRA={target_lra}:"
+        f"measured_I={stats['input_i']}:"
+        f"measured_LRA={stats['input_lra']}:"
+        f"measured_TP={stats['input_tp']}:"
+        f"measured_thresh={stats['input_thresh']}:"
+        f"offset={stats['target_offset']}:"
+        f"linear=true:print_format=summary"
+    )
+    p2_cmd = [
+        "ffmpeg", "-y", "-v", "warning",
+        "-i", str(in_wav),
+        "-af", af,
+        "-ar", str(SR), "-ac", "2", "-c:a", "pcm_s16le",
+        str(out_wav),
+    ]
+    subprocess.run(p2_cmd, check=True)
+    return stats
+
+
+def mix_episode(
+    ep_dir: Path,
+    pad_level: float = 0.075,
+    target_lufs: float = -14.0,
+    true_peak: float = -1.5,
+    enable_loudnorm: bool = True,
+):
+    sb = json.loads((ep_dir / "storyboard.json").read_text(encoding="utf-8-sig"))
     voice, sr = sf.read(str(ep_dir / sb["narration_wav"]), dtype="float64")
     if voice.ndim > 1:
         voice = voice[:, 0]
@@ -95,22 +218,8 @@ def mix_episode(ep_dir: Path, pad_level: float = 0.036):
     env_v = np.clip(env_v / (np.percentile(env_v, 95) + 1e-6), 0.0, 1.0)
     duck = 1.0 - 0.50 * env_v
 
-    # Velvety low-volume warm bronze harmonic pad (zero white-noise hiss!)
-    t_all = np.arange(total_n) / SR
-    lfo1 = 0.78 + 0.22 * np.sin(TAU * 0.07 * t_all)
-    lfo2 = 0.82 + 0.18 * np.sin(TAU * 0.05 * t_all + 1.4)
-    pad_l = (
-        0.55 * np.sin(TAU * 73.42 * t_all)
-        + 0.30 * np.sin(TAU * 110.00 * t_all + 0.2)
-        + 0.16 * np.sin(TAU * 146.83 * t_all + 0.7)
-        + 0.08 * np.sin(TAU * 220.00 * t_all + 1.3)
-    ) * pad_level * lfo1
-    pad_r = (
-        0.55 * np.sin(TAU * 73.42 * t_all + 0.08)
-        + 0.30 * np.sin(TAU * 110.00 * t_all + 0.5)
-        + 0.16 * np.sin(TAU * 146.83 * t_all + 1.1)
-        + 0.08 * np.sin(TAU * 220.00 * t_all + 1.9)
-    ) * pad_level * lfo2
+    # Chapter-varied low-volume warm bronze harmonic pad (~7.5% floor, zero white-noise hiss!)
+    pad_l, pad_r = build_chapter_harmonic_pad(total_n, sb, pad_level=pad_level)
 
     accent = np.zeros((2, total_n), dtype=np.float64)
     for shot in sb["shots"]:
@@ -150,13 +259,33 @@ def mix_episode(ep_dir: Path, pad_level: float = 0.036):
         master = master / peak * 0.94
 
     out_wav = ep_dir / "audio" / "master_mix.wav"
-    sf.write(str(out_wav), master.T, SR, subtype="PCM_16")
-    print(f"Mixed CLEAN studio audio: {out_wav} ({total_n / SR:.2f}s, peak={np.max(np.abs(master)):.3f})")
+    if enable_loudnorm:
+        raw_wav = ep_dir / "audio" / "master_mix_pre_norm.wav"
+        sf.write(str(raw_wav), master.T, SR, subtype="PCM_16")
+        stats = apply_two_pass_loudnorm(raw_wav, out_wav, target_i=target_lufs, target_tp=true_peak)
+        raw_wav.unlink(missing_ok=True)
+        print(
+            f"Mixed & loudnormed studio audio: {out_wav} ({total_n / SR:.2f}s, "
+            f"pre={stats['input_i']} LUFS -> target={target_lufs:.1f} LUFS / {true_peak:.1f} dBTP, "
+            f"pad={pad_level:.3f})"
+        )
+    else:
+        sf.write(str(out_wav), master.T, SR, subtype="PCM_16")
+        print(f"Mixed CLEAN studio audio (loudnorm disabled): {out_wav} ({total_n / SR:.2f}s, peak={np.max(np.abs(master)):.3f})")
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description="Clean studio voice + subtle harmonic pad + real CC0 SFX mixer")
+    parser = argparse.ArgumentParser(description="Clean studio voice + chapter-varied pad + EBU R128 loudnorm mixer")
     parser.add_argument("episode_dir", nargs="?", default=str(REPO_ROOT / "episodes" / "ep01_dujiangyan_pilot"))
-    parser.add_argument("--pad-level", type=float, default=0.036, help="Subtle harmonic floor gain (0 to disable)")
+    parser.add_argument("--pad-level", type=float, default=0.075, help="Warm harmonic floor gain (0 to disable, default 0.075)")
+    parser.add_argument("--target-lufs", type=float, default=-14.0, help="Target EBU R128 integrated loudness (default -14.0 LUFS)")
+    parser.add_argument("--true-peak", type=float, default=-1.5, help="Target max true peak in dBTP (default -1.5)")
+    parser.add_argument("--no-loudnorm", action="store_true", help="Disable two-pass EBU R128 loudness normalization")
     args = parser.parse_args()
-    mix_episode(Path(args.episode_dir).resolve(), pad_level=args.pad_level)
+    mix_episode(
+        Path(args.episode_dir).resolve(),
+        pad_level=args.pad_level,
+        target_lufs=args.target_lufs,
+        true_peak=args.true_peak,
+        enable_loudnorm=not args.no_loudnorm,
+    )
