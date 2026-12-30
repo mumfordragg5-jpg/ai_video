@@ -1,0 +1,220 @@
+[
+  {
+    "id": "s065_feishayan_intro",
+    "visual_type": "scene",
+    "master_plate": "m5_feishayan_weir",
+    "use_character": true,
+    "image_file": "frames/s065_feishayan_intro.jpg",
+    "image_prompt": "Keep the exact low curving stone spillway weir and twin river channels from image 1 in clear morning daylight. Place ONLY ONE single bamboo-hat stickman character from image 2 standing on the dry embankment crest on the left, gesturing down toward the long low flat cobble weir stretching ahead.",
+    "pad_after_sec": 0.35,
+    "badge": { "top": "ACT III  •  FEISHAYAN", "sub": "THE FLYING SAND SPILLWAY", "accent": "#5A86A8" },
+    "music_cue": { "type": "bell", "midi": 55, "offset_sec": 0.06, "gain": 0.20 },
+    "narration": "Seven hundred meters below Yuzui, Li Bing left a deliberate low gap in the dividing wall.",
+    "tts_text": "Seven hundred meters below Yoo-zway, Lee Bing left a deliberate low gap in the dividing wall."
+  },
+  {
+    "id": "s066_why_low_wall",
+    "visual_type": "scene",
+    "master_plate": "m5_feishayan_weir",
+    "use_character": false,
+    "image_file": "frames/s066_why_low_wall.jpg",
+    "image_prompt": "Keep the exact low cobble weir from image 1 in calm bright spring weather, showing clear blue irrigation water flowing briskly along the inner channel completely below the weir lip while the wide rocky outer floodplain stays dry. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "Roughly two hundred meters wide and barely two meters tall, it looked dangerously fragile."
+  },
+  {
+    "id": "s067_normal_day_role",
+    "visual_type": "scene",
+    "master_plate": "m5_feishayan_weir",
+    "use_character": false,
+    "image_file": "frames/s067_normal_day_role.jpg",
+    "image_prompt": "Keep the exact cobble weir and calm turquoise inner channel from image 1 under warm afternoon sunlight, with smooth steady water guided neatly along the inner curve toward the mountain gorge ahead. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "On spring days, that low lip holds every drop inside the Inner River for the farms."
+  },
+  {
+    "id": "s068_storm_surge_hits",
+    "visual_type": "scene",
+    "master_plate": "m5_feishayan_weir",
+    "use_character": false,
+    "image_file": "frames/s068_storm_surge_hits.jpg",
+    "image_prompt": "Keep the exact cobble spillway weir from image 1 during a ferocious dark summer storm, showing swollen muddy brown floodwaters racing down the inner channel and beginning to surge right up to the stone crest. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "When July storms turn the river into roaring mud, Feishayan wakes up.",
+    "tts_text": "When July storms turn the river into roaring mud, Fay-shah-yen wakes up."
+  },
+  {
+    "id": "s069_backpressure_trap",
+    "visual_type": "scene",
+    "master_plate": "m3_cliff_face",
+    "use_character": false,
+    "image_file": "frames/s069_backpressure_trap.jpg",
+    "image_prompt": "Keep the exact narrow carved rock throat at the cliff wall from image 1 during a heavy flood, showing high swirling muddy water piling up and backing up in front of the tight twenty-meter stone opening. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "One hundred and twenty meters downstream sits the tight twenty-meter rock throat of Baopingkou.",
+    "tts_text": "One hundred and twenty meters downstream sits the tight twenty-meter rock throat of Bow-ping-koh."
+  },
+  {
+    "id": "s070_hydraulic_choke",
+    "visual_type": "scene",
+    "master_plate": "m5_feishayan_weir",
+    "use_character": true,
+    "image_file": "frames/s070_hydraulic_choke.jpg",
+    "image_prompt": "Keep the exact curving spillway weir and rising turbulent inner floodwater from image 1 under stormy dark skies. Place ONLY ONE single bamboo-hat stickman character from image 2 standing safely on the high left grassy ridge pointing at the foaming backwater swelling sideways over the low weir.",
+    "pad_after_sec": 0.35,
+    "narration": "Only so much water fits through that gorge, so excess floodwater backs up and climbs."
+  },
+  {
+    "id": "s071_sideways_spill",
+    "visual_type": "scene",
+    "master_plate": "m5_feishayan_weir",
+    "use_character": false,
+    "image_file": "frames/s071_sideways_spill.jpg",
+    "image_prompt": "Keep the exact low stone spillway weir from image 1 in dramatic monsoon action, showing a thick roaring sheet of foaming muddy floodwater pouring sideways right over the entire length of the low weir into the wide rocky outer riverbed. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "Once backed-up water clears the low crest, gravity dumps it sideways into the Outer River."
+  },
+  {
+    "id": "s072_flying_sand_name",
+    "visual_type": "scene",
+    "master_plate": "m5_feishayan_weir",
+    "use_character": false,
+    "image_file": "frames/s072_flying_sand_name.jpg",
+    "image_prompt": "Keep the exact overflowing cobble spillway from image 1 in close dynamic perspective, showing swirling whirlpools lifting rounded grey cobbles, gravel, and heavy brown silt up and tumbling them cleanly over the low weir lip. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "Locals named it the Flying Sand Weir because its spinning vortex launches stones airborne."
+  },
+  {
+    "id": "s073_centrifugal_vortex",
+    "visual_type": "scene",
+    "master_plate": "m5_feishayan_weir",
+    "use_character": true,
+    "image_file": "frames/s073_centrifugal_vortex.jpg",
+    "image_prompt": "Keep the exact curving spillway weir with swirling overflow current from image 1 in dramatic stormy light. Place ONLY ONE single bamboo-hat stickman character from image 2 standing on the safe high rock bank on the left holding a bamboo pole, watching cobbles skip across the submerged weir.",
+    "pad_after_sec": 0.35,
+    "narration": "Curved banks whip the surge sideways, sweeping heavy boulders right over the low stone ridge."
+  },
+  {
+    "id": "s074_catastrophic_fuse",
+    "visual_type": "scene",
+    "master_plate": "m5_feishayan_weir",
+    "use_character": false,
+    "image_file": "frames/s074_catastrophic_fuse.jpg",
+    "image_prompt": "Keep the exact low bamboo-cage-and-stone spillway weir from image 1 under an extreme catastrophic deluge, showing a section of loose bamboo stone cages purposefully parting and washing out sideways to open a massive emergency relief channel into the outer riverbed. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "In extreme floods, Feishayan even worked as a sacrificial engineering fuse.",
+    "tts_text": "In extreme floods, Fay-shah-yen even worked as a sacrificial engineering fuse.",
+    "tts_text": "And during a once-in-a-century catastrophe, Fay-shah-yen had an even wilder built-in trick: it acted as an engineering fuse."
+  },
+  {
+    "id": "s075_sacrificial_breach",
+    "visual_type": "scene",
+    "master_plate": "m1_river_valley",
+    "use_character": false,
+    "image_file": "frames/s075_sacrificial_breach.jpg",
+    "image_prompt": "Keep the exact river valley and village fields from image 1 under clearing post-storm clouds, showing raging floodwaters safely diverted down the wide right outer riverbed while the village huts and rice fields remain dry and untouched. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "If catastrophic water overwhelmed the weir, the loose bamboo cages gave way to spare Chengdu."
+  },
+  {
+    "id": "s076_cheap_rebuild",
+    "visual_type": "scene",
+    "master_plate": "m2_worksite_bank",
+    "use_character": true,
+    "image_file": "frames/s076_cheap_rebuild.jpg",
+    "image_prompt": "Keep the exact riverbank worksite stacked with fresh bamboo cages and smooth river cobbles from image 1 under bright sunny post-storm skies. Place ONLY ONE single bamboo-hat stickman character from image 2 rolling a freshly packed bamboo stone cage toward the water's edge.",
+    "pad_after_sec": 0.35,
+    "narration": "Rebuilding torn bamboo cages took days. Rebuilding a drowned city took generations."
+  },
+  {
+    "id": "s077_feishayan_stats",
+    "visual_type": "scene_stats",
+    "master_plate": "m5_feishayan_weir",
+    "image_file": "frames/s071_sideways_spill.jpg",
+    "pad_after_sec": 0.40,
+    "stats_overlay": {
+      "top": "FEISHAYAN SPILLWAY SPECS",
+      "sub": "AUTOMATIC PRESSURE-RELIEF & SILT EJECTOR",
+      "items": [
+        { "num": "710m", "label": "BELOW YUZUI" },
+        { "num": "~220m", "label": "WEIR WIDTH" },
+        { "num": "120m", "label": "BEFORE GORGE" }
+      ]
+    },
+    "narration": "Yuzui, Feishayan, and the narrow rock throat form one closed gravity feedback loop.",
+    "tts_text": "Yoo-zway, Fay-shah-yen, and the narrow rock throat form one closed gravity feedback loop."
+  },
+  {
+    "id": "s078_3d_flow_climax",
+    "visual_type": "video_clip",
+    "video_source": "demos/dujiangyan_3d/out/final.mp4",
+    "clip_start_sec": 0.20,
+    "clip_end_sec": 9.80,
+    "pad_after_sec": 0.40,
+    "music_cue": { "type": "bell", "midi": 57, "offset_sec": 0.04, "gain": 0.22 },
+    "narration": "Watch it run on autopilot: Yuzui splits the flow, Baopingkou caps intake, and Feishayan flushes excess boulders away.",
+    "tts_text": "Watch it run on autopilot: Yoo-zway splits the flow, Bow-ping-koh caps intake, and Fay-shah-yen flushes excess boulders away."
+  },
+  {
+    "id": "s079_pressure_balance",
+    "visual_type": "scene",
+    "master_plate": "m5_feishayan_weir",
+    "use_character": false,
+    "image_file": "frames/s079_pressure_balance.jpg",
+    "image_prompt": "Keep the exact spillway weir and calm regulated inner canal from image 1 in crisp golden evening light, showing steady measured teal water flowing smoothly downstream toward the rock gap while the outer channel drains peacefully. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "The higher the upstream flood climbs, the harder the spillway dumps it sideways."
+  },
+  {
+    "id": "s080_why_throat_matters",
+    "visual_type": "scene",
+    "master_plate": "m3_cliff_face",
+    "use_character": true,
+    "image_file": "frames/s080_why_throat_matters.jpg",
+    "image_prompt": "Keep the exact massive unbroken grey cliff wall of Mount Yulei beside the river from image 1 in stark overcast light. Place ONLY ONE single bamboo-hat stickman character from image 2 standing at the foot of the sheer stone cliff tapping the solid rock wall with an iron chisel.",
+    "pad_after_sec": 0.35,
+    "narration": "One massive obstacle remained: water still had to pass straight through solid Mount Yulei.",
+    "tts_text": "One massive obstacle remained: water still had to pass straight through solid Mount Yoo-lay."
+  },
+  {
+    "id": "s081_solid_conglomerate",
+    "visual_type": "scene",
+    "master_plate": "m3_cliff_face",
+    "use_character": false,
+    "image_file": "frames/s081_solid_conglomerate.jpg",
+    "image_prompt": "Keep the exact towering Mount Yulei cliff face from image 1 in dramatic side-lighting that emphasizes the dense layered rock seams, steep vertical height, and unyielding solid stone blocking the eastern valley. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "A solid rock spur jutted directly across the eastern exit, standing forty meters high above the water."
+  },
+  {
+    "id": "s082_no_gunpowder_era",
+    "visual_type": "scene",
+    "master_plate": "m3_cliff_face",
+    "use_character": true,
+    "image_file": "frames/s082_no_gunpowder_era.jpg",
+    "image_prompt": "Keep the exact towering grey cliff base and rocky shore from image 1 in cool overcast daylight. Place ONLY ONE single bamboo-hat stickman character from image 2 kneeling on the flat gravel shore in the right foreground inspecting a small simple metal chisel held cleanly in his hands beside a wooden mallet resting on the ground (NO axes, NO floating tools).",
+    "pad_after_sec": 0.35,
+    "narration": "It was 256 BC—a thousand years before gunpowder, two millennia before dynamite."
+  },
+  {
+    "id": "s083_hammer_math",
+    "visual_type": "scene",
+    "master_plate": "m3_cliff_face",
+    "use_character": false,
+    "image_file": "frames/s083_hammer_math.jpg",
+    "image_prompt": "Keep the exact giant sheer stone cliff wall from image 1 in stark daylight, showing only a tiny shallow scratch carved near the bottom of the immense rock face to dramatize the impossible scale. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "Chipping through solid bedrock with hand chisels alone would have taken a lifetime."
+  },
+  {
+    "id": "s084_chapter4_cliffhanger",
+    "visual_type": "scene",
+    "master_plate": "m3_cliff_face",
+    "use_character": true,
+    "image_file": "frames/s084_chapter4_cliffhanger.jpg",
+    "image_prompt": "Keep the exact towering cliff wall beside the cold rushing river from image 1 at twilight dusk, with a freshly stacked pile of dry timber logs leaning against the stone base. Place ONLY ONE single bamboo-hat stickman character from image 2 standing on the rocky bank holding a burning wooden torch.",
+    "pad_after_sec": 0.40,
+    "narration": "So Li Bing weaponized two endless local forces: mountain timber and freezing glacier water.",
+    "tts_text": "So Lee Bing weaponized two endless local forces: mountain timber and freezing glacier water."
+  }
+]

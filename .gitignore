@@ -10,6 +10,7 @@ venv/
 # Local heavyweight tools & downloaded models (auto-installed via setup_env.ps1)
 .tools/node_modules/
 .tools/kokoro_models/
+.tools/cosyvoice_tmp/
 
 # Reproducible intermediate build artifacts (keep final out/*.mp4 and out/cover_*.jpg in repo!)
 episodes/*/build_segs/

@@ -41,7 +41,7 @@ def extract_frame(mp4_path: Path, sec: float, out_png: Path):
     )
 
 
-def run_qc(ep_dir: Path, video_name: str = "final_pilot.mp4") -> bool:
+def run_qc(ep_dir: Path, video_name: str = "final_pilot.mp4", qc_sheet_name: str = "qc_contact_sheet.jpg") -> bool:
     out_dir = ep_dir / "out"
     mp4 = out_dir / video_name
     if not mp4.exists():
@@ -108,7 +108,7 @@ def run_qc(ep_dir: Path, video_name: str = "final_pilot.mp4") -> bool:
         mm, ss = divmod(int(ts), 60)
         draw.text((x + 8, y + th + 3), f"t={mm:02d}:{ss:02d}", fill=(244, 215, 153))
 
-    qc_sheet = out_dir / "qc_contact_sheet.jpg"
+    qc_sheet = out_dir / qc_sheet_name
     sheet.save(qc_sheet, quality=90)
     print(f"QC Sheet   : {qc_sheet}")
     print(f"VERDICT    : {'PASS' if ok else 'FAIL'}")
@@ -119,6 +119,11 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Automated audiovisual QC checker")
     parser.add_argument("episode_dir", nargs="?", default=str(REPO_ROOT / "episodes" / "ep01_dujiangyan_pilot"))
     parser.add_argument("--video-name", default="final_pilot.mp4")
+    parser.add_argument("--qc-sheet-name", default="qc_contact_sheet.jpg")
     args = parser.parse_args()
-    passed = run_qc(Path(args.episode_dir).resolve(), video_name=args.video_name)
+    passed = run_qc(
+        Path(args.episode_dir).resolve(),
+        video_name=args.video_name,
+        qc_sheet_name=args.qc_sheet_name,
+    )
     sys.exit(0 if passed else 1)

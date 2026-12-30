@@ -1,0 +1,262 @@
+[
+  {
+    "id": "s109_suixiu_ritual",
+    "visual_type": "scene",
+    "master_plate": "m6_winter_dredge",
+    "use_character": true,
+    "image_file": "frames/s109_suixiu_ritual.jpg",
+    "image_prompt": "Keep the exact dry winter riverbed behind the timber tripod cofferdam wall from image 1 under crisp pale winter morning mist. Place ONLY ONE single bamboo-hat stickman character from image 2 standing in the center of the exposed pebble trench lifting a wooden shovel full of wet gravel.",
+    "pad_after_sec": 0.35,
+    "badge": { "top": "ACT V  •  THE OPERATING SYSTEM", "sub": "SUIXIU ANNUAL WINTER MAINTENANCE", "accent": "#2E8B6E" },
+    "music_cue": { "type": "bell", "midi": 52, "offset_sec": 0.06, "gain": 0.20 },
+    "narration": "Other empires built one-time monuments. Dujiangyan turned annual maintenance into sacred law.",
+    "tts_text": "Other empires built one-time monuments. Doo-jyang-yen turned annual maintenance into sacred law."
+  },
+  {
+    "id": "s110_winter_block_inner",
+    "visual_type": "scene",
+    "master_plate": "m6_winter_dredge",
+    "use_character": false,
+    "image_file": "frames/s110_winter_block_inner.jpg",
+    "image_prompt": "Keep the exact winter riverbed and timber macha tripod cofferdam wall from image 1 under clear chilly blue winter skies, clearly showing the tripod barrier temporarily diverting all low winter river flow into the right outer channel so the left inner bed sits completely dry. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "Every late autumn, crews dropped wooden macha tripods across the Inner River to drain it dry.",
+    "tts_text": "Every late autumn, crews dropped wooden mah-chah tripods across the Inner River to drain it dry."
+  },
+  {
+    "id": "s111_dredging_crews",
+    "visual_type": "scene",
+    "master_plate": "m6_winter_dredge",
+    "use_character": true,
+    "image_file": "frames/s111_dredging_crews.jpg",
+    "image_prompt": "Keep the exact drained winter pebble riverbed behind the wooden cofferdam from image 1 in brisk morning sunlight. Place the bamboo-hat stickman protagonist from image 2 in the left foreground supervising with a staff, with four smaller distant stickman workers digging out gravel with shovels and baskets across the dry channel bed.",
+    "pad_after_sec": 0.35,
+    "narration": "Hundreds of villagers walked onto dry stones to haul out silt and weave fresh bamboo cages."
+  },
+  {
+    "id": "s112_cheat_problem",
+    "visual_type": "scene",
+    "master_plate": "m6_winter_dredge",
+    "use_character": true,
+    "image_file": "frames/s112_cheat_problem.jpg",
+    "image_prompt": "Keep the exact half-dug winter gravel trench from image 1 under flat grey winter clouds, showing uneven gravel mounds left behind on the riverbed. Place ONLY ONE single bamboo-hat stickman character from image 2 standing on a gravel mound leaning skeptically on his shovel while staring down at the mud.",
+    "pad_after_sec": 0.35,
+    "narration": "Digging freezing mud is brutal work. How do you stop crews from quitting too shallow?"
+  },
+  {
+    "id": "s113_wotie_reveal",
+    "visual_type": "scene",
+    "master_plate": "m6_winter_dredge",
+    "use_character": true,
+    "image_file": "frames/s113_wotie_reveal.jpg",
+    "image_prompt": "Keep the exact freshly excavated deep winter riverbed trench from image 1 in crisp sunlight, revealing a thick dark cast-iron benchmark bar lying horizontally across the very bottom of the gravel pit. Place ONLY ONE single bamboo-hat stickman character from image 2 crouched beside the exposed dark iron bar tapping it with his shovel blade.",
+    "pad_after_sec": 0.35,
+    "narration": "Their fix was genius: bury permanent depth markers—later cast as heavy iron bars called wotie.",
+    "tts_text": "Their fix was genius: bury permanent depth markers—later cast as heavy iron bars called wwo-tyeh."
+  },
+  {
+    "id": "s114_wotie_rule",
+    "visual_type": "scene",
+    "master_plate": "m6_winter_dredge",
+    "use_character": false,
+    "image_file": "frames/s114_wotie_rule.jpg",
+    "image_prompt": "Keep the exact deep clean winter trench from image 1 in crisp clear sunlight, showcasing two heavy weathered iron bars cleanly uncovered along the flat swept gravel floor at the exact bottom elevation. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "The rule was foolproof: keep digging until shovels hit iron. No bar exposed, no approval."
+  },
+  {
+    "id": "s115_six_word_maxim",
+    "visual_type": "scene_stats",
+    "master_plate": "m6_winter_dredge",
+    "image_file": "frames/s113_wotie_reveal.jpg",
+    "pad_after_sec": 0.40,
+    "stats_overlay": {
+      "top": "THE SIX-CHARACTER MAXIM",
+      "sub": "CARVED AT ERWANG TEMPLE  •  SHEN TAO TAN, DI ZUO YAN",
+      "items": [
+        { "num": "DIG DEEP", "label": "DREDGE TO IRON BARS" },
+        { "num": "BUILD LOW", "label": "KEEP SPILLWAY LOW" },
+        { "num": "EVERY YR", "label": "WINTER SUIXIU" }
+      ]
+    },
+    "narration": "Erwang Temple carved the entire manual in six characters: deeply dredge shoals, keep weirs low.",
+    "tts_text": "Ur-wahng Temple carved the entire manual in six characters: deeply dredge shoals, keep weirs low."
+  },
+  {
+    "id": "s116_why_both_matter",
+    "visual_type": "scene",
+    "master_plate": "m5_feishayan_weir",
+    "use_character": false,
+    "image_file": "frames/s116_why_both_matter.jpg",
+    "image_prompt": "Keep the exact Feishayan weir and inner channel from image 1 in clear bright light, contrasting a deep cleanly excavated inner bed below against a neat modest low cobble spillway crest beside it. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "Deep channels pull sixty percent of spring water. Low Feishayan lets summer floods escape.",
+    "tts_text": "Deep channels pull sixty percent of spring water. Low Fay-shah-yen lets summer floods escape."
+  },
+  {
+    "id": "s117_eight_word_rule",
+    "visual_type": "scene",
+    "master_plate": "m1_river_valley",
+    "use_character": true,
+    "image_file": "frames/s117_eight_word_rule.jpg",
+    "image_prompt": "Keep the exact winding river valley from image 1 in crisp clear morning light, showing smooth streamlined river bends free of jagged rock obstacles. Place ONLY ONE single bamboo-hat stickman character from image 2 standing on the foreground left bluff tracing the graceful S-curve of the river in the air with his staff.",
+    "pad_after_sec": 0.35,
+    "narration": "A second motto guided repairs: trim corners at bends, hollow the center in straight stretches."
+  },
+  {
+    "id": "s118_swap_outer_channel",
+    "visual_type": "scene",
+    "master_plate": "m6_winter_dredge",
+    "use_character": false,
+    "image_file": "frames/s118_swap_outer_channel.jpg",
+    "image_prompt": "Keep the exact winter riverbed worksite from image 1 under bright late-winter sunlight, showing the wooden tripod cofferdam dismantled on the left while clear spring water rushes back into the freshly cleaned inner channel. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "After cleaning the Inner River, crews shifted tripods to dry and repair the Outer channel."
+  },
+  {
+    "id": "s119_spring_release",
+    "visual_type": "scene",
+    "master_plate": "m2_worksite_bank",
+    "use_character": true,
+    "image_file": "frames/s119_spring_release.jpg",
+    "image_prompt": "Keep the exact riverbank and timber tripod cofferdam from image 1 under bright festive spring morning skies, showing rushing sparkling turquoise water bursting forward as a timber tripod collapses away cleanly. Place ONLY ONE single bamboo-hat stickman character from image 2 on the safe left shore pulling a stout hemp rope to release the tripod barrier.",
+    "pad_after_sec": 0.35,
+    "music_cue": { "type": "harp", "offset_sec": 0.08, "gain": 0.22 },
+    "narration": "Every April at Qingming, crews pulled ropes, dropped the tripods, and released spring water.",
+    "tts_text": "Every April at Ching-ming, crews pulled ropes, dropped the tripods, and released spring water."
+  },
+  {
+    "id": "s120_water_release_festival",
+    "visual_type": "scene",
+    "master_plate": "m1_river_valley",
+    "use_character": false,
+    "image_file": "frames/s120_water_release_festival.jpg",
+    "image_prompt": "Keep the exact sunlit river valley and village fields from image 1 in vibrant spring sunshine, showing freshly released bright blue water filling all the irrigation canals across the terraced village farms with blossoming spring trees along the banks. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "That annual Water-Releasing Ceremony turned dredging into a festival Sichuan still celebrates today.",
+    "tts_text": "That annual Water-Releasing Ceremony turned dredging into a festival Sichwan still celebrates today."
+  },
+  {
+    "id": "s121_arrogant_officials",
+    "visual_type": "scene",
+    "master_plate": "m2_worksite_bank",
+    "use_character": false,
+    "image_file": "frames/s121_arrogant_officials.jpg",
+    "image_prompt": "Keep the exact riverbank from image 1 under bleak overcast skies, now showing a massive heavy dark cast-iron statue and rigid solid masonry block wall placed stubbornly at the dividing tip instead of flexible bamboo cages. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "badge": { "top": "HISTORICAL LESSON", "sub": "WHEN RIGID IRON REPLACED BAMBOO", "accent": "#B84B1D" },
+    "narration": "Yet later dynasties grew impatient with annual bamboo repairs and tried making Dujiangyan permanent.",
+    "tts_text": "Yet later dynasties grew impatient with annual bamboo repairs and tried making Doo-jyang-yen permanent."
+  },
+  {
+    "id": "s122_iron_oxen_experiment",
+    "visual_type": "scene",
+    "master_plate": "m2_worksite_bank",
+    "use_character": true,
+    "image_file": "frames/s122_iron_oxen_experiment.jpg",
+    "image_prompt": "Keep the exact riverbank and rushing river from image 1 under stormy dark clouds, replacing the wooden tripods on the far water edge with a single massive rigid dark grey cast-iron block and heavy stone wall being undercut by swirling muddy whirlpools. Place ONLY ONE single bamboo-hat stickman character from image 2 standing clearly separated in the clean open lower-left gravel foreground pointing toward the eroding rigid block on the right.",
+    "pad_after_sec": 0.35,
+    "narration": "Officials cast giant iron turtles and heavy rigid stone walls to armor the Fish Mouth."
+  },
+  {
+    "id": "s123_rigid_failure",
+    "visual_type": "scene",
+    "master_plate": "m2_worksite_bank",
+    "use_character": false,
+    "image_file": "frames/s123_rigid_failure.jpg",
+    "image_prompt": "Keep the exact riverbank in a fierce summer flood from image 1, showing the heavy rigid masonry-and-iron divider undercut, cracked in half, and toppled sideways into the foaming muddy torrent while surrounding riverbanks erode. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "Every rigid fix failed. Floods scoured under the heavy iron blocks and snapped stonework apart."
+  },
+  {
+    "id": "s124_height_mistake",
+    "visual_type": "scene",
+    "master_plate": "m5_feishayan_weir",
+    "use_character": false,
+    "image_file": "frames/s124_height_mistake.jpg",
+    "image_prompt": "Keep the exact Feishayan spillway channel from image 1 during a dark heavy rainstorm, showing a misguidedly tall rigid stone wall built too high along the spillway trapping furious muddy brown floodwater and heavy silt inside the inner channel. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "When officials built Feishayan too tall, floods could not escape and drowned downstream farms.",
+    "tts_text": "When officials built Fay-shah-yen too tall, floods could not escape and drowned downstream farms."
+  },
+  {
+    "id": "s125_return_to_libing",
+    "visual_type": "scene",
+    "master_plate": "m2_worksite_bank",
+    "use_character": true,
+    "image_file": "frames/s125_return_to_libing.jpg",
+    "image_prompt": "Keep the exact riverbank worksite from image 1 in crisp morning sunlight, showing crews back to neat stacks of flexible woven bamboo stone cages and pine timber tripods along the shore. Place ONLY ONE single bamboo-hat stickman character from image 2 standing proudly beside a fresh woven bamboo cage.",
+    "pad_after_sec": 0.35,
+    "narration": "Each disaster drove engineers right back to Li Bing's humble bamboo cages and low weirs.",
+    "tts_text": "Each disaster drove engineers right back to Lee Bing's humble bamboo cages and low weirs."
+  },
+  {
+    "id": "s126_rigid_vs_flex_stats",
+    "visual_type": "scene_stats",
+    "master_plate": "m2_worksite_bank",
+    "image_file": "frames/s125_return_to_libing.jpg",
+    "pad_after_sec": 0.40,
+    "stats_overlay": {
+      "top": "FLEXIBLE VS RIGID ENGINEERING",
+      "sub": "WHY HUMBLE MATERIALS OUTLASTED IRON WALLS",
+      "items": [
+        { "num": "BENDS", "label": "ABSORBS SCOURING" },
+        { "num": "DRAINS", "label": "NO BACKPRESSURE" },
+        { "num": "LOCAL", "label": "FAST WINTER REPAIR" }
+      ]
+    },
+    "narration": "Longevity never meant building indestructible walls—it meant building structures that bend and repair easily."
+  },
+  {
+    "id": "s127_dao_philosophy",
+    "visual_type": "scene",
+    "master_plate": "m1_river_valley",
+    "use_character": true,
+    "image_file": "frames/s127_dao_philosophy.jpg",
+    "image_prompt": "Keep the exact peaceful sweeping river valley and Fish Mouth island from image 1 in serene golden-hour sunlight with gentle mist over the distant peaks. Place ONLY ONE single bamboo-hat stickman character from image 2 standing calmly on the left cliff overlooking the harmonious curves of the water.",
+    "pad_after_sec": 0.35,
+    "narration": "Carved beside the rules sits one quiet creed: follow the river's momentum, adapt to seasons."
+  },
+  {
+    "id": "s128_cost_shared",
+    "visual_type": "scene",
+    "master_plate": "m7_qin_granary",
+    "use_character": false,
+    "image_file": "frames/s128_cost_shared.jpg",
+    "image_prompt": "Keep the exact ancient riverfront granary yard and canal pier from image 1 in warm busy afternoon sunlight, filled to the brim with tidy stacks of tied golden grain sacks and bundles of fresh bamboo ready for transport. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "Because every county needed water, local labor funded winter dredging even when empires collapsed."
+  },
+  {
+    "id": "s129_dynasties_pass",
+    "visual_type": "scene",
+    "master_plate": "m1_river_valley",
+    "use_character": false,
+    "image_file": "frames/s129_dynasties_pass.jpg",
+    "image_prompt": "Keep the exact mountain valley, Fish Mouth levee, and terraced plains from image 1 in timeless warm late-afternoon light, showing thriving green and golden patchwork farms expanding all the way to the distant horizon. Empty vista with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "Han, Tang, Song, Ming, and Qing fell. Sichuan farmers kept digging down to the iron bars.",
+    "tts_text": "Hahn, Tahng, Sohng, Ming, and Ching fell. Sichwan farmers kept digging down to the iron bars."
+  },
+  {
+    "id": "s130_immediate_payoff",
+    "visual_type": "scene",
+    "master_plate": "m7_qin_granary",
+    "use_character": true,
+    "image_file": "frames/s130_immediate_payoff.jpg",
+    "image_prompt": "Keep the exact ancient timber granary yard and canal pier from image 1 in rich sunny harvest light, stacked neatly with plump tied burlap grain sacks on the left dock. Place STRICTLY ONLY ONE single bamboo-hat stickman character from image 2 standing completely alone in the right foreground beside a stack of grain sacks smiling proudly (NO second person, NO crowd, NO duplicate characters anywhere in the frame).",
+    "pad_after_sec": 0.35,
+    "narration": "Back in the third century BC, the payoff arrived fast—rewriting the map of ancient China."
+  },
+  {
+    "id": "s131_chapter6_hook",
+    "visual_type": "scene",
+    "master_plate": "m7_qin_granary",
+    "use_character": false,
+    "image_file": "frames/s131_chapter6_hook.jpg",
+    "image_prompt": "Keep the exact canal harbor and wooden granaries from image 1 at dramatic crimson-orange sunset, showing a long convoy of heavy timber grain barges loaded low in the water sailing eastward down the river channel. Empty scene with no characters.",
+    "pad_after_sec": 0.40,
+    "narration": "Dujiangyan did more than save Sichuan. It built the granary that let Qin unify China.",
+    "tts_text": "Doo-jyang-yen did more than save Sichwan. It built the granary that let Chin unify China."
+  }
+]

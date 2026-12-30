@@ -1,0 +1,260 @@
+[
+  {
+    "id": "s085_timber_stacking",
+    "visual_type": "scene",
+    "master_plate": "m3_cliff_face",
+    "use_character": true,
+    "image_file": "frames/s085_timber_stacking.jpg",
+    "image_prompt": "Keep the exact sheer grey cliff wall and rocky riverbank from image 1 in cool late-afternoon light, now showing tall dense stacks of dry pine logs, brushwood, and charcoal piled directly against the base of the rock face. Place ONLY ONE single bamboo-hat stickman character from image 2 standing beside the woodpile stacking a dry timber log against the cliff.",
+    "pad_after_sec": 0.35,
+    "badge": { "top": "ACT IV  •  BAOPINGKOU", "sub": "FIRE, ICE WATER & SOLID ROCK", "accent": "#C94A2A" },
+    "music_cue": { "type": "bell", "midi": 50, "offset_sec": 0.06, "gain": 0.22 },
+    "narration": "Each winter, crews hauled dry pine timber and brushwood and stacked it wall-high against the cliff."
+  },
+  {
+    "id": "s086_bonfire_ignite",
+    "visual_type": "scene",
+    "master_plate": "m3_cliff_face",
+    "use_character": true,
+    "image_file": "frames/s086_bonfire_ignite.jpg",
+    "image_prompt": "Keep the exact rocky cliff wall and dark rushing river from image 1 transformed into a pitch-black night lit by a blazing roaring wall of bright orange bonfire flames licking straight up the grey cliff face with rising ember sparks. Place ONLY ONE single bamboo-hat stickman character from image 2 standing back on the left shore shielding his face from the intense heat.",
+    "pad_after_sec": 0.35,
+    "narration": "At dusk they lit massive bonfires, burning the rock face red-hot all night."
+  },
+  {
+    "id": "s087_rock_expansion",
+    "visual_type": "scene",
+    "master_plate": "m3_cliff_face",
+    "use_character": false,
+    "image_file": "frames/s087_rock_expansion.jpg",
+    "image_prompt": "Keep the exact rock cliff surface from image 1 at deep night, glowing fierce cherry-red and orange across the scorched lower rock layer above dying white-hot charcoal embers, with heat ripples rising into the night sky. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "Fierce flames superheated the stone crust, forcing mineral grains to expand under intense pressure."
+  },
+  {
+    "id": "s088_ice_water_fetch",
+    "visual_type": "scene",
+    "master_plate": "m3_cliff_face",
+    "use_character": true,
+    "image_file": "frames/s088_ice_water_fetch.jpg",
+    "image_prompt": "Keep the exact glowing scorched cliff base beside the icy dark river from image 1 at pre-dawn twilight with glowing red embers still smoldering. Place ONLY ONE single bamboo-hat stickman character from image 2 standing near the river edge scooping a heavy wooden bucket full of cold blue-white water from the stream.",
+    "pad_after_sec": 0.35,
+    "narration": "Before dawn, while the cliff still glowed hot, crews scooped icy water from the Min River."
+  },
+  {
+    "id": "s089_thermal_quench",
+    "visual_type": "scene",
+    "master_plate": "m3_cliff_face",
+    "use_character": true,
+    "image_file": "frames/s089_thermal_quench.jpg",
+    "image_prompt": "Keep the exact red-hot glowing cliff face from image 1 at early dawn, exploding with thick billowing white steam clouds and sharp glowing fracture lines spiderwebbing across the stone as cold water splashes onto the hot face. Place ONLY ONE single bamboo-hat stickman character from image 2 on the left bank swinging a wooden bucket to hurl a wide arc of icy water onto the glowing rock.",
+    "pad_after_sec": 0.35,
+    "narration": "They hurled icy water onto the scorching face. Blinding clouds of steam exploded."
+  },
+  {
+    "id": "s090_thermal_shock_physics",
+    "visual_type": "scene",
+    "master_plate": "m3_cliff_face",
+    "use_character": false,
+    "image_file": "frames/s090_thermal_shock_physics.jpg",
+    "image_prompt": "Keep the exact scorched wet cliff face from image 1 under clearing grey dawn mist, showing deep jagged fissures splitting open across the rock wall and heavy angular stone slabs tumbling down into a rubble heap at the base. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "Sudden cooling shrank the outer crust violently, shattering solid stone through sheer thermal shock."
+  },
+  {
+    "id": "s091_iron_chisels_clear",
+    "visual_type": "scene",
+    "master_plate": "m3_cliff_face",
+    "use_character": true,
+    "image_file": "frames/s091_iron_chisels_clear.jpg",
+    "image_prompt": "Keep the exact cracked cliff face and fresh rubble piles from image 1 in crisp morning daylight. Place ONLY ONE single bamboo-hat stickman character from image 2 standing beside the fractured rock wall prying loose cracked slabs off the cliff with a long iron crowbar.",
+    "pad_after_sec": 0.35,
+    "narration": "Workers stepped in with iron chisels and pry bars, peeling cracked slabs away layer by layer."
+  },
+  {
+    "id": "s092_rubble_recycled",
+    "visual_type": "scene",
+    "master_plate": "m2_worksite_bank",
+    "use_character": true,
+    "image_file": "frames/s092_rubble_recycled.jpg",
+    "image_prompt": "Keep the exact riverbank construction yard from image 1 in sunny daytime, now stacked high with freshly quarried grey angular rock chunks beside woven bamboo cages. Place ONLY ONE single bamboo-hat stickman character from image 2 loading fractured grey rock chunks into a woven bamboo basket.",
+    "pad_after_sec": 0.35,
+    "narration": "Nothing went to waste. Broken Mount Yulei rock went straight into Yuzui's bamboo cages.",
+    "tts_text": "Nothing went to waste. Broken Mount Yoo-lay rock went straight into Yoo-zway's bamboo cages."
+  },
+  {
+    "id": "s093_brutal_pace",
+    "visual_type": "scene",
+    "master_plate": "m3_cliff_face",
+    "use_character": false,
+    "image_file": "frames/s093_brutal_pace.jpg",
+    "image_prompt": "Keep the exact towering Mount Yulei cliff face from image 1 in overcast autumn daylight, showing a deep narrow vertical notch slowly starting to bite into the rock ridge with scattered soot marks and stacked timber waiting below. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "Each fire cycle cracked only inches deep. Then crews stacked fresh wood and burned again."
+  },
+  {
+    "id": "s094_eight_years_grind",
+    "visual_type": "scene",
+    "master_plate": "m3_cliff_face",
+    "use_character": true,
+    "image_file": "frames/s094_eight_years_grind.jpg",
+    "image_prompt": "Keep the exact partially carved rock canyon cut in Mount Yulei from image 1 under cold winter light snow flurries, showing smoke drifting from freshly blackened rock walls. Place ONLY ONE single bamboo-hat stickman character from image 2 standing on a rocky ledge holding a soot-stained hammer while wiping his brow.",
+    "pad_after_sec": 0.35,
+    "narration": "Through summers and freezing winters, thousands of workers repeated that cycle for eight brutal years."
+  },
+  {
+    "id": "s095_breakthrough_moment",
+    "visual_type": "scene",
+    "master_plate": "m3_cliff_face",
+    "use_character": false,
+    "image_file": "frames/s095_breakthrough_moment.jpg",
+    "image_prompt": "Keep the exact towering cliff ridge from image 1 in radiant golden sunrise light, now completely sliced clean through by a dramatic vertical twenty-meter-wide gorge with turquoise water rushing triumphantly through the brand-new stone channel toward sunlit green fields beyond. Empty scene with no characters.",
+    "pad_after_sec": 0.40,
+    "music_cue": { "type": "harp", "offset_sec": 0.08, "gain": 0.24 },
+    "narration": "Finally, the last rock wall broke, and cold water poured through Mount Yulei onto the plains.",
+    "tts_text": "Finally, the last rock wall broke, and cold water poured through Mount Yoo-lay onto the plains."
+  },
+  {
+    "id": "s096_lidui_island",
+    "visual_type": "scene",
+    "master_plate": "m3_cliff_face",
+    "use_character": false,
+    "image_file": "frames/s096_lidui_island.jpg",
+    "image_prompt": "Keep the exact newly carved cliff canyon from image 1 in crisp wide daylight, showing the severed green-topped rock hill now standing detached as an independent crag on the left side of the clean turquoise channel. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "The cut severed the mountain's tip into an isolated crag called Lidui—the Detached Hill.",
+    "tts_text": "The cut severed the mountain's tip into an isolated crag called Lee-dway—the Detached Hill."
+  },
+  {
+    "id": "s097_baopingkou_stats",
+    "visual_type": "scene_stats",
+    "master_plate": "m3_cliff_face",
+    "image_file": "frames/s095_breakthrough_moment.jpg",
+    "pad_after_sec": 0.40,
+    "stats_overlay": {
+      "top": "BAOPINGKOU GORGE",
+      "sub": "FIRE + ICE WATER + IRON CHISELS",
+      "items": [
+        { "num": "20m", "label": "THROAT WIDTH" },
+        { "num": "40m", "label": "ROCK DEPTH" },
+        { "num": "8 YRS", "label": "TO CARVE" }
+      ]
+    },
+    "narration": "Twenty meters wide, forty meters deep, carved from bedrock without explosives: Baopingkou, the Bottleneck.",
+    "tts_text": "Twenty meters wide, forty meters deep, carved from bedrock without explosives: Bow-ping-koh, the Bottleneck."
+  },
+  {
+    "id": "s098_why_so_narrow",
+    "visual_type": "scene",
+    "master_plate": "m3_cliff_face",
+    "use_character": true,
+    "image_file": "frames/s098_why_so_narrow.jpg",
+    "image_prompt": "Keep the exact sheer grey rock cliff gorge and fast turquoise water from image 1 in bright clear daylight, showing a clean narrow vertical canyon cut opening straight through the cliff wall. Place ONLY ONE single bamboo-hat stickman character from image 2 standing safely with BOTH feet firmly on the solid flat rocky riverbank shore on the left foreground pointing toward the narrow gorge opening (NO planks, NO footbridges, NO floating beams).",
+    "pad_after_sec": 0.35,
+    "narration": "Keeping that gap twenty meters wide was not laziness—it was the system's master valve."
+  },
+  {
+    "id": "s099_bottle_neck_analogy",
+    "visual_type": "scene",
+    "master_plate": "m5_feishayan_weir",
+    "use_character": false,
+    "image_file": "frames/s099_bottle_neck_analogy.jpg",
+    "image_prompt": "Keep the exact Feishayan spillway and inner channel from image 1 during a bright summer surge, showing the narrow distant gorge holding back the surge so excess water cleanly crests sideways over the low stone spillway into the outer river. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "Like a bottle's narrow neck, Baopingkou sets a hard ceiling on water entering Chengdu.",
+    "tts_text": "Like a bottle's narrow neck, Bow-ping-koh sets a hard ceiling on water entering Chengdu."
+  },
+  {
+    "id": "s100_too_wide_danger",
+    "visual_type": "scene",
+    "master_plate": "m1_river_valley",
+    "use_character": false,
+    "image_file": "frames/s100_too_wide_danger.jpg",
+    "image_prompt": "Keep the exact river valley and village farmland from image 1 under ominous grey rain clouds, showing brown muddy floodwater spilling destructively over canal banks into golden crops to visualize what would happen if the intake were too wide. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "Carve it too wide, and summer floods roar straight into the lowland farms."
+  },
+  {
+    "id": "s101_too_narrow_danger",
+    "visual_type": "scene",
+    "master_plate": "m1_river_valley",
+    "use_character": false,
+    "image_file": "frames/s101_too_narrow_danger.jpg",
+    "image_prompt": "Keep the exact valley and village rice paddies from image 1 under a harsh bleached dry sky, showing parched dusty irrigation ditches and drooping yellow crops to visualize the risk of an undersized intake. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "Leave it too narrow, and spring crops starve when rice seedlings need water most."
+  },
+  {
+    "id": "s102_goldilocks_throat",
+    "visual_type": "scene",
+    "master_plate": "m1_river_valley",
+    "use_character": false,
+    "image_file": "frames/s102_goldilocks_throat.jpg",
+    "image_prompt": "Keep the exact valley and village farmland from image 1 in lush sunny spring daylight, showing neat branching blue-teal irrigation canals glistening between vibrant green and golden terraced rice fields. Empty panoramic vista with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "At twenty meters, Baopingkou hit the sweet spot—feeding gravity canals across the plain.",
+    "tts_text": "At twenty meters, Bow-ping-koh hit the sweet spot—feeding gravity canals across the plain."
+  },
+  {
+    "id": "s103_fan_network",
+    "visual_type": "scene",
+    "master_plate": "m4_chengdu_map",
+    "use_character": true,
+    "image_file": "frames/s103_fan_network.jpg",
+    "image_prompt": "Keep the exact wooden table and Chengdu Plain terrain relief map from image 1 in warm bright light, now showing a delicate branching fan of thin turquoise water channels fanning outward across the entire flat eastern basin from the narrow rock notch. Place ONLY ONE single bamboo-hat stickman character from image 2 tracing the branching turquoise canals with his wooden pointer.",
+    "pad_after_sec": 0.35,
+    "narration": "Beyond the throat, the plain tilts gently southeast, pulling water naturally through branching canals."
+  },
+  {
+    "id": "s104_zero_pumps",
+    "visual_type": "scene",
+    "master_plate": "m1_river_valley",
+    "use_character": true,
+    "image_file": "frames/s104_zero_pumps.jpg",
+    "image_prompt": "Keep the exact lush green irrigated valley village from image 1 in bright afternoon sunlight with clear water flowing smoothly through small wooden sluice gates into terraced paddies. Place ONLY ONE single bamboo-hat stickman character from image 2 standing beside a small field canal lifting a simple wooden sluice board.",
+    "pad_after_sec": 0.35,
+    "narration": "Farmers simply lifted wooden boards to flood paddies—no waterwheels, no oxen, zero pumps."
+  },
+  {
+    "id": "s105_complete_headworks",
+    "visual_type": "scene",
+    "master_plate": "m1_river_valley",
+    "use_character": false,
+    "image_file": "frames/s105_complete_headworks.jpg",
+    "image_prompt": "Keep the exact sweeping mountain-to-plain river valley from image 1 in crisp golden sunset light, showing the complete working Dujiangyan headworks: sleek Fish Mouth divider, low spillway, carved mountain notch, and thriving green village fields. Empty vista with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "The hardware stood complete: Yuzui split flow, Feishayan dumped gravel, and Baopingkou metered intake.",
+    "tts_text": "The hardware stood complete: Yoo-zway split flow, Fay-shah-yen dumped gravel, and Bow-ping-koh metered intake."
+  },
+  {
+    "id": "s106_hardware_not_enough",
+    "visual_type": "scene",
+    "master_plate": "m6_winter_dredge",
+    "use_character": false,
+    "image_file": "frames/s106_hardware_not_enough.jpg",
+    "image_prompt": "Keep the exact wide pebble riverbed and banks from image 1 under a pale chilly winter overcast sky, showing fresh sandbars and piles of round grey river stones creeping back across the dry inner channel floor. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "Yet hardware alone never lasts two millennia. Every summer still dropped fresh river gravel."
+  },
+  {
+    "id": "s107_silt_creep",
+    "visual_type": "scene",
+    "master_plate": "m6_winter_dredge",
+    "use_character": true,
+    "image_file": "frames/s107_silt_creep.jpg",
+    "image_prompt": "Keep the exact dry winter cobblestone riverbed from image 1 under misty grey light, showing frayed split bamboo cages along the edge and thick layers of tan gravel filling the channel bottom. Place ONLY ONE single bamboo-hat stickman character from image 2 kneeling on the dry cobbles examining a worn frayed bamboo cage.",
+    "pad_after_sec": 0.35,
+    "narration": "Bamboo rots within seasons, and twenty percent of mountain silt will slowly choke any bed."
+  },
+  {
+    "id": "s108_chapter5_cliffhanger",
+    "visual_type": "scene",
+    "master_plate": "m6_winter_dredge",
+    "use_character": false,
+    "image_file": "frames/s108_chapter5_cliffhanger.jpg",
+    "image_prompt": "Keep the exact drained winter riverbed from image 1 in crisp cold morning light, highlighting a dark long weathered iron bar half-exposed beneath wet gravel in the center of the channel trench. Empty scene with no characters.",
+    "pad_after_sec": 0.40,
+    "narration": "So Li Bing built something even harder: a maintenance system that outlived every dynasty.",
+    "tts_text": "So Lee Bing built something even harder: a maintenance system that outlived every dynasty."
+  }
+]

@@ -5,9 +5,20 @@
   "fps": 30,
   "width": 1280,
   "height": 720,
-  "voice": "kokoro:am_michael",
-  "total_duration_sec": 95.68,
-  "total_frames": 2870,
+  "voice": "cosyvoice:Fun-CosyVoice3-0.5B",
+  "tts_backend": "cosyvoice",
+  "tts_speed": 1.0,
+  "lead_in_sec": 0.25,
+  "cover": {
+    "year_text": "256 BC",
+    "badge_text": "ZERO DAMS",
+    "kicker_3x4": "256 BC  •  ANCIENT ENGINEERING",
+    "title_3x4": "DUJIANGYAN",
+    "sub_3x4": "ZERO DAMS · 2,280 YEARS",
+    "footer_3x4": "STILL FEEDING 10 MILLION PEOPLE TODAY"
+  },
+  "total_duration_sec": 109.053,
+  "total_frames": 3272,
   "narration_wav": "audio/narration_full.wav",
   "shots": [
     {
@@ -31,12 +42,12 @@
       "narration": "In 256 BC, the Min River drowned the Sichuan plains every summer, and left them parched every spring.",
       "tts_text": "In 256 BC, the Min River drowned the Sichwan plains every summer, and left them parched every spring.",
       "audio_file": "audio/lines/00_s01_hero_flood.wav",
-      "speech_dur_sec": 7.386,
+      "speech_dur_sec": 7.308,
       "start_sec": 0.0,
-      "end_sec": 8.086,
-      "duration_sec": 8.086,
+      "end_sec": 8.008,
+      "duration_sec": 8.008,
       "start_frame": 0,
-      "end_frame": 243
+      "end_frame": 240
     },
     {
       "id": "s02_broken_dam",
@@ -48,12 +59,12 @@
       "narration": "Every ruler before Li Bing tried the obvious fix: build a wall straight across the river. Every single wall failed.",
       "tts_text": "Every ruler before Lee Bing tried the obvious fix: build a wall straight across the river. Every single wall failed.",
       "audio_file": "audio/lines/01_s02_broken_dam.wav",
-      "speech_dur_sec": 7.246,
-      "start_sec": 8.086,
-      "end_sec": 15.732,
-      "duration_sec": 7.646,
-      "start_frame": 243,
-      "end_frame": 472
+      "speech_dur_sec": 10.213,
+      "start_sec": 8.008,
+      "end_sec": 18.621,
+      "duration_sec": 10.613,
+      "start_frame": 240,
+      "end_frame": 559
     },
     {
       "id": "s03_libing_plan",
@@ -70,12 +81,12 @@
       "narration": "So Li Bing threw out the dam entirely. Instead of fighting the river, he split it in two.",
       "tts_text": "So Lee Bing threw out the dam entirely. Instead of fighting the river, he split it in two.",
       "audio_file": "audio/lines/02_s03_libing_plan.wav",
-      "speech_dur_sec": 5.148,
-      "start_sec": 15.732,
-      "end_sec": 21.23,
-      "duration_sec": 5.498,
-      "start_frame": 472,
-      "end_frame": 637
+      "speech_dur_sec": 6.921,
+      "start_sec": 18.621,
+      "end_sec": 25.892,
+      "duration_sec": 7.271,
+      "start_frame": 559,
+      "end_frame": 777
     },
     {
       "id": "s04_bamboo_cages",
@@ -86,12 +97,12 @@
       "pad_after_sec": 0.35,
       "narration": "First, his crews built a flexible levee from woven bamboo cages packed with river stones, anchored by wooden tripods.",
       "audio_file": "audio/lines/03_s04_bamboo_cages.wav",
-      "speech_dur_sec": 7.583,
-      "start_sec": 21.23,
-      "end_sec": 29.163,
-      "duration_sec": 7.933,
-      "start_frame": 637,
-      "end_frame": 875
+      "speech_dur_sec": 7.643,
+      "start_sec": 25.892,
+      "end_sec": 33.885,
+      "duration_sec": 7.993,
+      "start_frame": 777,
+      "end_frame": 1017
     },
     {
       "id": "s05_diagram_yuzui",
@@ -102,12 +113,12 @@
       "narration": "Shaped like a fish's mouth on a natural bend, the Yuzui levee uses fluid physics to sort clean water from heavy silt.",
       "tts_text": "Shaped like a fish's mouth on a natural bend, the Yoo-zway levee uses fluid physics to sort clean water from heavy silt.",
       "audio_file": "audio/lines/04_s05_diagram_yuzui.wav",
-      "speech_dur_sec": 7.204,
-      "start_sec": 29.163,
-      "end_sec": 36.717,
-      "duration_sec": 7.554,
-      "start_frame": 875,
-      "end_frame": 1102
+      "speech_dur_sec": 6.369,
+      "start_sec": 33.885,
+      "end_sec": 40.604,
+      "duration_sec": 6.719,
+      "start_frame": 1017,
+      "end_frame": 1218
     },
     {
       "id": "s06_notepad_split",
@@ -116,12 +127,12 @@
       "pad_after_sec": 0.4,
       "narration": "In dry months, sixty percent flows inward to the farms. In summer floods, sixty percent—and eighty percent of the silt—gets pushed out.",
       "audio_file": "audio/lines/05_s06_notepad_split.wav",
-      "speech_dur_sec": 8.454,
-      "start_sec": 36.717,
-      "end_sec": 45.571,
-      "duration_sec": 8.854,
-      "start_frame": 1102,
-      "end_frame": 1367
+      "speech_dur_sec": 9.58,
+      "start_sec": 40.604,
+      "end_sec": 50.584,
+      "duration_sec": 9.98,
+      "start_frame": 1218,
+      "end_frame": 1518
     },
     {
       "id": "s07_3d_flow_demo",
@@ -138,12 +149,12 @@
       },
       "narration": "The river bend runs on autopilot: deep inner bed for irrigation, while the spillway automatically flushes excess floodwater and boulders.",
       "audio_file": "audio/lines/06_s07_3d_flow_demo.wav",
-      "speech_dur_sec": 8.754,
-      "start_sec": 45.571,
-      "end_sec": 54.675,
-      "duration_sec": 9.104,
-      "start_frame": 1367,
-      "end_frame": 1640
+      "speech_dur_sec": 10.428,
+      "start_sec": 50.584,
+      "end_sec": 61.362,
+      "duration_sec": 10.778,
+      "start_frame": 1518,
+      "end_frame": 1841
     },
     {
       "id": "s08_cliff_obstacle",
@@ -159,12 +170,12 @@
       },
       "narration": "To guide that water onto the plains, they had to carve a twenty-meter-wide throat straight through solid rock at Mount Yulei.",
       "audio_file": "audio/lines/07_s08_cliff_obstacle.wav",
-      "speech_dur_sec": 7.044,
-      "start_sec": 54.675,
-      "end_sec": 62.069,
-      "duration_sec": 7.394,
-      "start_frame": 1640,
-      "end_frame": 1862
+      "speech_dur_sec": 7.96,
+      "start_sec": 61.362,
+      "end_sec": 69.672,
+      "duration_sec": 8.31,
+      "start_frame": 1841,
+      "end_frame": 2090
     },
     {
       "id": "s09_bonfire_night",
@@ -175,12 +186,12 @@
       "pad_after_sec": 0.35,
       "narration": "Centuries before gunpowder, workers stacked timber against the cliff and burned it red-hot through the night.",
       "audio_file": "audio/lines/08_s09_bonfire_night.wav",
-      "speech_dur_sec": 5.793,
-      "start_sec": 62.069,
-      "end_sec": 68.212,
-      "duration_sec": 6.143,
-      "start_frame": 1862,
-      "end_frame": 2046
+      "speech_dur_sec": 5.212,
+      "start_sec": 69.672,
+      "end_sec": 75.234,
+      "duration_sec": 5.562,
+      "start_frame": 2090,
+      "end_frame": 2257
     },
     {
       "id": "s10_quench_crack",
@@ -191,12 +202,12 @@
       "pad_after_sec": 0.4,
       "narration": "Then they hurled ice-cold river water onto the scorching face, shattering the stone through sheer thermal shock.",
       "audio_file": "audio/lines/09_s10_quench_crack.wav",
-      "speech_dur_sec": 6.115,
-      "start_sec": 68.212,
-      "end_sec": 74.727,
-      "duration_sec": 6.515,
-      "start_frame": 2046,
-      "end_frame": 2242
+      "speech_dur_sec": 7.44,
+      "start_sec": 75.234,
+      "end_sec": 83.074,
+      "duration_sec": 7.84,
+      "start_frame": 2257,
+      "end_frame": 2492
     },
     {
       "id": "s11_notepad_gorge",
@@ -225,12 +236,12 @@
       "narration": "Fire, ice water, and iron chisels. Eight years later, the Baopingkou gorge finally opened.",
       "tts_text": "Fire, ice water, and iron chisels. Eight years later, the Bow-ping-koh gorge finally opened.",
       "audio_file": "audio/lines/10_s11_notepad_gorge.wav",
-      "speech_dur_sec": 6.046,
-      "start_sec": 74.727,
-      "end_sec": 81.173,
-      "duration_sec": 6.446,
-      "start_frame": 2242,
-      "end_frame": 2435
+      "speech_dur_sec": 7.977,
+      "start_sec": 83.074,
+      "end_sec": 91.451,
+      "duration_sec": 8.377,
+      "start_frame": 2492,
+      "end_frame": 2744
     },
     {
       "id": "s12_fertile_plain",
@@ -247,12 +258,12 @@
       "narration": "The killer floods stopped. Drought vanished. And Sichuan became known as the Land of Abundance.",
       "tts_text": "The killer floods stopped. Drought vanished. And Sichwan became known as the Land of Abundance.",
       "audio_file": "audio/lines/11_s12_fertile_plain.wav",
-      "speech_dur_sec": 5.696,
-      "start_sec": 81.173,
-      "end_sec": 87.269,
-      "duration_sec": 6.096,
-      "start_frame": 2435,
-      "end_frame": 2618
+      "speech_dur_sec": 7.294,
+      "start_sec": 91.451,
+      "end_sec": 99.145,
+      "duration_sec": 7.694,
+      "start_frame": 2744,
+      "end_frame": 2974
     },
     {
       "id": "s13_modern_end",
@@ -276,21 +287,12 @@
       "narration": "Two thousand two hundred and eighty years later, without a single dam, Li Bing's machine still waters ten million lives.",
       "tts_text": "Two thousand two hundred and eighty years later, without a single dam, Lee Bing's machine still waters ten million lives.",
       "audio_file": "audio/lines/12_s13_modern_end.wav",
-      "speech_dur_sec": 7.211,
-      "start_sec": 87.269,
-      "end_sec": 95.68,
-      "duration_sec": 8.411,
-      "start_frame": 2618,
-      "end_frame": 2870
+      "speech_dur_sec": 8.708,
+      "start_sec": 99.145,
+      "end_sec": 109.053,
+      "duration_sec": 9.908,
+      "start_frame": 2974,
+      "end_frame": 3272
     }
-  ],
-  "cover": {
-    "year_text": "256 BC",
-    "badge_text": "ZERO DAMS",
-    "kicker_3x4": "256 BC  •  ANCIENT ENGINEERING",
-    "title_3x4": "DUJIANGYAN",
-    "sub_3x4": "ZERO DAMS · 2,280 YEARS",
-    "footer_3x4": "STILL FEEDING 10 MILLION PEOPLE TODAY"
-  },
-  "kokoro_speed": 1.12
+  ]
 }

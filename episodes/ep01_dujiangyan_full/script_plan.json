@@ -1,0 +1,1999 @@
+{
+  "episode_id": "ep01_dujiangyan_full",
+  "channel": "BRONZE & JADE",
+  "title": "The 2,200-Year-Old Machine That Still Feeds 10 Million People — Without a Dam",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "voice": "cosyvoice:Fun-CosyVoice3-0.5B",
+  "kokoro_voice": "am_michael",
+  "kokoro_speed": 1.12,
+  "cosyvoice_speed": 1.0,
+  "lead_in_sec": 0.25,
+  "cover": {
+    "year_text": "256 BC",
+    "badge_text": "ZERO DAMS",
+    "kicker_3x4": "256 BC  •  ANCIENT ENGINEERING",
+    "title_3x4": "DUJIANGYAN",
+    "sub_3x4": "ZERO DAMS · 2,280 YEARS",
+    "footer_3x4": "STILL FEEDING 10 MILLION PEOPLE TODAY"
+  },
+  "masters": [
+    {
+      "id": "m1_river_valley",
+      "image_file": "masters/m1_river_valley.jpg",
+      "image_prompt": "Wide establishing view of the Min River valley in Sichuan emerging from steep mountain gorges onto fertile plains with a small thatched village on the right bank, empty landscape with NO characters or people."
+    },
+    {
+      "id": "m2_worksite_bank",
+      "image_file": "masters/m2_worksite_bank.jpg",
+      "image_prompt": "Ancient Chinese riverbank construction yard beside the rushing Min River, stacked woven bamboo cages, piles of grey river cobbles, and timber tripods along a gravel shore, empty worksite with NO characters or people."
+    },
+    {
+      "id": "m3_cliff_face",
+      "image_file": "masters/m3_cliff_face.jpg",
+      "image_prompt": "Sheer forty-meter towering grey rock cliff face of Mount Yulei rising beside a narrow rocky riverbank and fast teal mountain river, soft overcast daylight, empty scene with NO characters or people."
+    },
+    {
+      "id": "m4_chengdu_map",
+      "image_file": "masters/m4_chengdu_map.jpg",
+      "image_prompt": "Top-angled three-quarter view of an ancient Chinese wooden study table holding a hand-sculpted raised parchment-and-clay relief terrain map showing tall western mountain ridges dropping sharply onto a wide flat eastern river basin, soft warm neutral indoor daylight, NO text, NO letters, NO numbers, empty tabletop with NO characters or people."
+    },
+    {
+      "id": "m5_feishayan_weir",
+      "image_file": "masters/m5_feishayan_weir.jpg",
+      "image_prompt": "Wide angled view of a low curving stone-and-cobble spillway weir separating a deeper narrow turquoise inner irrigation canal on the left from a wide shallow rocky pebble outer riverbed on the right, grassy ridge on the far left foreground, misty hills in the distance, soft overcast daylight, empty scene with NO characters, NO people, NO text."
+    },
+    {
+      "id": "m6_winter_dredge",
+      "image_file": "masters/m6_winter_dredge.jpg",
+      "reference_images": [
+        "masters/m2_worksite_bank.jpg"
+      ],
+      "image_prompt": "Keep the exact hand-drawn black ink linework, warm earthy muted storybook texture, and authentic three-legged lashed wooden tripod (macha) design from image 1. Transform the riverbank into a drained dry winter riverbed dredging site: the entire left and foreground riverbed is completely dry exposed grey river cobbles, pebbles, and tan gravel shoals ready for digging; running diagonally along the right side stands a continuous curved temporary cofferdam wall made of tall lashed three-legged wooden tripods lined with woven bamboo mats and stone cages holding back shallow misty winter turquoise water on the far right; cool overcast pale winter daylight, empty scene with NO characters, NO people, NO text."
+    },
+    {
+      "id": "m7_qin_granary",
+      "image_file": "masters/m7_qin_granary.jpg",
+      "image_prompt": "Wide establishing view of an ancient Warring States Chinese riverfront wooden granary complex with tiled pitched roofs, open timber courtyard dock along a calm turquoise canal, flat-bottom wooden cargo barges moored at the wooden pier, distant misty green hills, soft neutral daylight, empty harbor with NO characters, NO people, NO text."
+    },
+    {
+      "id": "m8_modern_dujiangyan",
+      "image_file": "masters/m8_modern_dujiangyan.jpg",
+      "reference_images": [
+        "../ep01_dujiangyan_pilot/frames/s13_modern_end.jpg"
+      ],
+      "image_prompt": "Keep the exact sweeping mountain gorge, cliffs, river valley curve, and the exact long curved boat-shaped stone Fish Mouth dividing island levee in the center of the river with its side spillway from image 1. COMPLETELY REMOVE the stickman character and walking stick from the left cliff ledge so the left grassy bluff is a completely empty landscape with NO characters or people. Evolve the right bank and far horizon into modern-day Dujiangyan: replace the tiny ancient thatched huts with neat modern Sichuan tiled-roof town houses, lush vibrant emerald-green irrigated farmlands, straight tree-lined canals, and subtle distant pale modern city skyline silhouettes on the far horizon under soft neutral daylight. Empty vista with NO characters, NO people, NO text."
+    }
+  ],
+  "shots": [
+    {
+      "id": "s001_hero_title",
+      "visual_type": "title_scene",
+      "master_plate": "m1_river_valley",
+      "use_character": true,
+      "image_file": "frames/s001_hero_title.jpg",
+      "image_prompt": "Keep the exact mountain gorge, winding river, and valley village from image 1, transformed into a dark monsoon storm with heavy rain streaks and churning muddy floodwaters surging down the bend. Place ONLY ONE single bamboo-hat stickman character from image 2 standing on the rocky foreground cliff ledge on the left, holding a wooden staff and staring down at the raging river.",
+      "pad_after_sec": 0.45,
+      "title_overlay": {
+        "kicker": "BRONZE & JADE  •  ANCIENT ENGINEERING  •  256 BC",
+        "title": "DUJIANGYAN",
+        "subtitle": "THE DAMLESS RIVER ENGINE"
+      },
+      "music_cue": {
+        "type": "bell",
+        "midi": 50,
+        "offset_sec": 0.06,
+        "gain": 0.22
+      },
+      "narration": "In 256 BC, one engineer built a river machine still feeding ten million people today.",
+      "tts_text": "In 256 BC, one engineer built a river machine still feeding ten million people today."
+    },
+    {
+      "id": "s002_no_dam_hook",
+      "visual_type": "scene",
+      "master_plate": "m8_modern_dujiangyan",
+      "use_character": false,
+      "image_file": "frames/s002_no_dam_hook.jpg",
+      "image_prompt": "Keep the exact river dividing levee, green plains, and distant modern skyline from image 1, bathed in bright crisp morning sunlight with clear turquoise water flowing smoothly down both channels. Empty panoramic vista with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "No concrete dam. No steel floodgates. No electric pumps anywhere inside its core."
+    },
+    {
+      "id": "s003_ancient_ruins_contrast",
+      "visual_type": "scene",
+      "master_plate": "m1_river_valley",
+      "use_character": false,
+      "image_file": "frames/s003_ancient_ruins_contrast.jpg",
+      "image_prompt": "Keep the exact mountain valley and river bend from image 1, transformed into a dry parched desert-like dusk with a cracked empty mud riverbed, crumbled ancient stone ruins along the dry bank, and pale dusty sky. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "Almost every giant water system from Babylon, Egypt, and Rome silted up centuries ago."
+    },
+    {
+      "id": "s004_still_running",
+      "visual_type": "scene_stats",
+      "master_plate": "m8_modern_dujiangyan",
+      "image_file": "frames/s002_no_dam_hook.jpg",
+      "pad_after_sec": 0.4,
+      "stats_overlay": {
+        "top": "DUJIANGYAN SYSTEM",
+        "sub": "BUILT 256 BC  •  STILL RUNNING TODAY",
+        "items": [
+          {
+            "num": "2,280+",
+            "label": "YEARS ACTIVE"
+          },
+          {
+            "num": "0",
+            "label": "HIGH DAMS"
+          },
+          {
+            "num": "10M+",
+            "label": "PEOPLE FED"
+          }
+        ]
+      },
+      "narration": "Dujiangyan never stopped. Over two thousand two hundred years later, it runs daily.",
+      "tts_text": "Doo-jyang-yen never stopped. Over two thousand two hundred years later, it runs daily."
+    },
+    {
+      "id": "s005_quake_flashforward",
+      "visual_type": "scene",
+      "master_plate": "m8_modern_dujiangyan",
+      "use_character": true,
+      "image_file": "frames/s005_quake_flashforward.jpg",
+      "image_prompt": "Keep the exact river levee and mountain valley from image 1, transformed into a dramatic dusty grey afternoon with rising dust plumes over the distant hills and rippling shockwaves across the river surface. Place ONLY ONE single bamboo-hat stickman character from image 2 bracing on the left embankment with knees bent, looking out toward the trembling mountains.",
+      "pad_after_sec": 0.35,
+      "badge": {
+        "top": "MAY 12, 2008",
+        "sub": "WENCHUAN EARTHQUAKE  •  M 8.0",
+        "accent": "#C94A2A"
+      },
+      "narration": "In May 2008, a magnitude eight quake struck thirteen miles from these ancient banks.",
+      "tts_text": "In May 2008, a magnitude eight quake struck thirteen miles from these ancient banks."
+    },
+    {
+      "id": "s006_modern_damage",
+      "visual_type": "scene",
+      "master_plate": "m8_modern_dujiangyan",
+      "use_character": false,
+      "image_file": "frames/s006_modern_damage.jpg",
+      "image_prompt": "Keep the exact river valley and town horizon from image 1, showing cracked modern walls and collapsed temple roofs on the far hillside amid swirling dust clouds while the low stone-and-earth river divider in the center stays completely intact and steady. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "Concrete towers cracked and hillside temples collapsed within ninety terrifying seconds."
+    },
+    {
+      "id": "s007_ancient_holds",
+      "visual_type": "scene",
+      "master_plate": "m8_modern_dujiangyan",
+      "use_character": false,
+      "image_file": "frames/s007_ancient_holds.jpg",
+      "image_prompt": "Keep the exact river dividing island and green channels from image 1, after the dust settles under clear pale sky, showing calm uninterrupted turquoise water splitting cleanly around the stone tip into the irrigation canal. Empty scene with no characters.",
+      "pad_after_sec": 0.4,
+      "narration": "Yet the ancient rock-and-bamboo splitter held firm and saved the valley below."
+    },
+    {
+      "id": "s008_how_question",
+      "visual_type": "scene",
+      "master_plate": "m1_river_valley",
+      "use_character": true,
+      "image_file": "frames/s008_how_question.jpg",
+      "image_prompt": "Keep the exact mountain gorge and river valley from image 1 in soft golden dawn light. Place ONLY ONE single bamboo-hat stickman character from image 2 sitting thoughtfully on the left rocky outcrop holding a wooden stick, overlooking the river curve below.",
+      "pad_after_sec": 0.4,
+      "narration": "How did one governor without steel, cement, or gunpowder outlast modern dams?"
+    },
+    {
+      "id": "s009_rewind_256bc",
+      "visual_type": "scene",
+      "master_plate": "m4_chengdu_map",
+      "use_character": false,
+      "image_file": "frames/s009_rewind_256bc.jpg",
+      "image_prompt": "Keep the exact wooden war-room table and sculpted parchment relief terrain map from image 1, bathed in warm flickering oil-lamp light casting dramatic shadows across the western mountain ridge and flat eastern basin. Empty tabletop scene with no characters.",
+      "pad_after_sec": 0.35,
+      "badge": {
+        "top": "ACT I  •  THE TRAP",
+        "sub": "THE TIBETAN PLATEAU DROP",
+        "accent": "#D97736"
+      },
+      "music_cue": {
+        "type": "bell",
+        "midi": 53,
+        "offset_sec": 0.06,
+        "gain": 0.18
+      },
+      "narration": "The answer begins with Sichuan's brutal geography in 256 BC.",
+      "tts_text": "The answer begins with Sichwan's brutal geography in 256 BC."
+    },
+    {
+      "id": "s010_tibetan_source",
+      "visual_type": "scene",
+      "master_plate": "m4_chengdu_map",
+      "use_character": true,
+      "image_file": "frames/s010_tibetan_source.jpg",
+      "image_prompt": "Keep the exact wooden table and sculpted mountain-to-plain relief map from image 1 under warm lantern light. Place ONLY ONE single bamboo-hat stickman character from image 2 leaning beside the left edge of the map table, pointing a wooden pointer stick at the steep snow-dusted mountain peaks.",
+      "pad_after_sec": 0.35,
+      "narration": "Snowmelt feeds the Min River high on the eastern edge of the Tibetan Plateau."
+    },
+    {
+      "id": "s011_steep_plunge",
+      "visual_type": "scene",
+      "master_plate": "m3_cliff_face",
+      "use_character": false,
+      "image_file": "frames/s011_steep_plunge.jpg",
+      "image_prompt": "Keep the exact steep rocky gorge cliffs and rushing river from image 1, transformed into a roaring white-water mountain torrent crashing violently over jagged boulders with cold mist spray rising along the canyon walls. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "Inside steep canyons, it plunges downhill like a freight train loaded with boulders."
+    },
+    {
+      "id": "s012_flat_plain_hit",
+      "visual_type": "scene",
+      "master_plate": "m4_chengdu_map",
+      "use_character": true,
+      "image_file": "frames/s012_flat_plain_hit.jpg",
+      "image_prompt": "Keep the exact wooden table and relief terrain map from image 1, showing dark blue water pooling broadly where the narrow mountain gorge meets the flat open plain. Place ONLY ONE single bamboo-hat stickman character from image 2 standing at the lower right side of the table tapping the flat plain basin.",
+      "pad_after_sec": 0.35,
+      "narration": "Then the mountains end, and the river slams onto the flat Chengdu Plain."
+    },
+    {
+      "id": "s013_silt_dump",
+      "visual_type": "scene",
+      "master_plate": "m1_river_valley",
+      "use_character": false,
+      "image_file": "frames/s013_silt_dump.jpg",
+      "image_prompt": "Keep the exact river valley and bend from image 1, showing thick brown muddy shoals, gravel bars, and stranded boulders choking the center of the widened shallow riverbed under overcast grey skies. Empty landscape with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "As the slope flattens, the current slows and dumps millions of tons of gravel."
+    },
+    {
+      "id": "s014_rising_bed",
+      "visual_type": "scene",
+      "master_plate": "m1_river_valley",
+      "use_character": false,
+      "image_file": "frames/s014_rising_bed.jpg",
+      "image_prompt": "Keep the exact valley and thatched village from image 1, transformed into a devastating brown flood overflowing low riverbanks, submerging the golden fields and lapping right up to the wooden fences of the huts under dark storm clouds. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "Gravel raises the riverbed yearly until summer snowmelt bursts over the banks."
+    },
+    {
+      "id": "s015_summer_drown",
+      "visual_type": "scene",
+      "master_plate": "m1_river_valley",
+      "use_character": true,
+      "image_file": "frames/s015_summer_drown.jpg",
+      "image_prompt": "Keep the exact flooded river valley, overflowing brown floodwater, and submerged village huts from image 1 under driving grey rain. Place ONLY ONE single bamboo-hat stickman character from image 2 standing firmly with BOTH feet planted on the flat grassy cliff overlook ground in the lower-left foreground (NOT floating in the air), holding a walking stick and looking grimly down at the drowned rice paddies.",
+      "pad_after_sec": 0.35,
+      "narration": "Every summer, brown floodwater turned the western plain into a dead marsh."
+    },
+    {
+      "id": "s016_eastern_drought",
+      "visual_type": "scene",
+      "master_plate": "m1_river_valley",
+      "use_character": false,
+      "image_file": "frames/s016_eastern_drought.jpg",
+      "image_prompt": "Keep the exact river valley and right-hand village fields from image 1, transformed into a scorching dry spring drought with pale yellow cracked mud, withered brown crops, and a tiny shrunken trickle of water far down in the riverbed. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "Miles east, rich soil baked under spring drought because a ridge blocked water."
+    },
+    {
+      "id": "s017_yulei_wall",
+      "visual_type": "scene",
+      "master_plate": "m3_cliff_face",
+      "use_character": true,
+      "image_file": "frames/s017_yulei_wall.jpg",
+      "image_prompt": "Keep the exact towering grey cliff wall and riverbank from image 1 in dry harsh afternoon sunlight. Place ONLY ONE single bamboo-hat stickman character from image 2 standing small at the base of the massive sheer cliff on the left, tilting his head back to look up at the solid rock barrier.",
+      "pad_after_sec": 0.35,
+      "narration": "Mount Yulei stood like a stone wall trapping water on the wrong side.",
+      "tts_text": "Mount Yoo-lay stood like a stone wall trapping water on the wrong side."
+    },
+    {
+      "id": "s018_dual_curse_stats",
+      "visual_type": "scene_stats",
+      "master_plate": "m1_river_valley",
+      "image_file": "frames/s015_summer_drown.jpg",
+      "pad_after_sec": 0.4,
+      "stats_overlay": {
+        "top": "THE MIN RIVER CURSE",
+        "sub": "TWO OPPOSITE DISASTERS EVERY YEAR",
+        "items": [
+          {
+            "num": "SUMMER",
+            "label": "WEST FLOODS"
+          },
+          {
+            "num": "SPRING",
+            "label": "EAST DROUGHT"
+          },
+          {
+            "num": "TONS",
+            "label": "HEAVY SILT"
+          }
+        ]
+      },
+      "narration": "July drowned the west. April starved the east. Neither side could feed an empire."
+    },
+    {
+      "id": "s019_old_chronicles",
+      "visual_type": "scene",
+      "master_plate": "m4_chengdu_map",
+      "use_character": true,
+      "image_file": "frames/s019_old_chronicles.jpg",
+      "image_prompt": "Keep the exact wooden study table and terrain map from image 1, with several unrolled blank bamboo slip scrolls resting near the map edge under dim warm candlelight. Place ONLY ONE single bamboo-hat stickman character from image 2 seated behind the table reading a blank bamboo scroll.",
+      "pad_after_sec": 0.35,
+      "narration": "Ancient Sichuan records called the valley a swamp where floods erased towns overnight.",
+      "tts_text": "Ancient Sichwan records called the valley a swamp where floods erased towns overnight."
+    },
+    {
+      "id": "s020_hook_transition",
+      "visual_type": "scene",
+      "master_plate": "m1_river_valley",
+      "use_character": false,
+      "image_file": "frames/s020_hook_transition.jpg",
+      "image_prompt": "Keep the exact mountain gorge and valley from image 1 under a brooding slate-grey sky, showing a half-collapsed wooden-and-stone wall shattered across the river bend with white water tearing through the gap. Empty scene with no characters.",
+      "pad_after_sec": 0.4,
+      "narration": "Rulers before Li Bing tried building walls across the river. Every wall died.",
+      "tts_text": "Rulers before Lee Bing tried building walls across the river. Every wall died."
+    },
+    {
+      "id": "s021_qin_conquest",
+      "visual_type": "scene",
+      "master_plate": "m4_chengdu_map",
+      "use_character": false,
+      "image_file": "frames/s021_qin_conquest.jpg",
+      "image_prompt": "Keep the exact wooden war-room table and sculpted relief map from image 1, now scattered with small carved wooden chess-like markers and tiny dark cloth flags planted across the basin in warm torchlight. Empty tabletop scene with no characters.",
+      "pad_after_sec": 0.35,
+      "badge": {
+        "top": "316 BC  •  WARRING STATES",
+        "sub": "THE STATE OF QIN CONQUERS SHU",
+        "accent": "#B84B1D"
+      },
+      "music_cue": {
+        "type": "bell",
+        "midi": 48,
+        "offset_sec": 0.06,
+        "gain": 0.2
+      },
+      "narration": "In 316 BC, the rising State of Qin conquered the chaotic kingdom of Shu.",
+      "tts_text": "In 316 BC, the rising State of Chin conquered the chaotic kingdom of Shoo."
+    },
+    {
+      "id": "s022_war_economy",
+      "visual_type": "scene",
+      "master_plate": "m7_qin_granary",
+      "use_character": false,
+      "image_file": "frames/s022_war_economy.jpg",
+      "image_prompt": "Keep the exact ancient wooden granary buildings and canal pier from image 1, looking half-empty and austere under cool overcast skies, with only a few sparse grain sacks sitting on the dock and empty barges tied up. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "Qin fought six rival kingdoms. Winning demanded one thing above swords: reliable grain.",
+      "tts_text": "Chin fought six rival kingdoms. Winning demanded one thing above swords: reliable grain."
+    },
+    {
+      "id": "s023_logistics_problem",
+      "visual_type": "scene",
+      "master_plate": "m7_qin_granary",
+      "use_character": true,
+      "image_file": "frames/s023_logistics_problem.jpg",
+      "image_prompt": "Keep the exact ancient granary yard and canal dock from image 1 under gloomy grey clouds. Place ONLY ONE single bamboo-hat stickman character from image 2 standing beside an open wooden grain crate in the center foreground, inspecting a tiny handful of damp grain with a worried frown.",
+      "pad_after_sec": 0.35,
+      "narration": "Half-million-man armies emptied granaries fast, while Sichuan floods ruined harvest after harvest.",
+      "tts_text": "Half-million-man armies emptied granaries fast, while Sichwan floods ruined harvest after harvest."
+    },
+    {
+      "id": "s024_straight_dam_idea",
+      "visual_type": "scene",
+      "master_plate": "m2_worksite_bank",
+      "use_character": false,
+      "image_file": "frames/s024_straight_dam_idea.jpg",
+      "image_prompt": "Keep the exact riverbank and distant hills from image 1, showing a crude thick earth-and-stone dam wall built straight across the rushing river from bank to bank, holding back dark swollen muddy water behind it. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "Human instinct is simple: stack rocks across the channel and force water to stop."
+    },
+    {
+      "id": "s025_dam_flaw_one",
+      "visual_type": "scene",
+      "master_plate": "m2_worksite_bank",
+      "use_character": false,
+      "image_file": "frames/s025_dam_flaw_one.jpg",
+      "image_prompt": "Keep the exact riverbank and cross-river stone wall from image 1, showing thick mud banks and piled river cobbles filling the water behind the wall almost up to its top crest, turning the reservoir into a brown gravel flat. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "On the Min River, that triggers three disasters. First, gravel buries the dam."
+    },
+    {
+      "id": "s026_dam_flaw_two",
+      "visual_type": "scene",
+      "master_plate": "m2_worksite_bank",
+      "use_character": false,
+      "image_file": "frames/s026_dam_flaw_two.jpg",
+      "image_prompt": "Keep the exact riverbank and stone dam wall from image 1, now cracking wide open as furious foaming muddy water blasts through a jagged breach in the center, scattering logs and rocks downstream under storm clouds. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "Within summers, stones fill the basin, pressure spikes, and flash floods shatter the wall."
+    },
+    {
+      "id": "s027_dam_flaw_three",
+      "visual_type": "scene",
+      "master_plate": "m1_river_valley",
+      "use_character": false,
+      "image_file": "frames/s027_dam_flaw_three.jpg",
+      "image_prompt": "Keep the exact valley and river bend from image 1, showing a shattered dam sending a towering brown wall of floodwater crashing down onto the riverside village huts and flat-bottom wooden boats smashed on the rocks. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "Worse, a solid wall blocks boat traffic and turns floods into sudden tsunamis."
+    },
+    {
+      "id": "s028_dam_failure_stats",
+      "visual_type": "scene_stats",
+      "master_plate": "m2_worksite_bank",
+      "image_file": "frames/s026_dam_flaw_two.jpg",
+      "pad_after_sec": 0.4,
+      "stats_overlay": {
+        "top": "WHY RIGID DAMS FAILED",
+        "sub": "THREE FATAL FLAWS ON A MOUNTAIN RIVER",
+        "items": [
+          {
+            "num": "SILTS UP",
+            "label": "GRAVEL CHOKES WALL"
+          },
+          {
+            "num": "BURSTS",
+            "label": "FLASH FLOOD BLOWOUT"
+          },
+          {
+            "num": "BLOCKED",
+            "label": "NO BOAT PASSAGE"
+          }
+        ]
+      },
+      "narration": "Fighting a mountain river head-on with brute stone fails. The river always wins."
+    },
+    {
+      "id": "s029_king_zhao_appoints",
+      "visual_type": "scene",
+      "master_plate": "m4_chengdu_map",
+      "use_character": true,
+      "image_file": "frames/s029_king_zhao_appoints.jpg",
+      "image_prompt": "Keep the exact wooden map table and Sichuan relief terrain map from image 1 under warm golden lamp glow. Place ONLY ONE single bamboo-hat stickman character from image 2 standing on the floor BEHIND the far back edge of the wooden table (only waist-up visible behind the table, NEVER standing on top of the table or parchment map), holding a rolled wooden imperial scroll in one hand.",
+      "pad_after_sec": 0.35,
+      "badge": {
+        "top": "256 BC  •  LI BING",
+        "sub": "GOVERNOR OF SHU COMMANDERY",
+        "accent": "#D97736"
+      },
+      "narration": "Around 256 BC, King Zhao of Qin appointed Governor Li Bing to tame Shu.",
+      "tts_text": "Around 256 BC, King Jow of Chin appointed Governor Lee Bing to tame Shoo."
+    },
+    {
+      "id": "s030_libing_not_desk",
+      "visual_type": "scene",
+      "master_plate": "m1_river_valley",
+      "use_character": true,
+      "image_file": "frames/s030_libing_not_desk.jpg",
+      "image_prompt": "Keep the exact mountain valley and winding river from image 1 in crisp morning mist. Place ONLY ONE single bamboo-hat stickman character from image 2 standing on the rocky foreground ridge on the left with a walking staff and rolled bamboo map tucked under one arm, studying the river bend intently.",
+      "pad_after_sec": 0.35,
+      "narration": "Li Bing never worked from a palace desk. He hiked every bend himself.",
+      "tts_text": "Lee Bing never worked from a palace desk. He hiked every bend himself."
+    },
+    {
+      "id": "s031_measuring_depths",
+      "visual_type": "scene",
+      "master_plate": "m2_worksite_bank",
+      "use_character": true,
+      "image_file": "frames/s031_measuring_depths.jpg",
+      "image_prompt": "Keep the exact rocky riverbank and flowing turquoise river from image 1 in clear morning daylight. Place ONLY ONE single bamboo-hat stickman character from image 2 crouched near the water's edge on the left bank dipping a long marked bamboo pole straight down into the river to measure depth.",
+      "pad_after_sec": 0.35,
+      "narration": "He timed flood peaks, measured gravel shoals, and tracked where heavy boulders rolled."
+    },
+    {
+      "id": "s032_observing_bends",
+      "visual_type": "scene",
+      "master_plate": "m1_river_valley",
+      "use_character": false,
+      "image_file": "frames/s032_observing_bends.jpg",
+      "image_prompt": "Keep the exact curved river valley from image 1, highlighting the sharp river bend where deep dark-blue water hugs the concave outer rock bank while tan gravel bars settle smoothly along the shallower inner curve in bright daylight. Empty landscape with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "Then he spotted a principle fluid engineers still teach: curving rivers sort themselves."
+    },
+    {
+      "id": "s033_bend_physics_hint",
+      "visual_type": "scene",
+      "master_plate": "m3_cliff_face",
+      "use_character": true,
+      "image_file": "frames/s033_bend_physics_hint.jpg",
+      "image_prompt": "Keep the exact cliff wall and swirling river current from image 1 under clear sunlight, with crisp hand-drawn blue current swirls visible on the water surface. Place ONLY ONE single bamboo-hat stickman character from image 2 standing on the foreground stone ledge pointing down at the swirling water curve.",
+      "pad_after_sec": 0.35,
+      "narration": "Around a bend, fast top water swings outward while heavy silt pushes opposite."
+    },
+    {
+      "id": "s034_throw_out_dam",
+      "visual_type": "scene",
+      "master_plate": "m2_worksite_bank",
+      "use_character": true,
+      "image_file": "frames/s034_throw_out_dam.jpg",
+      "image_prompt": "Keep the exact riverbank clearing from image 1 in warm bright daylight. Place ONLY ONE single bamboo-hat stickman character from image 2 standing in the center foreground, holding out both hands in a decisive splitting gesture while looking confidently toward the river.",
+      "pad_after_sec": 0.35,
+      "narration": "That insight flipped the problem upside down. Li Bing threw out the dam.",
+      "tts_text": "That insight flipped the problem upside down. Lee Bing threw out the dam."
+    },
+    {
+      "id": "s035_three_part_concept",
+      "visual_type": "scene",
+      "master_plate": "m4_chengdu_map",
+      "use_character": true,
+      "image_file": "frames/s035_three_part_concept.jpg",
+      "image_prompt": "Keep the exact wooden table and terrain relief map from image 1 under crisp bright light, showing a small sculpted clay island wedge placed right in the middle of the river bend on the map. Place ONLY ONE single bamboo-hat stickman character from image 2 leaning over the map placing a tiny clay wedge.",
+      "pad_after_sec": 0.35,
+      "narration": "Instead of blocking the river, he guided it through three linked gravity pieces."
+    },
+    {
+      "id": "s036_preview_part1",
+      "visual_type": "scene",
+      "master_plate": "m1_river_valley",
+      "use_character": false,
+      "image_file": "frames/s036_preview_part1.jpg",
+      "image_prompt": "Keep the exact river valley and mountain gorge from image 1 in crisp morning sunlight, building a long low streamlined wedge-shaped stone-and-earth dividing dike island anchored solidly down the middle of the river bend to split the turquoise water cleanly into two parallel channels (NO boats, NO ships, NO huts on the island). Empty vista with no characters.",
+      "pad_after_sec": 0.3,
+      "narration": "First: Yuzui, the Fish Mouth island, splitting the river into two channels.",
+      "tts_text": "First: Yoo-zway, the Fish Mouth island, splitting the river into two channels."
+    },
+    {
+      "id": "s037_preview_part2",
+      "visual_type": "scene",
+      "master_plate": "m5_feishayan_weir",
+      "use_character": false,
+      "image_file": "frames/s037_preview_part2.jpg",
+      "image_prompt": "Keep the exact low curving cobble spillway weir and twin channels from image 1 in crisp daylight, showing excess foaming river water gently spilling sideways over the low stone crest into the wide rocky outer bed. Empty scene with no characters.",
+      "pad_after_sec": 0.3,
+      "narration": "Second: Feishayan, a low side spillway dumping excess floodwater and boulders.",
+      "tts_text": "Second: Fay-shah-yen, a low side spillway dumping excess floodwater and boulders."
+    },
+    {
+      "id": "s038_preview_part3",
+      "visual_type": "scene",
+      "master_plate": "m3_cliff_face",
+      "use_character": false,
+      "image_file": "frames/s038_preview_part3.jpg",
+      "image_prompt": "Keep the exact rocky cliff face and river bank from image 1, showing a clean narrow canyon throat carved straight through the rock spur with calm blue water pouring through toward sunlit green fields beyond. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "Third: Baopingkou, a narrow rock throat carved straight through solid mountain stone.",
+      "tts_text": "Third: Bow-ping-koh, a narrow rock throat carved straight through solid mountain stone."
+    },
+    {
+      "id": "s039_three_parts_stats",
+      "visual_type": "scene_stats",
+      "master_plate": "m1_river_valley",
+      "image_file": "frames/s036_preview_part1.jpg",
+      "pad_after_sec": 0.4,
+      "stats_overlay": {
+        "top": "THE THREE-PART ENGINE",
+        "sub": "GRAVITY + GEOMETRY  •  ZERO MOVING PARTS",
+        "items": [
+          {
+            "num": "YUZUI",
+            "label": "SPLITS FLOW"
+          },
+          {
+            "num": "FEISHAYAN",
+            "label": "EJECTS SILT"
+          },
+          {
+            "num": "BAOPINGKOU",
+            "label": "CAPS FLOOD"
+          }
+        ]
+      },
+      "narration": "No gates to jam, no hinges to rust, no walls to burst—pure geometry."
+    },
+    {
+      "id": "s040_first_hurdle",
+      "visual_type": "scene",
+      "master_plate": "m2_worksite_bank",
+      "use_character": true,
+      "image_file": "frames/s040_first_hurdle.jpg",
+      "image_prompt": "Keep the exact riverbank worksite and roaring river from image 1 under brisk windy skies with choppy white-capped current. Place ONLY ONE single bamboo-hat stickman character from image 2 standing on the rocky shore staring out at the fast-moving water with hands on hips.",
+      "pad_after_sec": 0.35,
+      "narration": "Elegant on paper—now how do you build an island inside a roaring torrent?"
+    },
+    {
+      "id": "s041_no_concrete_hook",
+      "visual_type": "scene",
+      "master_plate": "m2_worksite_bank",
+      "use_character": false,
+      "image_file": "frames/s041_no_concrete_hook.jpg",
+      "image_prompt": "Keep the exact riverbank worksite from image 1 in daylight, focusing on raw local materials piled neatly along the shore: fresh green cut bamboo stalks, smooth grey river cobbles, and rough pine logs tied with hemp rope. Empty scene with no characters.",
+      "pad_after_sec": 0.4,
+      "narration": "Li Bing had no cement or steel cranes—only stones, pine timber, and bamboo.",
+      "tts_text": "Lee Bing had no cement or steel cranes—only stones, pine timber, and bamboo."
+    },
+    {
+      "id": "s042_bamboo_invention",
+      "visual_type": "scene",
+      "master_plate": "m2_worksite_bank",
+      "use_character": true,
+      "image_file": "frames/s042_bamboo_invention.jpg",
+      "image_prompt": "Keep the exact riverbank worksite with bamboo cages and stone piles from image 1 in crisp morning daylight. Place ONLY ONE single bamboo-hat stickman character from image 2 kneeling beside a long woven bamboo cylinder in the center foreground, weaving tough bamboo strips tightly together.",
+      "pad_after_sec": 0.35,
+      "badge": {
+        "top": "ACT II  •  THE FISH MOUTH",
+        "sub": "BAMBOO CAGES & FLUID PHYSICS",
+        "accent": "#2E8B6E"
+      },
+      "music_cue": {
+        "type": "bell",
+        "midi": 52,
+        "offset_sec": 0.06,
+        "gain": 0.2
+      },
+      "narration": "So Li Bing's crews turned the weakness of local materials into a shock-absorbing superpower.",
+      "tts_text": "So Lee Bing's crews turned the weakness of local materials into a shock-absorbing superpower."
+    },
+    {
+      "id": "s043_zhulong_cages",
+      "visual_type": "scene",
+      "master_plate": "m2_worksite_bank",
+      "use_character": true,
+      "image_file": "frames/s043_zhulong_cages.jpg",
+      "image_prompt": "Keep the exact riverbank worksite from image 1 in warm daylight, showing long sausage-shaped woven bamboo baskets packed tightly to the brim with rounded river stones along the shore. Place ONLY ONE single bamboo-hat stickman character from image 2 standing center-left lifting a heavy grey river stone into an open bamboo cage.",
+      "pad_after_sec": 0.35,
+      "narration": "They wove massive sausage-shaped baskets called zhulong from split green bamboo and packed them tight with river cobbles.",
+      "tts_text": "They wove massive sausage-shaped baskets called joo-long from split green bamboo and packed them tight with river cobbles."
+    },
+    {
+      "id": "s044_gabion_physics",
+      "visual_type": "scene",
+      "master_plate": "m2_worksite_bank",
+      "use_character": false,
+      "image_file": "frames/s044_gabion_physics.jpg",
+      "image_prompt": "Keep the exact riverbank and water edge from image 1, showing a stacked embankment of long stone-filled bamboo cages partially submerged in rushing blue-teal water, with small streams filtering harmlessly between the pebbles while the cages stay firmly planted. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "Loose rocks wash away one by one, and rigid stone walls snap when the ground shifts beneath them."
+    },
+    {
+      "id": "s045_self_settling",
+      "visual_type": "scene",
+      "master_plate": "m2_worksite_bank",
+      "use_character": false,
+      "image_file": "frames/s045_self_settling.jpg",
+      "image_prompt": "Keep the exact riverbank bamboo-cage levee from image 1 under a heavy rushing summer current, showing the flexible woven stone cages settling snugly into the rocky riverbed contour without breaking or washing away. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "A bamboo stone cage bends without snapping, drains pressure, and settles deeper when floodwater scours beneath it."
+    },
+    {
+      "id": "s046_macha_tripods",
+      "visual_type": "scene",
+      "master_plate": "m2_worksite_bank",
+      "use_character": true,
+      "image_file": "frames/s046_macha_tripods.jpg",
+      "image_prompt": "Keep the exact riverbank worksite with tall wooden tripods from image 1 in bright clear sunlight. Place ONLY ONE single bamboo-hat stickman character from image 2 standing beside a row of tall three-legged timber tripods lashed with hemp rope, tightening a wooden crossbar.",
+      "pad_after_sec": 0.35,
+      "narration": "To hold back the current while laying those cages, crews built three-legged wooden frames called macha.",
+      "tts_text": "To hold back the current while laying those cages, crews built three-legged wooden frames called mah-chah."
+    },
+    {
+      "id": "s047_cofferdam_trick",
+      "visual_type": "scene",
+      "master_plate": "m2_worksite_bank",
+      "use_character": false,
+      "image_file": "frames/s047_cofferdam_trick.jpg",
+      "image_prompt": "Keep the exact riverbank and river channel from image 1, showing a long curved row of sturdy wooden tripods standing in shallow river water, weighted down with stone baskets and lined with bamboo mats and packed clay to deflect the current. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "Linked in a row and weighted with rock baskets, bamboo mats, and clay, these tripods acted as portable cofferdams."
+    },
+    {
+      "id": "s048_material_stats",
+      "visual_type": "scene_stats",
+      "master_plate": "m2_worksite_bank",
+      "image_file": "frames/s047_cofferdam_trick.jpg",
+      "pad_after_sec": 0.4,
+      "stats_overlay": {
+        "top": "ANCIENT GABION TOOLKIT",
+        "sub": "100% LOCAL  •  ZERO CONCRETE  •  FLEXIBLE",
+        "items": [
+          {
+            "num": "ZHULONG",
+            "label": "STONE BAMBOO CAGES"
+          },
+          {
+            "num": "MACHA",
+            "label": "TIMBER TRIPODS"
+          },
+          {
+            "num": "CLAY",
+            "label": "WATERTIGHT SEAL"
+          }
+        ]
+      },
+      "narration": "Modern civil engineers still use steel-mesh versions of this exact idea today—they call them gabions."
+    },
+    {
+      "id": "s049_placing_yuzui",
+      "visual_type": "scene",
+      "master_plate": "m1_river_valley",
+      "use_character": true,
+      "image_file": "frames/s049_placing_yuzui.jpg",
+      "image_prompt": "Keep the exact river valley and natural bend from image 1 in bright clear daylight, adding a bare streamlined triangular grey stone-and-cobble dividing levee island down the center of the river bend splitting the stream cleanly into two channels (STRICTLY NO huts, NO buildings, NO houses on the island). Place ONLY ONE single bamboo-hat stickman character from image 2 standing firmly with both feet on the lower-left grassy cliff overlook pointing toward the stone tip with his wooden staff.",
+      "pad_after_sec": 0.35,
+      "narration": "With those cages, Li Bing built a narrow wedge on a river bend: Yuzui, the Fish Mouth.",
+      "tts_text": "With those cages, Lee Bing built a narrow wedge on a river bend: Yoo-zway, the Fish Mouth."
+    },
+    {
+      "id": "s050_two_channels",
+      "visual_type": "scene",
+      "master_plate": "m1_river_valley",
+      "use_character": false,
+      "image_file": "frames/s050_two_channels.jpg",
+      "image_prompt": "Keep the exact river valley with the central Fish Mouth dividing island from image 1, clearly distinguishing a deeper narrow dark-teal inner channel hugging the left mountain bank and a wider shallower pale-blue outer channel on the right side. Empty vista with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "It split the river in two: a deep Inner River for farms, and a wide Outer River for floods."
+    },
+    {
+      "id": "s051_depth_secret",
+      "visual_type": "scene",
+      "master_plate": "m6_winter_dredge",
+      "use_character": true,
+      "image_file": "frames/s051_depth_secret.jpg",
+      "image_prompt": "Keep the exact drained pebble riverbed and flanking banks from image 1 under clear cool daylight, showing the left channel noticeably dug deeper than the wide gravel flat on the right. Place ONLY ONE single bamboo-hat stickman character from image 2 standing inside the deeper left riverbed trench holding a wooden shovel.",
+      "pad_after_sec": 0.35,
+      "narration": "Crews deliberately dug the Inner River bed far deeper than the Outer River bed."
+    },
+    {
+      "id": "s052_gravity_switch_intro",
+      "visual_type": "scene",
+      "master_plate": "m1_river_valley",
+      "use_character": false,
+      "image_file": "frames/s052_gravity_switch_intro.jpg",
+      "image_prompt": "Keep the exact river valley and central dividing levee from image 1 in calm bright spring daylight, showing low crystal-clear turquoise water naturally hugging the deeper inner channel on the left while the wide right channel runs thin. Empty vista with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "Because water seeks the lowest path, that simple depth gap built an automatic seasonal switch."
+    },
+    {
+      "id": "s053_diagram_yuzui",
+      "visual_type": "diagram",
+      "image_file": "frames/s05_diagram_yuzui.jpg",
+      "custom_anim_script": "pipeline/render_yuzui_anim.cjs",
+      "pad_after_sec": 0.35,
+      "narration": "Shaped like a fish's mouth on a natural bend, the Yuzui levee uses fluid physics to sort clean water from heavy silt.",
+      "tts_text": "Shaped like a fish's mouth on a natural bend, the Yoo-zway levee uses fluid physics to sort clean water from heavy silt."
+    },
+    {
+      "id": "s054_diagram_split_cont",
+      "visual_type": "diagram_continuation",
+      "merged_into_prev": true,
+      "pad_after_sec": 0.4,
+      "narration": "In dry months, sixty percent flows inward to farms. In summer floods, sixty percent—and eighty percent of the silt—gets pushed out."
+    },
+    {
+      "id": "s055_how_flip_works",
+      "visual_type": "scene",
+      "master_plate": "m1_river_valley",
+      "use_character": false,
+      "image_file": "frames/s055_how_flip_works.jpg",
+      "image_prompt": "Keep the exact river valley and Fish Mouth dividing island from image 1, transformed into a roaring summer flood where high muddy water swells across the full width of the wide outer channel on the right while the narrow inner channel on the left stays calm and controlled. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "Why does the ratio flip by itself? When snowmelt hits, the river swells far above the narrow inner trough."
+    },
+    {
+      "id": "s056_wide_outer_wins",
+      "visual_type": "scene",
+      "master_plate": "m1_river_valley",
+      "use_character": true,
+      "image_file": "frames/s056_wide_outer_wins.jpg",
+      "image_prompt": "Keep the exact flooded river valley with the central Fish Mouth divider from image 1 under dramatic grey storm clouds. Place ONLY ONE single bamboo-hat stickman character from image 2 standing on the foreground left cliff pointing across toward the wide raging right-hand outer discharge channel.",
+      "pad_after_sec": 0.35,
+      "narration": "At high water, the wide Outer River offers less friction, sweeping most floodwater past the farms."
+    },
+    {
+      "id": "s057_helicoidal_flow",
+      "visual_type": "scene",
+      "master_plate": "m5_feishayan_weir",
+      "use_character": false,
+      "image_file": "frames/s057_helicoidal_flow.jpg",
+      "image_prompt": "Keep the exact curving river bend and cobblestone embankment from image 1, illustrating crisp hand-drawn turquoise surface ripples sweeping toward the deep inner bend while heavy tan silt clouds and rolling pebbles hug the shallower outer curve. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "Even smarter is how it handles gravel. Around a river bend, water twists in a silent corkscrew current."
+    },
+    {
+      "id": "s058_clean_top_dirty_bottom",
+      "visual_type": "scene",
+      "master_plate": "m5_feishayan_weir",
+      "use_character": true,
+      "image_file": "frames/s058_clean_top_dirty_bottom.jpg",
+      "image_prompt": "Keep the exact curving river channel from image 1 in clear daylight, showing clean clear water near the surface of the deep left bank and muddy sediment sweeping right. Place ONLY ONE single bamboo-hat stickman character from image 2 kneeling on the left stone bank scooping up a wooden bowl of clear water.",
+      "pad_after_sec": 0.35,
+      "narration": "Clean top water curves inward to the deep channel, while muddy bottom water drags cobbles outward."
+    },
+    {
+      "id": "s059_two_eight_silt",
+      "visual_type": "scene_stats",
+      "master_plate": "m1_river_valley",
+      "image_file": "frames/s055_how_flip_works.jpg",
+      "pad_after_sec": 0.4,
+      "stats_overlay": {
+        "top": "SELF-REGULATING FLUID LAWS",
+        "sub": "YUZUI 4-6 WATER RULE  •  2-8 SILT RULE",
+        "items": [
+          {
+            "num": "60% IN",
+            "label": "DRY SEASON IRRIGATION"
+          },
+          {
+            "num": "60% OUT",
+            "label": "SUMMER FLOOD RELIEF"
+          },
+          {
+            "num": "80% OUT",
+            "label": "HEAVY SILT REJECTED"
+          }
+        ]
+      },
+      "narration": "Hydrologists call this the four-six water rule and two-eight silt rule—running with zero operators."
+    },
+    {
+      "id": "s060_boats_still_pass",
+      "visual_type": "scene",
+      "master_plate": "m7_qin_granary",
+      "use_character": false,
+      "image_file": "frames/s060_boats_still_pass.jpg",
+      "image_prompt": "Keep the exact ancient timber canal dock and calm turquoise waterway from image 1 in bright sunny afternoon light, showing long wooden timber rafts and loaded cargo boats gliding smoothly along the open damless river channel. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "With no dam in the way, timber rafts and Qin grain barges floated straight through.",
+      "tts_text": "With no dam in the way, timber rafts and Chin grain barges floated straight through."
+    },
+    {
+      "id": "s061_fish_migration",
+      "visual_type": "scene",
+      "master_plate": "m2_worksite_bank",
+      "use_character": false,
+      "image_file": "frames/s061_fish_migration.jpg",
+      "image_prompt": "Keep the exact peaceful riverbank and clear teal river from image 1 in soft golden afternoon light, showing clear shallow ripples with silhouettes of silver river fish swimming upstream past the submerged stone bamboo cages. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "Even migratory fish kept swimming freely upstream—something modern megadams still struggle to solve."
+    },
+    {
+      "id": "s062_not_enough_hook",
+      "visual_type": "scene",
+      "master_plate": "m5_feishayan_weir",
+      "use_character": false,
+      "image_file": "frames/s062_not_enough_hook.jpg",
+      "image_prompt": "Keep the exact narrow inner canal and rocky embankment from image 1, now transformed into a terrifying dark monsoon deluge with angry brown floodwater rising dangerously close to the top of the inner channel bank. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "Yet Yuzui alone could not stop extreme storms. Floodwater still forced into the Inner River.",
+      "tts_text": "Yet Yoo-zway alone could not stop extreme storms. Floodwater still forced into the Inner River."
+    },
+    {
+      "id": "s063_remaining_20_silt",
+      "visual_type": "scene",
+      "master_plate": "m5_feishayan_weir",
+      "use_character": true,
+      "image_file": "frames/s063_remaining_20_silt.jpg",
+      "image_prompt": "Keep the exact curving embankment and swelling inner canal from image 1 under stormy grey clouds with turbulent swirling muddy water. Place ONLY ONE single bamboo-hat stickman character from image 2 standing on the embankment edge watching rolling stones tumble down the fast inner current.",
+      "pad_after_sec": 0.35,
+      "narration": "Even twenty percent of a mountain river's gravel could still bury downstream canals in mud."
+    },
+    {
+      "id": "s064_chapter3_cliffhanger",
+      "visual_type": "scene",
+      "master_plate": "m5_feishayan_weir",
+      "use_character": false,
+      "image_file": "frames/s064_chapter3_cliffhanger.jpg",
+      "image_prompt": "Keep the exact low curving cobble weir separating the inner and outer rivers from image 1 in dramatic moody stormy light, highlighting the intentionally low flat stone spillway lip sitting only waist-high above normal water. Empty scene with no characters.",
+      "pad_after_sec": 0.4,
+      "narration": "Li Bing needed a second safety net—one that flung boulders out with zero moving parts.",
+      "tts_text": "Lee Bing needed a second safety net—one that flung boulders out with zero moving parts."
+    },
+    {
+      "id": "s065_feishayan_intro",
+      "visual_type": "scene",
+      "master_plate": "m5_feishayan_weir",
+      "use_character": true,
+      "image_file": "frames/s065_feishayan_intro.jpg",
+      "image_prompt": "Keep the exact low curving stone spillway weir and twin river channels from image 1 in clear morning daylight. Place ONLY ONE single bamboo-hat stickman character from image 2 standing on the dry embankment crest on the left, gesturing down toward the long low flat cobble weir stretching ahead.",
+      "pad_after_sec": 0.35,
+      "badge": {
+        "top": "ACT III  •  FEISHAYAN",
+        "sub": "THE FLYING SAND SPILLWAY",
+        "accent": "#5A86A8"
+      },
+      "music_cue": {
+        "type": "bell",
+        "midi": 55,
+        "offset_sec": 0.06,
+        "gain": 0.2
+      },
+      "narration": "Seven hundred meters below Yuzui, Li Bing left a deliberate low gap in the dividing wall.",
+      "tts_text": "Seven hundred meters below Yoo-zway, Lee Bing left a deliberate low gap in the dividing wall."
+    },
+    {
+      "id": "s066_why_low_wall",
+      "visual_type": "scene",
+      "master_plate": "m5_feishayan_weir",
+      "use_character": false,
+      "image_file": "frames/s066_why_low_wall.jpg",
+      "image_prompt": "Keep the exact low cobble weir from image 1 in calm bright spring weather, showing clear blue irrigation water flowing briskly along the inner channel completely below the weir lip while the wide rocky outer floodplain stays dry. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "Roughly two hundred meters wide and barely two meters tall, it looked dangerously fragile."
+    },
+    {
+      "id": "s067_normal_day_role",
+      "visual_type": "scene",
+      "master_plate": "m5_feishayan_weir",
+      "use_character": false,
+      "image_file": "frames/s067_normal_day_role.jpg",
+      "image_prompt": "Keep the exact cobble weir and calm turquoise inner channel from image 1 under warm afternoon sunlight, with smooth steady water guided neatly along the inner curve toward the mountain gorge ahead. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "On spring days, that low lip holds every drop inside the Inner River for the farms."
+    },
+    {
+      "id": "s068_storm_surge_hits",
+      "visual_type": "scene",
+      "master_plate": "m5_feishayan_weir",
+      "use_character": false,
+      "image_file": "frames/s068_storm_surge_hits.jpg",
+      "image_prompt": "Keep the exact cobble spillway weir from image 1 during a ferocious dark summer storm, showing swollen muddy brown floodwaters racing down the inner channel and beginning to surge right up to the stone crest. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "When July storms turn the river into roaring mud, Feishayan wakes up.",
+      "tts_text": "When July storms turn the river into roaring mud, Fay-shah-yen wakes up."
+    },
+    {
+      "id": "s069_backpressure_trap",
+      "visual_type": "scene",
+      "master_plate": "m3_cliff_face",
+      "use_character": false,
+      "image_file": "frames/s069_backpressure_trap.jpg",
+      "image_prompt": "Keep the exact narrow carved rock throat at the cliff wall from image 1 during a heavy flood, showing high swirling muddy water piling up and backing up in front of the tight twenty-meter stone opening. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "One hundred and twenty meters downstream sits the tight twenty-meter rock throat of Baopingkou.",
+      "tts_text": "One hundred and twenty meters downstream sits the tight twenty-meter rock throat of Bow-ping-koh."
+    },
+    {
+      "id": "s070_hydraulic_choke",
+      "visual_type": "scene",
+      "master_plate": "m5_feishayan_weir",
+      "use_character": true,
+      "image_file": "frames/s070_hydraulic_choke.jpg",
+      "image_prompt": "Keep the exact curving spillway weir and rising turbulent inner floodwater from image 1 under stormy dark skies. Place ONLY ONE single bamboo-hat stickman character from image 2 standing safely on the high left grassy ridge pointing at the foaming backwater swelling sideways over the low weir.",
+      "pad_after_sec": 0.35,
+      "narration": "Only so much water fits through that gorge, so excess floodwater backs up and climbs."
+    },
+    {
+      "id": "s071_sideways_spill",
+      "visual_type": "scene",
+      "master_plate": "m5_feishayan_weir",
+      "use_character": false,
+      "image_file": "frames/s071_sideways_spill.jpg",
+      "image_prompt": "Keep the exact low stone spillway weir from image 1 in dramatic monsoon action, showing a thick roaring sheet of foaming muddy floodwater pouring sideways right over the entire length of the low weir into the wide rocky outer riverbed. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "Once backed-up water clears the low crest, gravity dumps it sideways into the Outer River."
+    },
+    {
+      "id": "s072_flying_sand_name",
+      "visual_type": "scene",
+      "master_plate": "m5_feishayan_weir",
+      "use_character": false,
+      "image_file": "frames/s072_flying_sand_name.jpg",
+      "image_prompt": "Keep the exact overflowing cobble spillway from image 1 in close dynamic perspective, showing swirling whirlpools lifting rounded grey cobbles, gravel, and heavy brown silt up and tumbling them cleanly over the low weir lip. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "Locals named it the Flying Sand Weir because its spinning vortex launches stones airborne."
+    },
+    {
+      "id": "s073_centrifugal_vortex",
+      "visual_type": "scene",
+      "master_plate": "m5_feishayan_weir",
+      "use_character": true,
+      "image_file": "frames/s073_centrifugal_vortex.jpg",
+      "image_prompt": "Keep the exact curving spillway weir with swirling overflow current from image 1 in dramatic stormy light. Place ONLY ONE single bamboo-hat stickman character from image 2 standing on the safe high rock bank on the left holding a bamboo pole, watching cobbles skip across the submerged weir.",
+      "pad_after_sec": 0.35,
+      "narration": "Curved banks whip the surge sideways, sweeping heavy boulders right over the low stone ridge."
+    },
+    {
+      "id": "s074_catastrophic_fuse",
+      "visual_type": "scene",
+      "master_plate": "m5_feishayan_weir",
+      "use_character": false,
+      "image_file": "frames/s074_catastrophic_fuse.jpg",
+      "image_prompt": "Keep the exact low bamboo-cage-and-stone spillway weir from image 1 under an extreme catastrophic deluge, showing a section of loose bamboo stone cages purposefully parting and washing out sideways to open a massive emergency relief channel into the outer riverbed. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "In extreme floods, Feishayan even worked as a sacrificial engineering fuse.",
+      "tts_text": "And during a once-in-a-century catastrophe, Fay-shah-yen had an even wilder built-in trick: it acted as an engineering fuse."
+    },
+    {
+      "id": "s075_sacrificial_breach",
+      "visual_type": "scene",
+      "master_plate": "m1_river_valley",
+      "use_character": false,
+      "image_file": "frames/s075_sacrificial_breach.jpg",
+      "image_prompt": "Keep the exact river valley and village fields from image 1 under clearing post-storm clouds, showing raging floodwaters safely diverted down the wide right outer riverbed while the village huts and rice fields remain dry and untouched. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "If catastrophic water overwhelmed the weir, the loose bamboo cages gave way to spare Chengdu."
+    },
+    {
+      "id": "s076_cheap_rebuild",
+      "visual_type": "scene",
+      "master_plate": "m2_worksite_bank",
+      "use_character": true,
+      "image_file": "frames/s076_cheap_rebuild.jpg",
+      "image_prompt": "Keep the exact riverbank worksite stacked with fresh bamboo cages and smooth river cobbles from image 1 under bright sunny post-storm skies. Place ONLY ONE single bamboo-hat stickman character from image 2 rolling a freshly packed bamboo stone cage toward the water's edge.",
+      "pad_after_sec": 0.35,
+      "narration": "Rebuilding torn bamboo cages took days. Rebuilding a drowned city took generations."
+    },
+    {
+      "id": "s077_feishayan_stats",
+      "visual_type": "scene_stats",
+      "master_plate": "m5_feishayan_weir",
+      "image_file": "frames/s071_sideways_spill.jpg",
+      "pad_after_sec": 0.4,
+      "stats_overlay": {
+        "top": "FEISHAYAN SPILLWAY SPECS",
+        "sub": "AUTOMATIC PRESSURE-RELIEF & SILT EJECTOR",
+        "items": [
+          {
+            "num": "710m",
+            "label": "BELOW YUZUI"
+          },
+          {
+            "num": "~220m",
+            "label": "WEIR WIDTH"
+          },
+          {
+            "num": "120m",
+            "label": "BEFORE GORGE"
+          }
+        ]
+      },
+      "narration": "Yuzui, Feishayan, and the narrow rock throat form one closed gravity feedback loop.",
+      "tts_text": "Yoo-zway, Fay-shah-yen, and the narrow rock throat form one closed gravity feedback loop."
+    },
+    {
+      "id": "s078_3d_flow_climax",
+      "visual_type": "video_clip",
+      "video_source": "demos/dujiangyan_3d/out/final.mp4",
+      "clip_start_sec": 0.2,
+      "clip_end_sec": 9.8,
+      "pad_after_sec": 0.4,
+      "music_cue": {
+        "type": "bell",
+        "midi": 57,
+        "offset_sec": 0.04,
+        "gain": 0.22
+      },
+      "narration": "Watch it run on autopilot: Yuzui splits the flow, Baopingkou caps intake, and Feishayan flushes excess boulders away.",
+      "tts_text": "Watch it run on autopilot: Yoo-zway splits the flow, Bow-ping-koh caps intake, and Fay-shah-yen flushes excess boulders away."
+    },
+    {
+      "id": "s079_pressure_balance",
+      "visual_type": "scene",
+      "master_plate": "m5_feishayan_weir",
+      "use_character": false,
+      "image_file": "frames/s079_pressure_balance.jpg",
+      "image_prompt": "Keep the exact spillway weir and calm regulated inner canal from image 1 in crisp golden evening light, showing steady measured teal water flowing smoothly downstream toward the rock gap while the outer channel drains peacefully. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "The higher the upstream flood climbs, the harder the spillway dumps it sideways."
+    },
+    {
+      "id": "s080_why_throat_matters",
+      "visual_type": "scene",
+      "master_plate": "m3_cliff_face",
+      "use_character": true,
+      "image_file": "frames/s080_why_throat_matters.jpg",
+      "image_prompt": "Keep the exact massive unbroken grey cliff wall of Mount Yulei beside the river from image 1 in stark overcast light. Place ONLY ONE single bamboo-hat stickman character from image 2 standing at the foot of the sheer stone cliff tapping the solid rock wall with an iron chisel.",
+      "pad_after_sec": 0.35,
+      "narration": "One massive obstacle remained: water still had to pass straight through solid Mount Yulei.",
+      "tts_text": "One massive obstacle remained: water still had to pass straight through solid Mount Yoo-lay."
+    },
+    {
+      "id": "s081_solid_conglomerate",
+      "visual_type": "scene",
+      "master_plate": "m3_cliff_face",
+      "use_character": false,
+      "image_file": "frames/s081_solid_conglomerate.jpg",
+      "image_prompt": "Keep the exact towering Mount Yulei cliff face from image 1 in dramatic side-lighting that emphasizes the dense layered rock seams, steep vertical height, and unyielding solid stone blocking the eastern valley. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "A solid rock spur jutted directly across the eastern exit, standing forty meters high above the water."
+    },
+    {
+      "id": "s082_no_gunpowder_era",
+      "visual_type": "scene",
+      "master_plate": "m3_cliff_face",
+      "use_character": true,
+      "image_file": "frames/s082_no_gunpowder_era.jpg",
+      "image_prompt": "Keep the exact towering grey cliff base and rocky shore from image 1 in cool overcast daylight. Place ONLY ONE single bamboo-hat stickman character from image 2 kneeling on the flat gravel shore in the right foreground inspecting a small simple metal chisel held cleanly in his hands beside a wooden mallet resting on the ground (NO axes, NO floating tools).",
+      "pad_after_sec": 0.35,
+      "narration": "It was 256 BC—a thousand years before gunpowder, two millennia before dynamite."
+    },
+    {
+      "id": "s083_hammer_math",
+      "visual_type": "scene",
+      "master_plate": "m3_cliff_face",
+      "use_character": false,
+      "image_file": "frames/s083_hammer_math.jpg",
+      "image_prompt": "Keep the exact giant sheer stone cliff wall from image 1 in stark daylight, showing only a tiny shallow scratch carved near the bottom of the immense rock face to dramatize the impossible scale. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "Chipping through solid bedrock with hand chisels alone would have taken a lifetime."
+    },
+    {
+      "id": "s084_chapter4_cliffhanger",
+      "visual_type": "scene",
+      "master_plate": "m3_cliff_face",
+      "use_character": true,
+      "image_file": "frames/s084_chapter4_cliffhanger.jpg",
+      "image_prompt": "Keep the exact towering cliff wall beside the cold rushing river from image 1 at twilight dusk, with a freshly stacked pile of dry timber logs leaning against the stone base. Place ONLY ONE single bamboo-hat stickman character from image 2 standing on the rocky bank holding a burning wooden torch.",
+      "pad_after_sec": 0.4,
+      "narration": "So Li Bing weaponized two endless local forces: mountain timber and freezing glacier water.",
+      "tts_text": "So Lee Bing weaponized two endless local forces: mountain timber and freezing glacier water."
+    },
+    {
+      "id": "s085_timber_stacking",
+      "visual_type": "scene",
+      "master_plate": "m3_cliff_face",
+      "use_character": true,
+      "image_file": "frames/s085_timber_stacking.jpg",
+      "image_prompt": "Keep the exact sheer grey cliff wall and rocky riverbank from image 1 in cool late-afternoon light, now showing tall dense stacks of dry pine logs, brushwood, and charcoal piled directly against the base of the rock face. Place ONLY ONE single bamboo-hat stickman character from image 2 standing beside the woodpile stacking a dry timber log against the cliff.",
+      "pad_after_sec": 0.35,
+      "badge": {
+        "top": "ACT IV  •  BAOPINGKOU",
+        "sub": "FIRE, ICE WATER & SOLID ROCK",
+        "accent": "#C94A2A"
+      },
+      "music_cue": {
+        "type": "bell",
+        "midi": 50,
+        "offset_sec": 0.06,
+        "gain": 0.22
+      },
+      "narration": "Each winter, crews hauled dry pine timber and brushwood and stacked it wall-high against the cliff."
+    },
+    {
+      "id": "s086_bonfire_ignite",
+      "visual_type": "scene",
+      "master_plate": "m3_cliff_face",
+      "use_character": true,
+      "image_file": "frames/s086_bonfire_ignite.jpg",
+      "image_prompt": "Keep the exact rocky cliff wall and dark rushing river from image 1 transformed into a pitch-black night lit by a blazing roaring wall of bright orange bonfire flames licking straight up the grey cliff face with rising ember sparks. Place ONLY ONE single bamboo-hat stickman character from image 2 standing back on the left shore shielding his face from the intense heat.",
+      "pad_after_sec": 0.35,
+      "narration": "At dusk they lit massive bonfires, burning the rock face red-hot all night."
+    },
+    {
+      "id": "s087_rock_expansion",
+      "visual_type": "scene",
+      "master_plate": "m3_cliff_face",
+      "use_character": false,
+      "image_file": "frames/s087_rock_expansion.jpg",
+      "image_prompt": "Keep the exact rock cliff surface from image 1 at deep night, glowing fierce cherry-red and orange across the scorched lower rock layer above dying white-hot charcoal embers, with heat ripples rising into the night sky. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "Fierce flames superheated the stone crust, forcing mineral grains to expand under intense pressure."
+    },
+    {
+      "id": "s088_ice_water_fetch",
+      "visual_type": "scene",
+      "master_plate": "m3_cliff_face",
+      "use_character": true,
+      "image_file": "frames/s088_ice_water_fetch.jpg",
+      "image_prompt": "Keep the exact glowing scorched cliff base beside the icy dark river from image 1 at pre-dawn twilight with glowing red embers still smoldering. Place ONLY ONE single bamboo-hat stickman character from image 2 standing near the river edge scooping a heavy wooden bucket full of cold blue-white water from the stream.",
+      "pad_after_sec": 0.35,
+      "narration": "Before dawn, while the cliff still glowed hot, crews scooped icy water from the Min River."
+    },
+    {
+      "id": "s089_thermal_quench",
+      "visual_type": "scene",
+      "master_plate": "m3_cliff_face",
+      "use_character": true,
+      "image_file": "frames/s089_thermal_quench.jpg",
+      "image_prompt": "Keep the exact red-hot glowing cliff face from image 1 at early dawn, exploding with thick billowing white steam clouds and sharp glowing fracture lines spiderwebbing across the stone as cold water splashes onto the hot face. Place ONLY ONE single bamboo-hat stickman character from image 2 on the left bank swinging a wooden bucket to hurl a wide arc of icy water onto the glowing rock.",
+      "pad_after_sec": 0.35,
+      "narration": "They hurled icy water onto the scorching face. Blinding clouds of steam exploded."
+    },
+    {
+      "id": "s090_thermal_shock_physics",
+      "visual_type": "scene",
+      "master_plate": "m3_cliff_face",
+      "use_character": false,
+      "image_file": "frames/s090_thermal_shock_physics.jpg",
+      "image_prompt": "Keep the exact scorched wet cliff face from image 1 under clearing grey dawn mist, showing deep jagged fissures splitting open across the rock wall and heavy angular stone slabs tumbling down into a rubble heap at the base. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "Sudden cooling shrank the outer crust violently, shattering solid stone through sheer thermal shock."
+    },
+    {
+      "id": "s091_iron_chisels_clear",
+      "visual_type": "scene",
+      "master_plate": "m3_cliff_face",
+      "use_character": true,
+      "image_file": "frames/s091_iron_chisels_clear.jpg",
+      "image_prompt": "Keep the exact cracked cliff face and fresh rubble piles from image 1 in crisp morning daylight. Place ONLY ONE single bamboo-hat stickman character from image 2 standing beside the fractured rock wall prying loose cracked slabs off the cliff with a long iron crowbar.",
+      "pad_after_sec": 0.35,
+      "narration": "Workers stepped in with iron chisels and pry bars, peeling cracked slabs away layer by layer."
+    },
+    {
+      "id": "s092_rubble_recycled",
+      "visual_type": "scene",
+      "master_plate": "m2_worksite_bank",
+      "use_character": true,
+      "image_file": "frames/s092_rubble_recycled.jpg",
+      "image_prompt": "Keep the exact riverbank construction yard from image 1 in sunny daytime, now stacked high with freshly quarried grey angular rock chunks beside woven bamboo cages. Place ONLY ONE single bamboo-hat stickman character from image 2 loading fractured grey rock chunks into a woven bamboo basket.",
+      "pad_after_sec": 0.35,
+      "narration": "Nothing went to waste. Broken Mount Yulei rock went straight into Yuzui's bamboo cages.",
+      "tts_text": "Nothing went to waste. Broken Mount Yoo-lay rock went straight into Yoo-zway's bamboo cages."
+    },
+    {
+      "id": "s093_brutal_pace",
+      "visual_type": "scene",
+      "master_plate": "m3_cliff_face",
+      "use_character": false,
+      "image_file": "frames/s093_brutal_pace.jpg",
+      "image_prompt": "Keep the exact towering Mount Yulei cliff face from image 1 in overcast autumn daylight, showing a deep narrow vertical notch slowly starting to bite into the rock ridge with scattered soot marks and stacked timber waiting below. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "Each fire cycle cracked only inches deep. Then crews stacked fresh wood and burned again."
+    },
+    {
+      "id": "s094_eight_years_grind",
+      "visual_type": "scene",
+      "master_plate": "m3_cliff_face",
+      "use_character": true,
+      "image_file": "frames/s094_eight_years_grind.jpg",
+      "image_prompt": "Keep the exact partially carved rock canyon cut in Mount Yulei from image 1 under cold winter light snow flurries, showing smoke drifting from freshly blackened rock walls. Place ONLY ONE single bamboo-hat stickman character from image 2 standing on a rocky ledge holding a soot-stained hammer while wiping his brow.",
+      "pad_after_sec": 0.35,
+      "narration": "Through summers and freezing winters, thousands of workers repeated that cycle for eight brutal years."
+    },
+    {
+      "id": "s095_breakthrough_moment",
+      "visual_type": "scene",
+      "master_plate": "m3_cliff_face",
+      "use_character": false,
+      "image_file": "frames/s095_breakthrough_moment.jpg",
+      "image_prompt": "Keep the exact towering cliff ridge from image 1 in radiant golden sunrise light, now completely sliced clean through by a dramatic vertical twenty-meter-wide gorge with turquoise water rushing triumphantly through the brand-new stone channel toward sunlit green fields beyond. Empty scene with no characters.",
+      "pad_after_sec": 0.4,
+      "music_cue": {
+        "type": "harp",
+        "offset_sec": 0.08,
+        "gain": 0.24
+      },
+      "narration": "Finally, the last rock wall broke, and cold water poured through Mount Yulei onto the plains.",
+      "tts_text": "Finally, the last rock wall broke, and cold water poured through Mount Yoo-lay onto the plains."
+    },
+    {
+      "id": "s096_lidui_island",
+      "visual_type": "scene",
+      "master_plate": "m3_cliff_face",
+      "use_character": false,
+      "image_file": "frames/s096_lidui_island.jpg",
+      "image_prompt": "Keep the exact newly carved cliff canyon from image 1 in crisp wide daylight, showing the severed green-topped rock hill now standing detached as an independent crag on the left side of the clean turquoise channel. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "The cut severed the mountain's tip into an isolated crag called Lidui—the Detached Hill.",
+      "tts_text": "The cut severed the mountain's tip into an isolated crag called Lee-dway—the Detached Hill."
+    },
+    {
+      "id": "s097_baopingkou_stats",
+      "visual_type": "scene_stats",
+      "master_plate": "m3_cliff_face",
+      "image_file": "frames/s095_breakthrough_moment.jpg",
+      "pad_after_sec": 0.4,
+      "stats_overlay": {
+        "top": "BAOPINGKOU GORGE",
+        "sub": "FIRE + ICE WATER + IRON CHISELS",
+        "items": [
+          {
+            "num": "20m",
+            "label": "THROAT WIDTH"
+          },
+          {
+            "num": "40m",
+            "label": "ROCK DEPTH"
+          },
+          {
+            "num": "8 YRS",
+            "label": "TO CARVE"
+          }
+        ]
+      },
+      "narration": "Twenty meters wide, forty meters deep, carved from bedrock without explosives: Baopingkou, the Bottleneck.",
+      "tts_text": "Twenty meters wide, forty meters deep, carved from bedrock without explosives: Bow-ping-koh, the Bottleneck."
+    },
+    {
+      "id": "s098_why_so_narrow",
+      "visual_type": "scene",
+      "master_plate": "m3_cliff_face",
+      "use_character": true,
+      "image_file": "frames/s098_why_so_narrow.jpg",
+      "image_prompt": "Keep the exact sheer grey rock cliff gorge and fast turquoise water from image 1 in bright clear daylight, showing a clean narrow vertical canyon cut opening straight through the cliff wall. Place ONLY ONE single bamboo-hat stickman character from image 2 standing safely with BOTH feet firmly on the solid flat rocky riverbank shore on the left foreground pointing toward the narrow gorge opening (NO planks, NO footbridges, NO floating beams).",
+      "pad_after_sec": 0.35,
+      "narration": "Keeping that gap twenty meters wide was not laziness—it was the system's master valve."
+    },
+    {
+      "id": "s099_bottle_neck_analogy",
+      "visual_type": "scene",
+      "master_plate": "m5_feishayan_weir",
+      "use_character": false,
+      "image_file": "frames/s099_bottle_neck_analogy.jpg",
+      "image_prompt": "Keep the exact Feishayan spillway and inner channel from image 1 during a bright summer surge, showing the narrow distant gorge holding back the surge so excess water cleanly crests sideways over the low stone spillway into the outer river. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "Like a bottle's narrow neck, Baopingkou sets a hard ceiling on water entering Chengdu.",
+      "tts_text": "Like a bottle's narrow neck, Bow-ping-koh sets a hard ceiling on water entering Chengdu."
+    },
+    {
+      "id": "s100_too_wide_danger",
+      "visual_type": "scene",
+      "master_plate": "m1_river_valley",
+      "use_character": false,
+      "image_file": "frames/s100_too_wide_danger.jpg",
+      "image_prompt": "Keep the exact river valley and village farmland from image 1 under ominous grey rain clouds, showing brown muddy floodwater spilling destructively over canal banks into golden crops to visualize what would happen if the intake were too wide. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "Carve it too wide, and summer floods roar straight into the lowland farms."
+    },
+    {
+      "id": "s101_too_narrow_danger",
+      "visual_type": "scene",
+      "master_plate": "m1_river_valley",
+      "use_character": false,
+      "image_file": "frames/s101_too_narrow_danger.jpg",
+      "image_prompt": "Keep the exact valley and village rice paddies from image 1 under a harsh bleached dry sky, showing parched dusty irrigation ditches and drooping yellow crops to visualize the risk of an undersized intake. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "Leave it too narrow, and spring crops starve when rice seedlings need water most."
+    },
+    {
+      "id": "s102_goldilocks_throat",
+      "visual_type": "scene",
+      "master_plate": "m1_river_valley",
+      "use_character": false,
+      "image_file": "frames/s102_goldilocks_throat.jpg",
+      "image_prompt": "Keep the exact valley and village farmland from image 1 in lush sunny spring daylight, showing neat branching blue-teal irrigation canals glistening between vibrant green and golden terraced rice fields. Empty panoramic vista with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "At twenty meters, Baopingkou hit the sweet spot—feeding gravity canals across the plain.",
+      "tts_text": "At twenty meters, Bow-ping-koh hit the sweet spot—feeding gravity canals across the plain."
+    },
+    {
+      "id": "s103_fan_network",
+      "visual_type": "scene",
+      "master_plate": "m4_chengdu_map",
+      "use_character": true,
+      "image_file": "frames/s103_fan_network.jpg",
+      "image_prompt": "Keep the exact wooden table and Chengdu Plain terrain relief map from image 1 in warm bright light, now showing a delicate branching fan of thin turquoise water channels fanning outward across the entire flat eastern basin from the narrow rock notch. Place ONLY ONE single bamboo-hat stickman character from image 2 tracing the branching turquoise canals with his wooden pointer.",
+      "pad_after_sec": 0.35,
+      "narration": "Beyond the throat, the plain tilts gently southeast, pulling water naturally through branching canals."
+    },
+    {
+      "id": "s104_zero_pumps",
+      "visual_type": "scene",
+      "master_plate": "m1_river_valley",
+      "use_character": true,
+      "image_file": "frames/s104_zero_pumps.jpg",
+      "image_prompt": "Keep the exact lush green irrigated valley village from image 1 in bright afternoon sunlight with clear water flowing smoothly through small wooden sluice gates into terraced paddies. Place ONLY ONE single bamboo-hat stickman character from image 2 standing beside a small field canal lifting a simple wooden sluice board.",
+      "pad_after_sec": 0.35,
+      "narration": "Farmers simply lifted wooden boards to flood paddies—no waterwheels, no oxen, zero pumps."
+    },
+    {
+      "id": "s105_complete_headworks",
+      "visual_type": "scene",
+      "master_plate": "m1_river_valley",
+      "use_character": false,
+      "image_file": "frames/s105_complete_headworks.jpg",
+      "image_prompt": "Keep the exact sweeping mountain-to-plain river valley from image 1 in crisp golden sunset light, showing the complete working Dujiangyan headworks: sleek Fish Mouth divider, low spillway, carved mountain notch, and thriving green village fields. Empty vista with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "The hardware stood complete: Yuzui split flow, Feishayan dumped gravel, and Baopingkou metered intake.",
+      "tts_text": "The hardware stood complete: Yoo-zway split flow, Fay-shah-yen dumped gravel, and Bow-ping-koh metered intake."
+    },
+    {
+      "id": "s106_hardware_not_enough",
+      "visual_type": "scene",
+      "master_plate": "m6_winter_dredge",
+      "use_character": false,
+      "image_file": "frames/s106_hardware_not_enough.jpg",
+      "image_prompt": "Keep the exact wide pebble riverbed and banks from image 1 under a pale chilly winter overcast sky, showing fresh sandbars and piles of round grey river stones creeping back across the dry inner channel floor. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "Yet hardware alone never lasts two millennia. Every summer still dropped fresh river gravel."
+    },
+    {
+      "id": "s107_silt_creep",
+      "visual_type": "scene",
+      "master_plate": "m6_winter_dredge",
+      "use_character": true,
+      "image_file": "frames/s107_silt_creep.jpg",
+      "image_prompt": "Keep the exact dry winter cobblestone riverbed from image 1 under misty grey light, showing frayed split bamboo cages along the edge and thick layers of tan gravel filling the channel bottom. Place ONLY ONE single bamboo-hat stickman character from image 2 kneeling on the dry cobbles examining a worn frayed bamboo cage.",
+      "pad_after_sec": 0.35,
+      "narration": "Bamboo rots within seasons, and twenty percent of mountain silt will slowly choke any bed."
+    },
+    {
+      "id": "s108_chapter5_cliffhanger",
+      "visual_type": "scene",
+      "master_plate": "m6_winter_dredge",
+      "use_character": false,
+      "image_file": "frames/s108_chapter5_cliffhanger.jpg",
+      "image_prompt": "Keep the exact drained winter riverbed from image 1 in crisp cold morning light, highlighting a dark long weathered iron bar half-exposed beneath wet gravel in the center of the channel trench. Empty scene with no characters.",
+      "pad_after_sec": 0.4,
+      "narration": "So Li Bing built something even harder: a maintenance system that outlived every dynasty.",
+      "tts_text": "So Lee Bing built something even harder: a maintenance system that outlived every dynasty."
+    },
+    {
+      "id": "s109_suixiu_ritual",
+      "visual_type": "scene",
+      "master_plate": "m6_winter_dredge",
+      "use_character": true,
+      "image_file": "frames/s109_suixiu_ritual.jpg",
+      "image_prompt": "Keep the exact dry winter riverbed behind the timber tripod cofferdam wall from image 1 under crisp pale winter morning mist. Place ONLY ONE single bamboo-hat stickman character from image 2 standing in the center of the exposed pebble trench lifting a wooden shovel full of wet gravel.",
+      "pad_after_sec": 0.35,
+      "badge": {
+        "top": "ACT V  •  THE OPERATING SYSTEM",
+        "sub": "SUIXIU ANNUAL WINTER MAINTENANCE",
+        "accent": "#2E8B6E"
+      },
+      "music_cue": {
+        "type": "bell",
+        "midi": 52,
+        "offset_sec": 0.06,
+        "gain": 0.2
+      },
+      "narration": "Other empires built one-time monuments. Dujiangyan turned annual maintenance into sacred law.",
+      "tts_text": "Other empires built one-time monuments. Doo-jyang-yen turned annual maintenance into sacred law."
+    },
+    {
+      "id": "s110_winter_block_inner",
+      "visual_type": "scene",
+      "master_plate": "m6_winter_dredge",
+      "use_character": false,
+      "image_file": "frames/s110_winter_block_inner.jpg",
+      "image_prompt": "Keep the exact winter riverbed and timber macha tripod cofferdam wall from image 1 under clear chilly blue winter skies, clearly showing the tripod barrier temporarily diverting all low winter river flow into the right outer channel so the left inner bed sits completely dry. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "Every late autumn, crews dropped wooden macha tripods across the Inner River to drain it dry.",
+      "tts_text": "Every late autumn, crews dropped wooden mah-chah tripods across the Inner River to drain it dry."
+    },
+    {
+      "id": "s111_dredging_crews",
+      "visual_type": "scene",
+      "master_plate": "m6_winter_dredge",
+      "use_character": true,
+      "image_file": "frames/s111_dredging_crews.jpg",
+      "image_prompt": "Keep the exact drained winter pebble riverbed behind the wooden cofferdam from image 1 in brisk morning sunlight. Place the bamboo-hat stickman protagonist from image 2 in the left foreground supervising with a staff, with four smaller distant stickman workers digging out gravel with shovels and baskets across the dry channel bed.",
+      "pad_after_sec": 0.35,
+      "narration": "Hundreds of villagers walked onto dry stones to haul out silt and weave fresh bamboo cages."
+    },
+    {
+      "id": "s112_cheat_problem",
+      "visual_type": "scene",
+      "master_plate": "m6_winter_dredge",
+      "use_character": true,
+      "image_file": "frames/s112_cheat_problem.jpg",
+      "image_prompt": "Keep the exact half-dug winter gravel trench from image 1 under flat grey winter clouds, showing uneven gravel mounds left behind on the riverbed. Place ONLY ONE single bamboo-hat stickman character from image 2 standing on a gravel mound leaning skeptically on his shovel while staring down at the mud.",
+      "pad_after_sec": 0.35,
+      "narration": "Digging freezing mud is brutal work. How do you stop crews from quitting too shallow?"
+    },
+    {
+      "id": "s113_wotie_reveal",
+      "visual_type": "scene",
+      "master_plate": "m6_winter_dredge",
+      "use_character": true,
+      "image_file": "frames/s113_wotie_reveal.jpg",
+      "image_prompt": "Keep the exact freshly excavated deep winter riverbed trench from image 1 in crisp sunlight, revealing a thick dark cast-iron benchmark bar lying horizontally across the very bottom of the gravel pit. Place ONLY ONE single bamboo-hat stickman character from image 2 crouched beside the exposed dark iron bar tapping it with his shovel blade.",
+      "pad_after_sec": 0.35,
+      "narration": "Their fix was genius: bury permanent depth markers—later cast as heavy iron bars called wotie.",
+      "tts_text": "Their fix was genius: bury permanent depth markers—later cast as heavy iron bars called wwo-tyeh."
+    },
+    {
+      "id": "s114_wotie_rule",
+      "visual_type": "scene",
+      "master_plate": "m6_winter_dredge",
+      "use_character": false,
+      "image_file": "frames/s114_wotie_rule.jpg",
+      "image_prompt": "Keep the exact deep clean winter trench from image 1 in crisp clear sunlight, showcasing two heavy weathered iron bars cleanly uncovered along the flat swept gravel floor at the exact bottom elevation. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "The rule was foolproof: keep digging until shovels hit iron. No bar exposed, no approval."
+    },
+    {
+      "id": "s115_six_word_maxim",
+      "visual_type": "scene_stats",
+      "master_plate": "m6_winter_dredge",
+      "image_file": "frames/s113_wotie_reveal.jpg",
+      "pad_after_sec": 0.4,
+      "stats_overlay": {
+        "top": "THE SIX-CHARACTER MAXIM",
+        "sub": "CARVED AT ERWANG TEMPLE  •  SHEN TAO TAN, DI ZUO YAN",
+        "items": [
+          {
+            "num": "DIG DEEP",
+            "label": "DREDGE TO IRON BARS"
+          },
+          {
+            "num": "BUILD LOW",
+            "label": "KEEP SPILLWAY LOW"
+          },
+          {
+            "num": "EVERY YR",
+            "label": "WINTER SUIXIU"
+          }
+        ]
+      },
+      "narration": "Erwang Temple carved the entire manual in six characters: deeply dredge shoals, keep weirs low.",
+      "tts_text": "Ur-wahng Temple carved the entire manual in six characters: deeply dredge shoals, keep weirs low."
+    },
+    {
+      "id": "s116_why_both_matter",
+      "visual_type": "scene",
+      "master_plate": "m5_feishayan_weir",
+      "use_character": false,
+      "image_file": "frames/s116_why_both_matter.jpg",
+      "image_prompt": "Keep the exact Feishayan weir and inner channel from image 1 in clear bright light, contrasting a deep cleanly excavated inner bed below against a neat modest low cobble spillway crest beside it. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "Deep channels pull sixty percent of spring water. Low Feishayan lets summer floods escape.",
+      "tts_text": "Deep channels pull sixty percent of spring water. Low Fay-shah-yen lets summer floods escape."
+    },
+    {
+      "id": "s117_eight_word_rule",
+      "visual_type": "scene",
+      "master_plate": "m1_river_valley",
+      "use_character": true,
+      "image_file": "frames/s117_eight_word_rule.jpg",
+      "image_prompt": "Keep the exact winding river valley from image 1 in crisp clear morning light, showing smooth streamlined river bends free of jagged rock obstacles. Place ONLY ONE single bamboo-hat stickman character from image 2 standing on the foreground left bluff tracing the graceful S-curve of the river in the air with his staff.",
+      "pad_after_sec": 0.35,
+      "narration": "A second motto guided repairs: trim corners at bends, hollow the center in straight stretches."
+    },
+    {
+      "id": "s118_swap_outer_channel",
+      "visual_type": "scene",
+      "master_plate": "m6_winter_dredge",
+      "use_character": false,
+      "image_file": "frames/s118_swap_outer_channel.jpg",
+      "image_prompt": "Keep the exact winter riverbed worksite from image 1 under bright late-winter sunlight, showing the wooden tripod cofferdam dismantled on the left while clear spring water rushes back into the freshly cleaned inner channel. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "After cleaning the Inner River, crews shifted tripods to dry and repair the Outer channel."
+    },
+    {
+      "id": "s119_spring_release",
+      "visual_type": "scene",
+      "master_plate": "m2_worksite_bank",
+      "use_character": true,
+      "image_file": "frames/s119_spring_release.jpg",
+      "image_prompt": "Keep the exact riverbank and timber tripod cofferdam from image 1 under bright festive spring morning skies, showing rushing sparkling turquoise water bursting forward as a timber tripod collapses away cleanly. Place ONLY ONE single bamboo-hat stickman character from image 2 on the safe left shore pulling a stout hemp rope to release the tripod barrier.",
+      "pad_after_sec": 0.35,
+      "music_cue": {
+        "type": "harp",
+        "offset_sec": 0.08,
+        "gain": 0.22
+      },
+      "narration": "Every April at Qingming, crews pulled ropes, dropped the tripods, and released spring water.",
+      "tts_text": "Every April at Ching-ming, crews pulled ropes, dropped the tripods, and released spring water."
+    },
+    {
+      "id": "s120_water_release_festival",
+      "visual_type": "scene",
+      "master_plate": "m1_river_valley",
+      "use_character": false,
+      "image_file": "frames/s120_water_release_festival.jpg",
+      "image_prompt": "Keep the exact sunlit river valley and village fields from image 1 in vibrant spring sunshine, showing freshly released bright blue water filling all the irrigation canals across the terraced village farms with blossoming spring trees along the banks. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "That annual Water-Releasing Ceremony turned dredging into a festival Sichuan still celebrates today.",
+      "tts_text": "That annual Water-Releasing Ceremony turned dredging into a festival Sichwan still celebrates today."
+    },
+    {
+      "id": "s121_arrogant_officials",
+      "visual_type": "scene",
+      "master_plate": "m2_worksite_bank",
+      "use_character": false,
+      "image_file": "frames/s121_arrogant_officials.jpg",
+      "image_prompt": "Keep the exact riverbank from image 1 under bleak overcast skies, now showing a massive heavy dark cast-iron statue and rigid solid masonry block wall placed stubbornly at the dividing tip instead of flexible bamboo cages. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "badge": {
+        "top": "HISTORICAL LESSON",
+        "sub": "WHEN RIGID IRON REPLACED BAMBOO",
+        "accent": "#B84B1D"
+      },
+      "narration": "Yet later dynasties grew impatient with annual bamboo repairs and tried making Dujiangyan permanent.",
+      "tts_text": "Yet later dynasties grew impatient with annual bamboo repairs and tried making Doo-jyang-yen permanent."
+    },
+    {
+      "id": "s122_iron_oxen_experiment",
+      "visual_type": "scene",
+      "master_plate": "m2_worksite_bank",
+      "use_character": true,
+      "image_file": "frames/s122_iron_oxen_experiment.jpg",
+      "image_prompt": "Keep the exact riverbank and rushing river from image 1 under stormy dark clouds, replacing the wooden tripods on the far water edge with a single massive rigid dark grey cast-iron block and heavy stone wall being undercut by swirling muddy whirlpools. Place ONLY ONE single bamboo-hat stickman character from image 2 standing clearly separated in the clean open lower-left gravel foreground pointing toward the eroding rigid block on the right.",
+      "pad_after_sec": 0.35,
+      "narration": "Officials cast giant iron turtles and heavy rigid stone walls to armor the Fish Mouth."
+    },
+    {
+      "id": "s123_rigid_failure",
+      "visual_type": "scene",
+      "master_plate": "m2_worksite_bank",
+      "use_character": false,
+      "image_file": "frames/s123_rigid_failure.jpg",
+      "image_prompt": "Keep the exact riverbank in a fierce summer flood from image 1, showing the heavy rigid masonry-and-iron divider undercut, cracked in half, and toppled sideways into the foaming muddy torrent while surrounding riverbanks erode. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "Every rigid fix failed. Floods scoured under the heavy iron blocks and snapped stonework apart."
+    },
+    {
+      "id": "s124_height_mistake",
+      "visual_type": "scene",
+      "master_plate": "m5_feishayan_weir",
+      "use_character": false,
+      "image_file": "frames/s124_height_mistake.jpg",
+      "image_prompt": "Keep the exact Feishayan spillway channel from image 1 during a dark heavy rainstorm, showing a misguidedly tall rigid stone wall built too high along the spillway trapping furious muddy brown floodwater and heavy silt inside the inner channel. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "When officials built Feishayan too tall, floods could not escape and drowned downstream farms.",
+      "tts_text": "When officials built Fay-shah-yen too tall, floods could not escape and drowned downstream farms."
+    },
+    {
+      "id": "s125_return_to_libing",
+      "visual_type": "scene",
+      "master_plate": "m2_worksite_bank",
+      "use_character": true,
+      "image_file": "frames/s125_return_to_libing.jpg",
+      "image_prompt": "Keep the exact riverbank worksite from image 1 in crisp morning sunlight, showing crews back to neat stacks of flexible woven bamboo stone cages and pine timber tripods along the shore. Place ONLY ONE single bamboo-hat stickman character from image 2 standing proudly beside a fresh woven bamboo cage.",
+      "pad_after_sec": 0.35,
+      "narration": "Each disaster drove engineers right back to Li Bing's humble bamboo cages and low weirs.",
+      "tts_text": "Each disaster drove engineers right back to Lee Bing's humble bamboo cages and low weirs."
+    },
+    {
+      "id": "s126_rigid_vs_flex_stats",
+      "visual_type": "scene_stats",
+      "master_plate": "m2_worksite_bank",
+      "image_file": "frames/s125_return_to_libing.jpg",
+      "pad_after_sec": 0.4,
+      "stats_overlay": {
+        "top": "FLEXIBLE VS RIGID ENGINEERING",
+        "sub": "WHY HUMBLE MATERIALS OUTLASTED IRON WALLS",
+        "items": [
+          {
+            "num": "BENDS",
+            "label": "ABSORBS SCOURING"
+          },
+          {
+            "num": "DRAINS",
+            "label": "NO BACKPRESSURE"
+          },
+          {
+            "num": "LOCAL",
+            "label": "FAST WINTER REPAIR"
+          }
+        ]
+      },
+      "narration": "Longevity never meant building indestructible walls—it meant building structures that bend and repair easily."
+    },
+    {
+      "id": "s127_dao_philosophy",
+      "visual_type": "scene",
+      "master_plate": "m1_river_valley",
+      "use_character": true,
+      "image_file": "frames/s127_dao_philosophy.jpg",
+      "image_prompt": "Keep the exact peaceful sweeping river valley and Fish Mouth island from image 1 in serene golden-hour sunlight with gentle mist over the distant peaks. Place ONLY ONE single bamboo-hat stickman character from image 2 standing calmly on the left cliff overlooking the harmonious curves of the water.",
+      "pad_after_sec": 0.35,
+      "narration": "Carved beside the rules sits one quiet creed: follow the river's momentum, adapt to seasons."
+    },
+    {
+      "id": "s128_cost_shared",
+      "visual_type": "scene",
+      "master_plate": "m7_qin_granary",
+      "use_character": false,
+      "image_file": "frames/s128_cost_shared.jpg",
+      "image_prompt": "Keep the exact ancient riverfront granary yard and canal pier from image 1 in warm busy afternoon sunlight, filled to the brim with tidy stacks of tied golden grain sacks and bundles of fresh bamboo ready for transport. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "Because every county needed water, local labor funded winter dredging even when empires collapsed."
+    },
+    {
+      "id": "s129_dynasties_pass",
+      "visual_type": "scene",
+      "master_plate": "m1_river_valley",
+      "use_character": false,
+      "image_file": "frames/s129_dynasties_pass.jpg",
+      "image_prompt": "Keep the exact mountain valley, Fish Mouth levee, and terraced plains from image 1 in timeless warm late-afternoon light, showing thriving green and golden patchwork farms expanding all the way to the distant horizon. Empty vista with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "Han, Tang, Song, Ming, and Qing fell. Sichuan farmers kept digging down to the iron bars.",
+      "tts_text": "Hahn, Tahng, Sohng, Ming, and Ching fell. Sichwan farmers kept digging down to the iron bars."
+    },
+    {
+      "id": "s130_immediate_payoff",
+      "visual_type": "scene",
+      "master_plate": "m7_qin_granary",
+      "use_character": true,
+      "image_file": "frames/s130_immediate_payoff.jpg",
+      "image_prompt": "Keep the exact ancient timber granary yard and canal pier from image 1 in rich sunny harvest light, stacked neatly with plump tied burlap grain sacks on the left dock. Place STRICTLY ONLY ONE single bamboo-hat stickman character from image 2 standing completely alone in the right foreground beside a stack of grain sacks smiling proudly (NO second person, NO crowd, NO duplicate characters anywhere in the frame).",
+      "pad_after_sec": 0.35,
+      "narration": "Back in the third century BC, the payoff arrived fast—rewriting the map of ancient China."
+    },
+    {
+      "id": "s131_chapter6_hook",
+      "visual_type": "scene",
+      "master_plate": "m7_qin_granary",
+      "use_character": false,
+      "image_file": "frames/s131_chapter6_hook.jpg",
+      "image_prompt": "Keep the exact canal harbor and wooden granaries from image 1 at dramatic crimson-orange sunset, showing a long convoy of heavy timber grain barges loaded low in the water sailing eastward down the river channel. Empty scene with no characters.",
+      "pad_after_sec": 0.4,
+      "narration": "Dujiangyan did more than save Sichuan. It built the granary that let Qin unify China.",
+      "tts_text": "Doo-jyang-yen did more than save Sichwan. It built the granary that let Chin unify China."
+    },
+    {
+      "id": "s132_land_of_abundance",
+      "visual_type": "scene",
+      "master_plate": "m1_river_valley",
+      "use_character": false,
+      "image_file": "frames/s132_land_of_abundance.jpg",
+      "image_prompt": "Keep the exact river valley and village farmland from image 1 in radiant golden harvest sunshine, transforming the entire plain into lush shimmering emerald and gold rice paddies crisscrossed by sparkling blue canals with thriving larger village clusters. Empty vista with no characters.",
+      "pad_after_sec": 0.35,
+      "badge": {
+        "top": "ACT VI  •  THE EMPIRE ENGINE",
+        "sub": "TIANFU ZHI GUO  •  LAND OF ABUNDANCE",
+        "accent": "#D97736"
+      },
+      "music_cue": {
+        "type": "harp",
+        "offset_sec": 0.08,
+        "gain": 0.24
+      },
+      "narration": "With floods gone and drought broken, the Chengdu Plain yielded two rich harvests every year."
+    },
+    {
+      "id": "s133_huayang_quote",
+      "visual_type": "scene",
+      "master_plate": "m4_chengdu_map",
+      "use_character": true,
+      "image_file": "frames/s133_huayang_quote.jpg",
+      "image_prompt": "Keep the exact wooden desk and parchment relief map of Sichuan from image 1 in warm afternoon sunlight, with a tied blank bamboo chronicle scroll resting near the map edge and the map surface completely empty of any figures. Place STRICTLY ONLY ONE single bamboo-hat stickman character from image 2 standing on the floor BEHIND the far back edge of the wooden table (only waist-up visible behind the desk), holding a wooden bamboo scroll in his hands.",
+      "pad_after_sec": 0.35,
+      "narration": "The Huayang Guozhi records famine vanishing from Shu, earning its timeless name: Land of Abundance.",
+      "tts_text": "The Hwah-yahng Gwo-jur records famine vanishing from Shoo, earning its timeless name: Land of Abundance."
+    },
+    {
+      "id": "s134_qin_supply_base",
+      "visual_type": "scene",
+      "master_plate": "m7_qin_granary",
+      "use_character": false,
+      "image_file": "frames/s134_qin_supply_base.jpg",
+      "image_prompt": "Keep the exact ancient timber granary port and canal from image 1 in crisp morning light, showing massive timber storehouses overflowing with tied grain sacks and rows of wide-bellied wooden transport barges lined up along the quay. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "Ringed by steep mountains, Sichuan became an untouchable super-granary safely behind Qin's front lines.",
+      "tts_text": "Ringed by steep mountains, Sichwan became an untouchable super-granary safely behind Chin's front lines."
+    },
+    {
+      "id": "s135_floating_down_yangtze",
+      "visual_type": "scene",
+      "master_plate": "m4_chengdu_map",
+      "use_character": false,
+      "image_file": "frames/s135_floating_down_yangtze.jpg",
+      "image_prompt": "Keep the exact wooden map table and relief terrain from image 1 in dramatic warm torchlight, highlighting the continuous curving blue river highway linking the Sichuan Basin eastward down the Yangtze valley toward the rival southern plains. Empty tabletop scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "The Min River fed the Yangtze—giving Qin a downhill water highway straight into rival Chu.",
+      "tts_text": "The Min River fed the Yahng-tseh—giving Chin a downhill water highway straight into rival Choo."
+    },
+    {
+      "id": "s136_barges_vs_carts",
+      "visual_type": "scene",
+      "master_plate": "m7_qin_granary",
+      "use_character": true,
+      "image_file": "frames/s136_barges_vs_carts.jpg",
+      "image_prompt": "Keep the exact canal dock packed with loaded wooden grain barges from image 1 under clear golden skies. Place ONLY ONE single bamboo-hat stickman character from image 2 standing on the wooden pier gesturing proudly toward the deeply laden grain boats drifting smoothly downstream.",
+      "pad_after_sec": 0.35,
+      "narration": "Ox carts burned half their grain feeding animals. River barges carried ten times more for less."
+    },
+    {
+      "id": "s137_221bc_unification",
+      "visual_type": "scene_stats",
+      "master_plate": "m7_qin_granary",
+      "image_file": "frames/s134_qin_supply_base.jpg",
+      "pad_after_sec": 0.4,
+      "stats_overlay": {
+        "top": "THE LOGISTICS ADVANTAGE",
+        "sub": "FROM FLOODED MARSH TO IMPERIAL BREADBASKET",
+        "items": [
+          {
+            "num": "256 BC",
+            "label": "PROJECT BEGINS"
+          },
+          {
+            "num": "35 YRS",
+            "label": "TO UNIFICATION"
+          },
+          {
+            "num": "221 BC",
+            "label": "FIRST EMPIRE"
+          }
+        ]
+      },
+      "narration": "Thirty-five years after Dujiangyan began, Qin crushed every rival kingdom and unified China in 221 BC.",
+      "tts_text": "Thirty-five years after Doo-jyang-yen began, Chin crushed every rival kingdom and unified China in 221 BC."
+    },
+    {
+      "id": "s138_jump_to_2008",
+      "visual_type": "scene",
+      "master_plate": "m8_modern_dujiangyan",
+      "use_character": false,
+      "image_file": "frames/s138_jump_to_2008.jpg",
+      "image_prompt": "Keep the exact modern Dujiangyan river valley, splitting island, and green plains from image 1 under a quiet warm spring afternoon sky with calm turquoise water gliding smoothly past the ancient headworks toward modern farmlands. Empty vista with no characters.",
+      "pad_after_sec": 0.35,
+      "badge": {
+        "top": "MAY 12, 2008  •  2:28 PM",
+        "sub": "THE ULTIMATE STRESS TEST",
+        "accent": "#C94A2A"
+      },
+      "music_cue": {
+        "type": "bell",
+        "midi": 48,
+        "offset_sec": 0.06,
+        "gain": 0.22
+      },
+      "narration": "Over two millennia later, on May 12, 2008, Li Bing's design faced its hardest test.",
+      "tts_text": "Over two millennia later, on May 12, 2008, Lee Bing's design faced its hardest test."
+    },
+    {
+      "id": "s139_wenchuan_strikes",
+      "visual_type": "scene",
+      "master_plate": "m8_modern_dujiangyan",
+      "use_character": false,
+      "image_file": "frames/s139_wenchuan_strikes.jpg",
+      "image_prompt": "Keep the exact modern river valley and mountain ridge from image 1 violently shaken under dark dusty storm-like tremors, showing landslides sliding down the distant mountain slopes and choppy shock ripples crisscrossing the river surface. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "At 2:28 PM, the Wenchuan fault ruptured with magnitude eight power just twenty-one kilometers away.",
+      "tts_text": "At 2:28 PM, the Wun-chwan fault ruptured with magnitude eight power just twenty-one kilometers away."
+    },
+    {
+      "id": "s140_ground_shaking",
+      "visual_type": "scene",
+      "master_plate": "m8_modern_dujiangyan",
+      "use_character": true,
+      "image_file": "frames/s140_ground_shaking.jpg",
+      "image_prompt": "Keep the exact river embankment and distant damaged hillside buildings from image 1 amid thick rising grey dust clouds. Place ONLY ONE single bamboo-hat stickman character from image 2 crouched low on the left foreground embankment holding onto his bamboo hat as the ground shakes.",
+      "pad_after_sec": 0.35,
+      "narration": "Seismic waves tore through Dujiangyan City, toppling concrete towers and shattering hillside temples.",
+      "tts_text": "Seismic waves tore through Doo-jyang-yen City, toppling concrete towers and shattering hillside temples."
+    },
+    {
+      "id": "s141_modern_fear",
+      "visual_type": "scene",
+      "master_plate": "m8_modern_dujiangyan",
+      "use_character": false,
+      "image_file": "frames/s141_modern_fear.jpg",
+      "image_prompt": "Keep the exact river gorge and valley from image 1 under tense hazy twilight skies, showing engineers' emergency inspection lanterns glowing faintly along the intact curved river levee while dark mountain silhouettes loom upstream. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "Rescuers raced upstream in dread. If the ancient intake failed, millions faced flash floods or drought."
+    },
+    {
+      "id": "s142_ancient_intact",
+      "visual_type": "scene",
+      "master_plate": "m8_modern_dujiangyan",
+      "use_character": true,
+      "image_file": "frames/s142_ancient_intact.jpg",
+      "image_prompt": "Keep the exact Fish Mouth divider and twin channels from image 1 under clear post-quake morning sunlight, showing smooth unbroken river water dividing steadily past the intact stone tip with only minor hairline surface cracks on the paved walkway. Place ONLY ONE single bamboo-hat stickman character from image 2 standing on the embankment pointing calmly at the flowing water.",
+      "pad_after_sec": 0.35,
+      "narration": "When dust cleared, engineers stood stunned. Yuzui had minor cracks; Feishayan and Baopingkou stood intact.",
+      "tts_text": "When dust cleared, engineers stood stunned. Yoo-zway had minor cracks; Fay-shah-yen and Bow-ping-koh stood intact."
+    },
+    {
+      "id": "s143_why_it_survived",
+      "visual_type": "scene",
+      "master_plate": "m8_modern_dujiangyan",
+      "use_character": false,
+      "image_file": "frames/s143_why_it_survived.jpg",
+      "image_prompt": "Keep the exact low-profile river dividing island and curving stone spillway from image 1 in clear crisp sunlight, emphasizing its low flat grounded silhouette hugging the natural riverbed contour without any tall fragile barrier wall. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "Why did it survive intensity-nine shaking? No tall rigid dam held back a lethal mountain of water."
+    },
+    {
+      "id": "s144_gravity_never_breaks",
+      "visual_type": "scene",
+      "master_plate": "m3_cliff_face",
+      "use_character": false,
+      "image_file": "frames/s144_gravity_never_breaks.jpg",
+      "image_prompt": "Keep the exact solid bedrock gorge of Baopingkou from image 1 in radiant afternoon light, showing calm clear teal water gliding steadily through the deep natural stone throat toward the sunlit plains. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "Anchored to bedrock, the low earth-and-stone levee flexed with tremors and never stopped flowing."
+    },
+    {
+      "id": "s145_disaster_lifeline",
+      "visual_type": "scene_stats",
+      "master_plate": "m8_modern_dujiangyan",
+      "image_file": "frames/s142_ancient_intact.jpg",
+      "pad_after_sec": 0.4,
+      "stats_overlay": {
+        "top": "2008 WENCHUAN QUAKE TEST",
+        "sub": "13 MILES FROM MAGNITUDE 8.0 EPICENTER",
+        "items": [
+          {
+            "num": "21 km",
+            "label": "FROM EPICENTER"
+          },
+          {
+            "num": "INTACT",
+            "label": "ALL 3 CORE WORKS"
+          },
+          {
+            "num": "0 MIN",
+            "label": "FLOW DOWNTIME"
+          }
+        ]
+      },
+      "narration": "During disaster relief, that two-thousand-year-old lifeline kept water and crops alive across Sichuan.",
+      "tts_text": "During disaster relief, that two-thousand-year-old lifeline kept water and crops alive across Sichwan."
+    },
+    {
+      "id": "s146_modern_scale",
+      "visual_type": "scene",
+      "master_plate": "m8_modern_dujiangyan",
+      "use_character": false,
+      "image_file": "frames/s146_modern_scale.jpg",
+      "image_prompt": "Keep the exact sweeping modern Dujiangyan panorama from image 1 in glowing golden afternoon light, showing a vast endless emerald quilt of modern irrigated farmland, orchards, winding turquoise canals, and a bright modern metropolis shimmering on the horizon. Empty vista with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "Today, extensions on Li Bing's headworks irrigate over five hundred thirty thousand hectares of farmland.",
+      "tts_text": "Today, extensions on Lee Bing's headworks irrigate over five hundred thirty thousand hectares of farmland."
+    },
+    {
+      "id": "s147_modern_stats",
+      "visual_type": "scene_stats",
+      "master_plate": "m8_modern_dujiangyan",
+      "image_file": "frames/s146_modern_scale.jpg",
+      "pad_after_sec": 0.4,
+      "stats_overlay": {
+        "top": "MODERN LIVING HERITAGE",
+        "sub": "UNESCO WORLD HERITAGE  •  STILL ON DUTY",
+        "items": [
+          {
+            "num": "530K+",
+            "label": "HECTARES IRRIGATED"
+          },
+          {
+            "num": "30+",
+            "label": "CITIES & COUNTIES"
+          },
+          {
+            "num": "10M+",
+            "label": "LIVES SUSTAINED"
+          }
+        ]
+      },
+      "narration": "Not a museum piece—it waters thirty cities and counties and feeds well over ten million lives."
+    },
+    {
+      "id": "s148_modern_dam_contrast",
+      "visual_type": "scene",
+      "master_plate": "m1_river_valley",
+      "use_character": true,
+      "image_file": "frames/s148_modern_dam_contrast.jpg",
+      "image_prompt": "Keep the exact sweeping river valley with the sleek Fish Mouth levee from image 1 in soft golden twilight. Place ONLY ONE single bamboo-hat stickman character from image 2 standing peacefully on the left cliff rim resting both hands on his wooden staff while gazing across the wide shining valley.",
+      "pad_after_sec": 0.35,
+      "narration": "Modern megadams average a fifty-to-hundred-year lifespan before silt and aging concrete force overhauls."
+    },
+    {
+      "id": "s149_humble_genius",
+      "visual_type": "scene",
+      "master_plate": "m2_worksite_bank",
+      "use_character": false,
+      "image_file": "frames/s149_humble_genius.jpg",
+      "image_prompt": "Keep the exact riverbank with woven bamboo cages filled with smooth river cobbles and clear flowing teal water from image 1 in warm nostalgic golden-hour sunlight. Empty peaceful scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "Li Bing flipped the question: instead of overpowering nature, how do you persuade gravity to help?",
+      "tts_text": "Lee Bing flipped the question: instead of overpowering nature, how do you persuade gravity to help?"
+    },
+    {
+      "id": "s150_three_lessons",
+      "visual_type": "scene",
+      "master_plate": "m5_feishayan_weir",
+      "use_character": false,
+      "image_file": "frames/s150_three_lessons.jpg",
+      "image_prompt": "Keep the exact graceful curving spillway and clear blue inner channel from image 1 bathed in warm sunrise mist, showing gentle shimmering ripples gliding seamlessly toward the carved stone gorge ahead. Empty scene with no characters.",
+      "pad_after_sec": 0.35,
+      "narration": "Split the current. Let the river flush its gravel. Build maintenance habits that outlive kings."
+    },
+    {
+      "id": "s151_next_hook",
+      "visual_type": "scene",
+      "master_plate": "m8_modern_dujiangyan",
+      "use_character": true,
+      "image_file": "frames/s151_next_hook.jpg",
+      "image_prompt": "Keep the exact sunlit Dujiangyan river valley and lush Chengdu Plain from image 1 in warm glowing late-afternoon light. Place ONLY ONE single bamboo-hat stickman character from image 2 standing on the foreground left overlook holding his walking staff, turning slightly toward the bright open horizon.",
+      "pad_after_sec": 0.4,
+      "narration": "Long before steel turbines or computers, bamboo baskets and geometry solved a timeless engineering puzzle."
+    },
+    {
+      "id": "s152_finale_end",
+      "visual_type": "end_scene",
+      "master_plate": "m8_modern_dujiangyan",
+      "use_character": true,
+      "image_file": "frames/s152_finale_end.jpg",
+      "image_prompt": "Keep the exact grand modern-meets-ancient Dujiangyan river valley from image 1 in epic golden sunset light with clear turquoise water glistening past the Fish Mouth island out toward the lush Sichuan plains. Place ONLY ONE single bamboo-hat stickman character from image 2 standing calmly on the rocky foreground left bluff with his wooden staff, looking proudly across the valley.",
+      "pad_after_sec": 1.2,
+      "badge": {
+        "top": "TODAY  •  2,280 YEARS LATER",
+        "sub": "ZERO DAMS  •  10 MILLION LIVES",
+        "accent": "#2E8B6E"
+      },
+      "end_footer": "BRONZE & JADE  •  ANCIENT ENGINEERING",
+      "music_cue": {
+        "type": "bell",
+        "midi": 62,
+        "offset_sec": 0.15,
+        "gain": 0.24
+      },
+      "narration": "Over two thousand two hundred years later, without a dam, Li Bing's machine still waters ten million lives.",
+      "tts_text": "Over two thousand two hundred years later, without a dam, Lee Bing's machine still waters ten million lives."
+    }
+  ]
+}

@@ -35,8 +35,12 @@ const epDir = path.resolve(process.argv[2] || path.join(REPO_ROOT, 'episodes', '
 const outMp4 = process.argv[3] || path.join(epDir, 'build_segs', '04_05_yuzui_continuous.mp4');
 const sb = JSON.parse(fs.readFileSync(path.join(epDir, 'storyboard.json'), 'utf8'));
 
-const s05 = sb.shots[4];
-const s06 = sb.shots[5];
+const s05Idx = sb.shots.findIndex(
+  (s) => s.id === 's05_diagram_yuzui' || (s.custom_anim_script && s.custom_anim_script.includes('render_yuzui_anim'))
+);
+const baseIdx = s05Idx >= 0 ? s05Idx : 4;
+const s05 = sb.shots[baseIdx];
+const s06 = sb.shots[baseIdx + 1];
 const tSplit = Number(s05.duration_sec); // ~7.554s
 const s06Dur = Number(s06.duration_sec); // ~8.854s
 // "In dry months, sixty percent flows inward to the farms." is roughly first 42% of s06 speech

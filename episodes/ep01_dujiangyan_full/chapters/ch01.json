@@ -1,0 +1,232 @@
+[
+  {
+    "id": "s001_hero_title",
+    "visual_type": "title_scene",
+    "master_plate": "m1_river_valley",
+    "use_character": true,
+    "image_file": "frames/s001_hero_title.jpg",
+    "image_prompt": "Keep the exact mountain gorge, winding river, and valley village from image 1, transformed into a dark monsoon storm with heavy rain streaks and churning muddy floodwaters surging down the bend. Place ONLY ONE single bamboo-hat stickman character from image 2 standing on the rocky foreground cliff ledge on the left, holding a wooden staff and staring down at the raging river.",
+    "pad_after_sec": 0.45,
+    "title_overlay": {
+      "kicker": "BRONZE & JADE  •  ANCIENT ENGINEERING  •  256 BC",
+      "title": "DUJIANGYAN",
+      "subtitle": "THE DAMLESS RIVER ENGINE"
+    },
+    "music_cue": { "type": "bell", "midi": 50, "offset_sec": 0.06, "gain": 0.22 },
+    "narration": "In 256 BC, one engineer built a river machine still feeding ten million people today.",
+    "tts_text": "In 256 BC, one engineer built a river machine still feeding ten million people today."
+  },
+  {
+    "id": "s002_no_dam_hook",
+    "visual_type": "scene",
+    "master_plate": "m8_modern_dujiangyan",
+    "use_character": false,
+    "image_file": "frames/s002_no_dam_hook.jpg",
+    "image_prompt": "Keep the exact river dividing levee, green plains, and distant modern skyline from image 1, bathed in bright crisp morning sunlight with clear turquoise water flowing smoothly down both channels. Empty panoramic vista with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "No concrete dam. No steel floodgates. No electric pumps anywhere inside its core."
+  },
+  {
+    "id": "s003_ancient_ruins_contrast",
+    "visual_type": "scene",
+    "master_plate": "m1_river_valley",
+    "use_character": false,
+    "image_file": "frames/s003_ancient_ruins_contrast.jpg",
+    "image_prompt": "Keep the exact mountain valley and river bend from image 1, transformed into a dry parched desert-like dusk with a cracked empty mud riverbed, crumbled ancient stone ruins along the dry bank, and pale dusty sky. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "Almost every giant water system from Babylon, Egypt, and Rome silted up centuries ago."
+  },
+  {
+    "id": "s004_still_running",
+    "visual_type": "scene_stats",
+    "master_plate": "m8_modern_dujiangyan",
+    "image_file": "frames/s002_no_dam_hook.jpg",
+    "pad_after_sec": 0.40,
+    "stats_overlay": {
+      "top": "DUJIANGYAN SYSTEM",
+      "sub": "BUILT 256 BC  •  STILL RUNNING TODAY",
+      "items": [
+        { "num": "2,280+", "label": "YEARS ACTIVE" },
+        { "num": "0", "label": "HIGH DAMS" },
+        { "num": "10M+", "label": "PEOPLE FED" }
+      ]
+    },
+    "narration": "Dujiangyan never stopped. Over two thousand two hundred years later, it runs daily.",
+    "tts_text": "Doo-jyang-yen never stopped. Over two thousand two hundred years later, it runs daily."
+  },
+  {
+    "id": "s005_quake_flashforward",
+    "visual_type": "scene",
+    "master_plate": "m8_modern_dujiangyan",
+    "use_character": true,
+    "image_file": "frames/s005_quake_flashforward.jpg",
+    "image_prompt": "Keep the exact river levee and mountain valley from image 1, transformed into a dramatic dusty grey afternoon with rising dust plumes over the distant hills and rippling shockwaves across the river surface. Place ONLY ONE single bamboo-hat stickman character from image 2 bracing on the left embankment with knees bent, looking out toward the trembling mountains.",
+    "pad_after_sec": 0.35,
+    "badge": { "top": "MAY 12, 2008", "sub": "WENCHUAN EARTHQUAKE  •  M 8.0", "accent": "#C94A2A" },
+    "narration": "In May 2008, a magnitude eight quake struck thirteen miles from these ancient banks.",
+    "tts_text": "In May 2008, a magnitude eight quake struck thirteen miles from these ancient banks."
+  },
+  {
+    "id": "s006_modern_damage",
+    "visual_type": "scene",
+    "master_plate": "m8_modern_dujiangyan",
+    "use_character": false,
+    "image_file": "frames/s006_modern_damage.jpg",
+    "image_prompt": "Keep the exact river valley and town horizon from image 1, showing cracked modern walls and collapsed temple roofs on the far hillside amid swirling dust clouds while the low stone-and-earth river divider in the center stays completely intact and steady. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "Concrete towers cracked and hillside temples collapsed within ninety terrifying seconds."
+  },
+  {
+    "id": "s007_ancient_holds",
+    "visual_type": "scene",
+    "master_plate": "m8_modern_dujiangyan",
+    "use_character": false,
+    "image_file": "frames/s007_ancient_holds.jpg",
+    "image_prompt": "Keep the exact river dividing island and green channels from image 1, after the dust settles under clear pale sky, showing calm uninterrupted turquoise water splitting cleanly around the stone tip into the irrigation canal. Empty scene with no characters.",
+    "pad_after_sec": 0.40,
+    "narration": "Yet the ancient rock-and-bamboo splitter held firm and saved the valley below."
+  },
+  {
+    "id": "s008_how_question",
+    "visual_type": "scene",
+    "master_plate": "m1_river_valley",
+    "use_character": true,
+    "image_file": "frames/s008_how_question.jpg",
+    "image_prompt": "Keep the exact mountain gorge and river valley from image 1 in soft golden dawn light. Place ONLY ONE single bamboo-hat stickman character from image 2 sitting thoughtfully on the left rocky outcrop holding a wooden stick, overlooking the river curve below.",
+    "pad_after_sec": 0.40,
+    "narration": "How did one governor without steel, cement, or gunpowder outlast modern dams?"
+  },
+  {
+    "id": "s009_rewind_256bc",
+    "visual_type": "scene",
+    "master_plate": "m4_chengdu_map",
+    "use_character": false,
+    "image_file": "frames/s009_rewind_256bc.jpg",
+    "image_prompt": "Keep the exact wooden war-room table and sculpted parchment relief terrain map from image 1, bathed in warm flickering oil-lamp light casting dramatic shadows across the western mountain ridge and flat eastern basin. Empty tabletop scene with no characters.",
+    "pad_after_sec": 0.35,
+    "badge": { "top": "ACT I  •  THE TRAP", "sub": "THE TIBETAN PLATEAU DROP", "accent": "#D97736" },
+    "music_cue": { "type": "bell", "midi": 53, "offset_sec": 0.06, "gain": 0.18 },
+    "narration": "The answer begins with Sichuan's brutal geography in 256 BC.",
+    "tts_text": "The answer begins with Sichwan's brutal geography in 256 BC."
+  },
+  {
+    "id": "s010_tibetan_source",
+    "visual_type": "scene",
+    "master_plate": "m4_chengdu_map",
+    "use_character": true,
+    "image_file": "frames/s010_tibetan_source.jpg",
+    "image_prompt": "Keep the exact wooden table and sculpted mountain-to-plain relief map from image 1 under warm lantern light. Place ONLY ONE single bamboo-hat stickman character from image 2 leaning beside the left edge of the map table, pointing a wooden pointer stick at the steep snow-dusted mountain peaks.",
+    "pad_after_sec": 0.35,
+    "narration": "Snowmelt feeds the Min River high on the eastern edge of the Tibetan Plateau."
+  },
+  {
+    "id": "s011_steep_plunge",
+    "visual_type": "scene",
+    "master_plate": "m3_cliff_face",
+    "use_character": false,
+    "image_file": "frames/s011_steep_plunge.jpg",
+    "image_prompt": "Keep the exact steep rocky gorge cliffs and rushing river from image 1, transformed into a roaring white-water mountain torrent crashing violently over jagged boulders with cold mist spray rising along the canyon walls. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "Inside steep canyons, it plunges downhill like a freight train loaded with boulders."
+  },
+  {
+    "id": "s012_flat_plain_hit",
+    "visual_type": "scene",
+    "master_plate": "m4_chengdu_map",
+    "use_character": true,
+    "image_file": "frames/s012_flat_plain_hit.jpg",
+    "image_prompt": "Keep the exact wooden table and relief terrain map from image 1, showing dark blue water pooling broadly where the narrow mountain gorge meets the flat open plain. Place ONLY ONE single bamboo-hat stickman character from image 2 standing at the lower right side of the table tapping the flat plain basin.",
+    "pad_after_sec": 0.35,
+    "narration": "Then the mountains end, and the river slams onto the flat Chengdu Plain."
+  },
+  {
+    "id": "s013_silt_dump",
+    "visual_type": "scene",
+    "master_plate": "m1_river_valley",
+    "use_character": false,
+    "image_file": "frames/s013_silt_dump.jpg",
+    "image_prompt": "Keep the exact river valley and bend from image 1, showing thick brown muddy shoals, gravel bars, and stranded boulders choking the center of the widened shallow riverbed under overcast grey skies. Empty landscape with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "As the slope flattens, the current slows and dumps millions of tons of gravel."
+  },
+  {
+    "id": "s014_rising_bed",
+    "visual_type": "scene",
+    "master_plate": "m1_river_valley",
+    "use_character": false,
+    "image_file": "frames/s014_rising_bed.jpg",
+    "image_prompt": "Keep the exact valley and thatched village from image 1, transformed into a devastating brown flood overflowing low riverbanks, submerging the golden fields and lapping right up to the wooden fences of the huts under dark storm clouds. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "Gravel raises the riverbed yearly until summer snowmelt bursts over the banks."
+  },
+  {
+    "id": "s015_summer_drown",
+    "visual_type": "scene",
+    "master_plate": "m1_river_valley",
+    "use_character": true,
+    "image_file": "frames/s015_summer_drown.jpg",
+    "image_prompt": "Keep the exact flooded river valley, overflowing brown floodwater, and submerged village huts from image 1 under driving grey rain. Place ONLY ONE single bamboo-hat stickman character from image 2 standing firmly with BOTH feet planted on the flat grassy cliff overlook ground in the lower-left foreground (NOT floating in the air), holding a walking stick and looking grimly down at the drowned rice paddies.",
+    "pad_after_sec": 0.35,
+    "narration": "Every summer, brown floodwater turned the western plain into a dead marsh."
+  },
+  {
+    "id": "s016_eastern_drought",
+    "visual_type": "scene",
+    "master_plate": "m1_river_valley",
+    "use_character": false,
+    "image_file": "frames/s016_eastern_drought.jpg",
+    "image_prompt": "Keep the exact river valley and right-hand village fields from image 1, transformed into a scorching dry spring drought with pale yellow cracked mud, withered brown crops, and a tiny shrunken trickle of water far down in the riverbed. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "Miles east, rich soil baked under spring drought because a ridge blocked water."
+  },
+  {
+    "id": "s017_yulei_wall",
+    "visual_type": "scene",
+    "master_plate": "m3_cliff_face",
+    "use_character": true,
+    "image_file": "frames/s017_yulei_wall.jpg",
+    "image_prompt": "Keep the exact towering grey cliff wall and riverbank from image 1 in dry harsh afternoon sunlight. Place ONLY ONE single bamboo-hat stickman character from image 2 standing small at the base of the massive sheer cliff on the left, tilting his head back to look up at the solid rock barrier.",
+    "pad_after_sec": 0.35,
+    "narration": "Mount Yulei stood like a stone wall trapping water on the wrong side.",
+    "tts_text": "Mount Yoo-lay stood like a stone wall trapping water on the wrong side."
+  },
+  {
+    "id": "s018_dual_curse_stats",
+    "visual_type": "scene_stats",
+    "master_plate": "m1_river_valley",
+    "image_file": "frames/s015_summer_drown.jpg",
+    "pad_after_sec": 0.40,
+    "stats_overlay": {
+      "top": "THE MIN RIVER CURSE",
+      "sub": "TWO OPPOSITE DISASTERS EVERY YEAR",
+      "items": [
+        { "num": "SUMMER", "label": "WEST FLOODS" },
+        { "num": "SPRING", "label": "EAST DROUGHT" },
+        { "num": "TONS", "label": "HEAVY SILT" }
+      ]
+    },
+    "narration": "July drowned the west. April starved the east. Neither side could feed an empire."
+  },
+  {
+    "id": "s019_old_chronicles",
+    "visual_type": "scene",
+    "master_plate": "m4_chengdu_map",
+    "use_character": true,
+    "image_file": "frames/s019_old_chronicles.jpg",
+    "image_prompt": "Keep the exact wooden study table and terrain map from image 1, with several unrolled blank bamboo slip scrolls resting near the map edge under dim warm candlelight. Place ONLY ONE single bamboo-hat stickman character from image 2 seated behind the table reading a blank bamboo scroll.",
+    "pad_after_sec": 0.35,
+    "narration": "Ancient Sichuan records called the valley a swamp where floods erased towns overnight.",
+    "tts_text": "Ancient Sichwan records called the valley a swamp where floods erased towns overnight."
+  },
+  {
+    "id": "s020_hook_transition",
+    "visual_type": "scene",
+    "master_plate": "m1_river_valley",
+    "use_character": false,
+    "image_file": "frames/s020_hook_transition.jpg",
+    "image_prompt": "Keep the exact mountain gorge and valley from image 1 under a brooding slate-grey sky, showing a half-collapsed wooden-and-stone wall shattered across the river bend with white water tearing through the gap. Empty scene with no characters.",
+    "pad_after_sec": 0.40,
+    "narration": "Rulers before Li Bing tried building walls across the river. Every wall died.",
+    "tts_text": "Rulers before Lee Bing tried building walls across the river. Every wall died."
+  }
+]

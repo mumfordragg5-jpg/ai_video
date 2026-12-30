@@ -1,0 +1,251 @@
+[
+  {
+    "id": "s042_bamboo_invention",
+    "visual_type": "scene",
+    "master_plate": "m2_worksite_bank",
+    "use_character": true,
+    "image_file": "frames/s042_bamboo_invention.jpg",
+    "image_prompt": "Keep the exact riverbank worksite with bamboo cages and stone piles from image 1 in crisp morning daylight. Place ONLY ONE single bamboo-hat stickman character from image 2 kneeling beside a long woven bamboo cylinder in the center foreground, weaving tough bamboo strips tightly together.",
+    "pad_after_sec": 0.35,
+    "badge": { "top": "ACT II  •  THE FISH MOUTH", "sub": "BAMBOO CAGES & FLUID PHYSICS", "accent": "#2E8B6E" },
+    "music_cue": { "type": "bell", "midi": 52, "offset_sec": 0.06, "gain": 0.20 },
+    "narration": "So Li Bing's crews turned the weakness of local materials into a shock-absorbing superpower.",
+    "tts_text": "So Lee Bing's crews turned the weakness of local materials into a shock-absorbing superpower."
+  },
+  {
+    "id": "s043_zhulong_cages",
+    "visual_type": "scene",
+    "master_plate": "m2_worksite_bank",
+    "use_character": true,
+    "image_file": "frames/s043_zhulong_cages.jpg",
+    "image_prompt": "Keep the exact riverbank worksite from image 1 in warm daylight, showing long sausage-shaped woven bamboo baskets packed tightly to the brim with rounded river stones along the shore. Place ONLY ONE single bamboo-hat stickman character from image 2 standing center-left lifting a heavy grey river stone into an open bamboo cage.",
+    "pad_after_sec": 0.35,
+    "narration": "They wove massive sausage-shaped baskets called zhulong from split green bamboo and packed them tight with river cobbles.",
+    "tts_text": "They wove massive sausage-shaped baskets called joo-long from split green bamboo and packed them tight with river cobbles."
+  },
+  {
+    "id": "s044_gabion_physics",
+    "visual_type": "scene",
+    "master_plate": "m2_worksite_bank",
+    "use_character": false,
+    "image_file": "frames/s044_gabion_physics.jpg",
+    "image_prompt": "Keep the exact riverbank and water edge from image 1, showing a stacked embankment of long stone-filled bamboo cages partially submerged in rushing blue-teal water, with small streams filtering harmlessly between the pebbles while the cages stay firmly planted. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "Loose rocks wash away one by one, and rigid stone walls snap when the ground shifts beneath them."
+  },
+  {
+    "id": "s045_self_settling",
+    "visual_type": "scene",
+    "master_plate": "m2_worksite_bank",
+    "use_character": false,
+    "image_file": "frames/s045_self_settling.jpg",
+    "image_prompt": "Keep the exact riverbank bamboo-cage levee from image 1 under a heavy rushing summer current, showing the flexible woven stone cages settling snugly into the rocky riverbed contour without breaking or washing away. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "A bamboo stone cage bends without snapping, drains pressure, and settles deeper when floodwater scours beneath it."
+  },
+  {
+    "id": "s046_macha_tripods",
+    "visual_type": "scene",
+    "master_plate": "m2_worksite_bank",
+    "use_character": true,
+    "image_file": "frames/s046_macha_tripods.jpg",
+    "image_prompt": "Keep the exact riverbank worksite with tall wooden tripods from image 1 in bright clear sunlight. Place ONLY ONE single bamboo-hat stickman character from image 2 standing beside a row of tall three-legged timber tripods lashed with hemp rope, tightening a wooden crossbar.",
+    "pad_after_sec": 0.35,
+    "narration": "To hold back the current while laying those cages, crews built three-legged wooden frames called macha.",
+    "tts_text": "To hold back the current while laying those cages, crews built three-legged wooden frames called mah-chah."
+  },
+  {
+    "id": "s047_cofferdam_trick",
+    "visual_type": "scene",
+    "master_plate": "m2_worksite_bank",
+    "use_character": false,
+    "image_file": "frames/s047_cofferdam_trick.jpg",
+    "image_prompt": "Keep the exact riverbank and river channel from image 1, showing a long curved row of sturdy wooden tripods standing in shallow river water, weighted down with stone baskets and lined with bamboo mats and packed clay to deflect the current. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "Linked in a row and weighted with rock baskets, bamboo mats, and clay, these tripods acted as portable cofferdams."
+  },
+  {
+    "id": "s048_material_stats",
+    "visual_type": "scene_stats",
+    "master_plate": "m2_worksite_bank",
+    "image_file": "frames/s047_cofferdam_trick.jpg",
+    "pad_after_sec": 0.40,
+    "stats_overlay": {
+      "top": "ANCIENT GABION TOOLKIT",
+      "sub": "100% LOCAL  •  ZERO CONCRETE  •  FLEXIBLE",
+      "items": [
+        { "num": "ZHULONG", "label": "STONE BAMBOO CAGES" },
+        { "num": "MACHA", "label": "TIMBER TRIPODS" },
+        { "num": "CLAY", "label": "WATERTIGHT SEAL" }
+      ]
+    },
+    "narration": "Modern civil engineers still use steel-mesh versions of this exact idea today—they call them gabions."
+  },
+  {
+    "id": "s049_placing_yuzui",
+    "visual_type": "scene",
+    "master_plate": "m1_river_valley",
+    "use_character": true,
+    "image_file": "frames/s049_placing_yuzui.jpg",
+    "image_prompt": "Keep the exact river valley and natural bend from image 1 in bright clear daylight, adding a bare streamlined triangular grey stone-and-cobble dividing levee island down the center of the river bend splitting the stream cleanly into two channels (STRICTLY NO huts, NO buildings, NO houses on the island). Place ONLY ONE single bamboo-hat stickman character from image 2 standing firmly with both feet on the lower-left grassy cliff overlook pointing toward the stone tip with his wooden staff.",
+    "pad_after_sec": 0.35,
+    "narration": "With those cages, Li Bing built a narrow wedge on a river bend: Yuzui, the Fish Mouth.",
+    "tts_text": "With those cages, Lee Bing built a narrow wedge on a river bend: Yoo-zway, the Fish Mouth."
+  },
+  {
+    "id": "s050_two_channels",
+    "visual_type": "scene",
+    "master_plate": "m1_river_valley",
+    "use_character": false,
+    "image_file": "frames/s050_two_channels.jpg",
+    "image_prompt": "Keep the exact river valley with the central Fish Mouth dividing island from image 1, clearly distinguishing a deeper narrow dark-teal inner channel hugging the left mountain bank and a wider shallower pale-blue outer channel on the right side. Empty vista with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "It split the river in two: a deep Inner River for farms, and a wide Outer River for floods."
+  },
+  {
+    "id": "s051_depth_secret",
+    "visual_type": "scene",
+    "master_plate": "m6_winter_dredge",
+    "use_character": true,
+    "image_file": "frames/s051_depth_secret.jpg",
+    "image_prompt": "Keep the exact drained pebble riverbed and flanking banks from image 1 under clear cool daylight, showing the left channel noticeably dug deeper than the wide gravel flat on the right. Place ONLY ONE single bamboo-hat stickman character from image 2 standing inside the deeper left riverbed trench holding a wooden shovel.",
+    "pad_after_sec": 0.35,
+    "narration": "Crews deliberately dug the Inner River bed far deeper than the Outer River bed."
+  },
+  {
+    "id": "s052_gravity_switch_intro",
+    "visual_type": "scene",
+    "master_plate": "m1_river_valley",
+    "use_character": false,
+    "image_file": "frames/s052_gravity_switch_intro.jpg",
+    "image_prompt": "Keep the exact river valley and central dividing levee from image 1 in calm bright spring daylight, showing low crystal-clear turquoise water naturally hugging the deeper inner channel on the left while the wide right channel runs thin. Empty vista with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "Because water seeks the lowest path, that simple depth gap built an automatic seasonal switch."
+  },
+  {
+    "id": "s053_diagram_yuzui",
+    "visual_type": "diagram",
+    "image_file": "frames/s05_diagram_yuzui.jpg",
+    "custom_anim_script": "pipeline/render_yuzui_anim.cjs",
+    "pad_after_sec": 0.35,
+    "narration": "Shaped like a fish's mouth on a natural bend, the Yuzui levee uses fluid physics to sort clean water from heavy silt.",
+    "tts_text": "Shaped like a fish's mouth on a natural bend, the Yoo-zway levee uses fluid physics to sort clean water from heavy silt."
+  },
+  {
+    "id": "s054_diagram_split_cont",
+    "visual_type": "diagram_continuation",
+    "merged_into_prev": true,
+    "pad_after_sec": 0.40,
+    "narration": "In dry months, sixty percent flows inward to farms. In summer floods, sixty percent—and eighty percent of the silt—gets pushed out."
+  },
+  {
+    "id": "s055_how_flip_works",
+    "visual_type": "scene",
+    "master_plate": "m1_river_valley",
+    "use_character": false,
+    "image_file": "frames/s055_how_flip_works.jpg",
+    "image_prompt": "Keep the exact river valley and Fish Mouth dividing island from image 1, transformed into a roaring summer flood where high muddy water swells across the full width of the wide outer channel on the right while the narrow inner channel on the left stays calm and controlled. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "Why does the ratio flip by itself? When snowmelt hits, the river swells far above the narrow inner trough."
+  },
+  {
+    "id": "s056_wide_outer_wins",
+    "visual_type": "scene",
+    "master_plate": "m1_river_valley",
+    "use_character": true,
+    "image_file": "frames/s056_wide_outer_wins.jpg",
+    "image_prompt": "Keep the exact flooded river valley with the central Fish Mouth divider from image 1 under dramatic grey storm clouds. Place ONLY ONE single bamboo-hat stickman character from image 2 standing on the foreground left cliff pointing across toward the wide raging right-hand outer discharge channel.",
+    "pad_after_sec": 0.35,
+    "narration": "At high water, the wide Outer River offers less friction, sweeping most floodwater past the farms."
+  },
+  {
+    "id": "s057_helicoidal_flow",
+    "visual_type": "scene",
+    "master_plate": "m5_feishayan_weir",
+    "use_character": false,
+    "image_file": "frames/s057_helicoidal_flow.jpg",
+    "image_prompt": "Keep the exact curving river bend and cobblestone embankment from image 1, illustrating crisp hand-drawn turquoise surface ripples sweeping toward the deep inner bend while heavy tan silt clouds and rolling pebbles hug the shallower outer curve. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "Even smarter is how it handles gravel. Around a river bend, water twists in a silent corkscrew current."
+  },
+  {
+    "id": "s058_clean_top_dirty_bottom",
+    "visual_type": "scene",
+    "master_plate": "m5_feishayan_weir",
+    "use_character": true,
+    "image_file": "frames/s058_clean_top_dirty_bottom.jpg",
+    "image_prompt": "Keep the exact curving river channel from image 1 in clear daylight, showing clean clear water near the surface of the deep left bank and muddy sediment sweeping right. Place ONLY ONE single bamboo-hat stickman character from image 2 kneeling on the left stone bank scooping up a wooden bowl of clear water.",
+    "pad_after_sec": 0.35,
+    "narration": "Clean top water curves inward to the deep channel, while muddy bottom water drags cobbles outward."
+  },
+  {
+    "id": "s059_two_eight_silt",
+    "visual_type": "scene_stats",
+    "master_plate": "m1_river_valley",
+    "image_file": "frames/s055_how_flip_works.jpg",
+    "pad_after_sec": 0.40,
+    "stats_overlay": {
+      "top": "SELF-REGULATING FLUID LAWS",
+      "sub": "YUZUI 4-6 WATER RULE  •  2-8 SILT RULE",
+      "items": [
+        { "num": "60% IN", "label": "DRY SEASON IRRIGATION" },
+        { "num": "60% OUT", "label": "SUMMER FLOOD RELIEF" },
+        { "num": "80% OUT", "label": "HEAVY SILT REJECTED" }
+      ]
+    },
+    "narration": "Hydrologists call this the four-six water rule and two-eight silt rule—running with zero operators."
+  },
+  {
+    "id": "s060_boats_still_pass",
+    "visual_type": "scene",
+    "master_plate": "m7_qin_granary",
+    "use_character": false,
+    "image_file": "frames/s060_boats_still_pass.jpg",
+    "image_prompt": "Keep the exact ancient timber canal dock and calm turquoise waterway from image 1 in bright sunny afternoon light, showing long wooden timber rafts and loaded cargo boats gliding smoothly along the open damless river channel. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "With no dam in the way, timber rafts and Qin grain barges floated straight through.",
+    "tts_text": "With no dam in the way, timber rafts and Chin grain barges floated straight through."
+  },
+  {
+    "id": "s061_fish_migration",
+    "visual_type": "scene",
+    "master_plate": "m2_worksite_bank",
+    "use_character": false,
+    "image_file": "frames/s061_fish_migration.jpg",
+    "image_prompt": "Keep the exact peaceful riverbank and clear teal river from image 1 in soft golden afternoon light, showing clear shallow ripples with silhouettes of silver river fish swimming upstream past the submerged stone bamboo cages. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "Even migratory fish kept swimming freely upstream—something modern megadams still struggle to solve."
+  },
+  {
+    "id": "s062_not_enough_hook",
+    "visual_type": "scene",
+    "master_plate": "m5_feishayan_weir",
+    "use_character": false,
+    "image_file": "frames/s062_not_enough_hook.jpg",
+    "image_prompt": "Keep the exact narrow inner canal and rocky embankment from image 1, now transformed into a terrifying dark monsoon deluge with angry brown floodwater rising dangerously close to the top of the inner channel bank. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "Yet Yuzui alone could not stop extreme storms. Floodwater still forced into the Inner River.",
+    "tts_text": "Yet Yoo-zway alone could not stop extreme storms. Floodwater still forced into the Inner River."
+  },
+  {
+    "id": "s063_remaining_20_silt",
+    "visual_type": "scene",
+    "master_plate": "m5_feishayan_weir",
+    "use_character": true,
+    "image_file": "frames/s063_remaining_20_silt.jpg",
+    "image_prompt": "Keep the exact curving embankment and swelling inner canal from image 1 under stormy grey clouds with turbulent swirling muddy water. Place ONLY ONE single bamboo-hat stickman character from image 2 standing on the embankment edge watching rolling stones tumble down the fast inner current.",
+    "pad_after_sec": 0.35,
+    "narration": "Even twenty percent of a mountain river's gravel could still bury downstream canals in mud."
+  },
+  {
+    "id": "s064_chapter3_cliffhanger",
+    "visual_type": "scene",
+    "master_plate": "m5_feishayan_weir",
+    "use_character": false,
+    "image_file": "frames/s064_chapter3_cliffhanger.jpg",
+    "image_prompt": "Keep the exact low curving cobble weir separating the inner and outer rivers from image 1 in dramatic moody stormy light, highlighting the intentionally low flat stone spillway lip sitting only waist-high above normal water. Empty scene with no characters.",
+    "pad_after_sec": 0.40,
+    "narration": "Li Bing needed a second safety net—one that flung boulders out with zero moving parts.",
+    "tts_text": "Lee Bing needed a second safety net—one that flung boulders out with zero moving parts."
+  }
+]

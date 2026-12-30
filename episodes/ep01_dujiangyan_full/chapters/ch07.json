@@ -1,0 +1,256 @@
+[
+  {
+    "id": "s132_land_of_abundance",
+    "visual_type": "scene",
+    "master_plate": "m1_river_valley",
+    "use_character": false,
+    "image_file": "frames/s132_land_of_abundance.jpg",
+    "image_prompt": "Keep the exact river valley and village farmland from image 1 in radiant golden harvest sunshine, transforming the entire plain into lush shimmering emerald and gold rice paddies crisscrossed by sparkling blue canals with thriving larger village clusters. Empty vista with no characters.",
+    "pad_after_sec": 0.35,
+    "badge": { "top": "ACT VI  •  THE EMPIRE ENGINE", "sub": "TIANFU ZHI GUO  •  LAND OF ABUNDANCE", "accent": "#D97736" },
+    "music_cue": { "type": "harp", "offset_sec": 0.08, "gain": 0.24 },
+    "narration": "With floods gone and drought broken, the Chengdu Plain yielded two rich harvests every year."
+  },
+  {
+    "id": "s133_huayang_quote",
+    "visual_type": "scene",
+    "master_plate": "m4_chengdu_map",
+    "use_character": true,
+    "image_file": "frames/s133_huayang_quote.jpg",
+    "image_prompt": "Keep the exact wooden desk and parchment relief map of Sichuan from image 1 in warm afternoon sunlight, with a tied blank bamboo chronicle scroll resting near the map edge and the map surface completely empty of any figures. Place STRICTLY ONLY ONE single bamboo-hat stickman character from image 2 standing on the floor BEHIND the far back edge of the wooden table (only waist-up visible behind the desk), holding a wooden bamboo scroll in his hands.",
+    "pad_after_sec": 0.35,
+    "narration": "The Huayang Guozhi records famine vanishing from Shu, earning its timeless name: Land of Abundance.",
+    "tts_text": "The Hwah-yahng Gwo-jur records famine vanishing from Shoo, earning its timeless name: Land of Abundance."
+  },
+  {
+    "id": "s134_qin_supply_base",
+    "visual_type": "scene",
+    "master_plate": "m7_qin_granary",
+    "use_character": false,
+    "image_file": "frames/s134_qin_supply_base.jpg",
+    "image_prompt": "Keep the exact ancient timber granary port and canal from image 1 in crisp morning light, showing massive timber storehouses overflowing with tied grain sacks and rows of wide-bellied wooden transport barges lined up along the quay. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "Ringed by steep mountains, Sichuan became an untouchable super-granary safely behind Qin's front lines.",
+    "tts_text": "Ringed by steep mountains, Sichwan became an untouchable super-granary safely behind Chin's front lines."
+  },
+  {
+    "id": "s135_floating_down_yangtze",
+    "visual_type": "scene",
+    "master_plate": "m4_chengdu_map",
+    "use_character": false,
+    "image_file": "frames/s135_floating_down_yangtze.jpg",
+    "image_prompt": "Keep the exact wooden map table and relief terrain from image 1 in dramatic warm torchlight, highlighting the continuous curving blue river highway linking the Sichuan Basin eastward down the Yangtze valley toward the rival southern plains. Empty tabletop scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "The Min River fed the Yangtze—giving Qin a downhill water highway straight into rival Chu.",
+    "tts_text": "The Min River fed the Yahng-tseh—giving Chin a downhill water highway straight into rival Choo."
+  },
+  {
+    "id": "s136_barges_vs_carts",
+    "visual_type": "scene",
+    "master_plate": "m7_qin_granary",
+    "use_character": true,
+    "image_file": "frames/s136_barges_vs_carts.jpg",
+    "image_prompt": "Keep the exact canal dock packed with loaded wooden grain barges from image 1 under clear golden skies. Place ONLY ONE single bamboo-hat stickman character from image 2 standing on the wooden pier gesturing proudly toward the deeply laden grain boats drifting smoothly downstream.",
+    "pad_after_sec": 0.35,
+    "narration": "Ox carts burned half their grain feeding animals. River barges carried ten times more for less."
+  },
+  {
+    "id": "s137_221bc_unification",
+    "visual_type": "scene_stats",
+    "master_plate": "m7_qin_granary",
+    "image_file": "frames/s134_qin_supply_base.jpg",
+    "pad_after_sec": 0.40,
+    "stats_overlay": {
+      "top": "THE LOGISTICS ADVANTAGE",
+      "sub": "FROM FLOODED MARSH TO IMPERIAL BREADBASKET",
+      "items": [
+        { "num": "256 BC", "label": "PROJECT BEGINS" },
+        { "num": "35 YRS", "label": "TO UNIFICATION" },
+        { "num": "221 BC", "label": "FIRST EMPIRE" }
+      ]
+    },
+    "narration": "Thirty-five years after Dujiangyan began, Qin crushed every rival kingdom and unified China in 221 BC.",
+    "tts_text": "Thirty-five years after Doo-jyang-yen began, Chin crushed every rival kingdom and unified China in 221 BC."
+  },
+  {
+    "id": "s138_jump_to_2008",
+    "visual_type": "scene",
+    "master_plate": "m8_modern_dujiangyan",
+    "use_character": false,
+    "image_file": "frames/s138_jump_to_2008.jpg",
+    "image_prompt": "Keep the exact modern Dujiangyan river valley, splitting island, and green plains from image 1 under a quiet warm spring afternoon sky with calm turquoise water gliding smoothly past the ancient headworks toward modern farmlands. Empty vista with no characters.",
+    "pad_after_sec": 0.35,
+    "badge": { "top": "MAY 12, 2008  •  2:28 PM", "sub": "THE ULTIMATE STRESS TEST", "accent": "#C94A2A" },
+    "music_cue": { "type": "bell", "midi": 48, "offset_sec": 0.06, "gain": 0.22 },
+    "narration": "Over two millennia later, on May 12, 2008, Li Bing's design faced its hardest test.",
+    "tts_text": "Over two millennia later, on May 12, 2008, Lee Bing's design faced its hardest test."
+  },
+  {
+    "id": "s139_wenchuan_strikes",
+    "visual_type": "scene",
+    "master_plate": "m8_modern_dujiangyan",
+    "use_character": false,
+    "image_file": "frames/s139_wenchuan_strikes.jpg",
+    "image_prompt": "Keep the exact modern river valley and mountain ridge from image 1 violently shaken under dark dusty storm-like tremors, showing landslides sliding down the distant mountain slopes and choppy shock ripples crisscrossing the river surface. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "At 2:28 PM, the Wenchuan fault ruptured with magnitude eight power just twenty-one kilometers away.",
+    "tts_text": "At 2:28 PM, the Wun-chwan fault ruptured with magnitude eight power just twenty-one kilometers away."
+  },
+  {
+    "id": "s140_ground_shaking",
+    "visual_type": "scene",
+    "master_plate": "m8_modern_dujiangyan",
+    "use_character": true,
+    "image_file": "frames/s140_ground_shaking.jpg",
+    "image_prompt": "Keep the exact river embankment and distant damaged hillside buildings from image 1 amid thick rising grey dust clouds. Place ONLY ONE single bamboo-hat stickman character from image 2 crouched low on the left foreground embankment holding onto his bamboo hat as the ground shakes.",
+    "pad_after_sec": 0.35,
+    "narration": "Seismic waves tore through Dujiangyan City, toppling concrete towers and shattering hillside temples.",
+    "tts_text": "Seismic waves tore through Doo-jyang-yen City, toppling concrete towers and shattering hillside temples."
+  },
+  {
+    "id": "s141_modern_fear",
+    "visual_type": "scene",
+    "master_plate": "m8_modern_dujiangyan",
+    "use_character": false,
+    "image_file": "frames/s141_modern_fear.jpg",
+    "image_prompt": "Keep the exact river gorge and valley from image 1 under tense hazy twilight skies, showing engineers' emergency inspection lanterns glowing faintly along the intact curved river levee while dark mountain silhouettes loom upstream. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "Rescuers raced upstream in dread. If the ancient intake failed, millions faced flash floods or drought."
+  },
+  {
+    "id": "s142_ancient_intact",
+    "visual_type": "scene",
+    "master_plate": "m8_modern_dujiangyan",
+    "use_character": true,
+    "image_file": "frames/s142_ancient_intact.jpg",
+    "image_prompt": "Keep the exact Fish Mouth divider and twin channels from image 1 under clear post-quake morning sunlight, showing smooth unbroken river water dividing steadily past the intact stone tip with only minor hairline surface cracks on the paved walkway. Place ONLY ONE single bamboo-hat stickman character from image 2 standing on the embankment pointing calmly at the flowing water.",
+    "pad_after_sec": 0.35,
+    "narration": "When dust cleared, engineers stood stunned. Yuzui had minor cracks; Feishayan and Baopingkou stood intact.",
+    "tts_text": "When dust cleared, engineers stood stunned. Yoo-zway had minor cracks; Fay-shah-yen and Bow-ping-koh stood intact."
+  },
+  {
+    "id": "s143_why_it_survived",
+    "visual_type": "scene",
+    "master_plate": "m8_modern_dujiangyan",
+    "use_character": false,
+    "image_file": "frames/s143_why_it_survived.jpg",
+    "image_prompt": "Keep the exact low-profile river dividing island and curving stone spillway from image 1 in clear crisp sunlight, emphasizing its low flat grounded silhouette hugging the natural riverbed contour without any tall fragile barrier wall. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "Why did it survive intensity-nine shaking? No tall rigid dam held back a lethal mountain of water."
+  },
+  {
+    "id": "s144_gravity_never_breaks",
+    "visual_type": "scene",
+    "master_plate": "m3_cliff_face",
+    "use_character": false,
+    "image_file": "frames/s144_gravity_never_breaks.jpg",
+    "image_prompt": "Keep the exact solid bedrock gorge of Baopingkou from image 1 in radiant afternoon light, showing calm clear teal water gliding steadily through the deep natural stone throat toward the sunlit plains. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "Anchored to bedrock, the low earth-and-stone levee flexed with tremors and never stopped flowing."
+  },
+  {
+    "id": "s145_disaster_lifeline",
+    "visual_type": "scene_stats",
+    "master_plate": "m8_modern_dujiangyan",
+    "image_file": "frames/s142_ancient_intact.jpg",
+    "pad_after_sec": 0.40,
+    "stats_overlay": {
+      "top": "2008 WENCHUAN QUAKE TEST",
+      "sub": "13 MILES FROM MAGNITUDE 8.0 EPICENTER",
+      "items": [
+        { "num": "21 km", "label": "FROM EPICENTER" },
+        { "num": "INTACT", "label": "ALL 3 CORE WORKS" },
+        { "num": "0 MIN", "label": "FLOW DOWNTIME" }
+      ]
+    },
+    "narration": "During disaster relief, that two-thousand-year-old lifeline kept water and crops alive across Sichuan.",
+    "tts_text": "During disaster relief, that two-thousand-year-old lifeline kept water and crops alive across Sichwan."
+  },
+  {
+    "id": "s146_modern_scale",
+    "visual_type": "scene",
+    "master_plate": "m8_modern_dujiangyan",
+    "use_character": false,
+    "image_file": "frames/s146_modern_scale.jpg",
+    "image_prompt": "Keep the exact sweeping modern Dujiangyan panorama from image 1 in glowing golden afternoon light, showing a vast endless emerald quilt of modern irrigated farmland, orchards, winding turquoise canals, and a bright modern metropolis shimmering on the horizon. Empty vista with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "Today, extensions on Li Bing's headworks irrigate over five hundred thirty thousand hectares of farmland.",
+    "tts_text": "Today, extensions on Lee Bing's headworks irrigate over five hundred thirty thousand hectares of farmland."
+  },
+  {
+    "id": "s147_modern_stats",
+    "visual_type": "scene_stats",
+    "master_plate": "m8_modern_dujiangyan",
+    "image_file": "frames/s146_modern_scale.jpg",
+    "pad_after_sec": 0.40,
+    "stats_overlay": {
+      "top": "MODERN LIVING HERITAGE",
+      "sub": "UNESCO WORLD HERITAGE  •  STILL ON DUTY",
+      "items": [
+        { "num": "530K+", "label": "HECTARES IRRIGATED" },
+        { "num": "30+", "label": "CITIES & COUNTIES" },
+        { "num": "10M+", "label": "LIVES SUSTAINED" }
+      ]
+    },
+    "narration": "Not a museum piece—it waters thirty cities and counties and feeds well over ten million lives."
+  },
+  {
+    "id": "s148_modern_dam_contrast",
+    "visual_type": "scene",
+    "master_plate": "m1_river_valley",
+    "use_character": true,
+    "image_file": "frames/s148_modern_dam_contrast.jpg",
+    "image_prompt": "Keep the exact sweeping river valley with the sleek Fish Mouth levee from image 1 in soft golden twilight. Place ONLY ONE single bamboo-hat stickman character from image 2 standing peacefully on the left cliff rim resting both hands on his wooden staff while gazing across the wide shining valley.",
+    "pad_after_sec": 0.35,
+    "narration": "Modern megadams average a fifty-to-hundred-year lifespan before silt and aging concrete force overhauls."
+  },
+  {
+    "id": "s149_humble_genius",
+    "visual_type": "scene",
+    "master_plate": "m2_worksite_bank",
+    "use_character": false,
+    "image_file": "frames/s149_humble_genius.jpg",
+    "image_prompt": "Keep the exact riverbank with woven bamboo cages filled with smooth river cobbles and clear flowing teal water from image 1 in warm nostalgic golden-hour sunlight. Empty peaceful scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "Li Bing flipped the question: instead of overpowering nature, how do you persuade gravity to help?",
+    "tts_text": "Lee Bing flipped the question: instead of overpowering nature, how do you persuade gravity to help?"
+  },
+  {
+    "id": "s150_three_lessons",
+    "visual_type": "scene",
+    "master_plate": "m5_feishayan_weir",
+    "use_character": false,
+    "image_file": "frames/s150_three_lessons.jpg",
+    "image_prompt": "Keep the exact graceful curving spillway and clear blue inner channel from image 1 bathed in warm sunrise mist, showing gentle shimmering ripples gliding seamlessly toward the carved stone gorge ahead. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "Split the current. Let the river flush its gravel. Build maintenance habits that outlive kings."
+  },
+  {
+    "id": "s151_next_hook",
+    "visual_type": "scene",
+    "master_plate": "m8_modern_dujiangyan",
+    "use_character": true,
+    "image_file": "frames/s151_next_hook.jpg",
+    "image_prompt": "Keep the exact sunlit Dujiangyan river valley and lush Chengdu Plain from image 1 in warm glowing late-afternoon light. Place ONLY ONE single bamboo-hat stickman character from image 2 standing on the foreground left overlook holding his walking staff, turning slightly toward the bright open horizon.",
+    "pad_after_sec": 0.40,
+    "narration": "Long before steel turbines or computers, bamboo baskets and geometry solved a timeless engineering puzzle."
+  },
+  {
+    "id": "s152_finale_end",
+    "visual_type": "end_scene",
+    "master_plate": "m8_modern_dujiangyan",
+    "use_character": true,
+    "image_file": "frames/s152_finale_end.jpg",
+    "image_prompt": "Keep the exact grand modern-meets-ancient Dujiangyan river valley from image 1 in epic golden sunset light with clear turquoise water glistening past the Fish Mouth island out toward the lush Sichuan plains. Place ONLY ONE single bamboo-hat stickman character from image 2 standing calmly on the rocky foreground left bluff with his wooden staff, looking proudly across the valley.",
+    "pad_after_sec": 1.20,
+    "badge": {
+      "top": "TODAY  •  2,280 YEARS LATER",
+      "sub": "ZERO DAMS  •  10 MILLION LIVES",
+      "accent": "#2E8B6E"
+    },
+    "end_footer": "BRONZE & JADE  •  ANCIENT ENGINEERING",
+    "music_cue": { "type": "bell", "midi": 62, "offset_sec": 0.15, "gain": 0.24 },
+    "narration": "Over two thousand two hundred years later, without a dam, Li Bing's machine still waters ten million lives.",
+    "tts_text": "Over two thousand two hundred years later, without a dam, Lee Bing's machine still waters ten million lives."
+  }
+]

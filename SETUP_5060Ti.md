@@ -68,11 +68,14 @@ $env:OPENAI_API_KEY = "<你的 OpenAI API Key>"
 python pipeline\02_gen_images_api.py episodes\ep02_ancient_winter --backend openai
 ```
 
-### B. 本地 ComfyUI Flux Kontext 零 API 费方案（5060 Ti 8GB 可选）
-仅当需要完全离线零成本出图时才需安装 ComfyUI：
-1. 安装 ComfyUI 官方便携版（PyTorch cu128）+ `ComfyUI-GGUF`；
-2. 下载 **Flux.1 Kontext [dev] GGUF Q4_K_M**（8GB 显存稳跑）；
-3. 用于“母场景 + 主角设定图 → 一致分镜图”本地推理（速度慢于云端 API，但零边际费用）。
+### B. 本地 ComfyUI 零 API 费离线双模型方案（RTX 5060 Ti 8GB 已实测跑通）
+采用全 Apache 2.0 商用友好双模型组合（共用 `qwen_3_4b_fp8_mixed.safetensors` 文本编码器，总计仅 `13.86 GB`，零 OOM）：
+1. **Phase 1 空景母场景（纯文生图）**：`z_image_turbo_nvfp4.safetensors`（8 步，原生 Blackwell NVFP4）+ `ae.safetensors`；
+2. **Phase 2 多图参考分镜（母图 + 主角卡）**：`flux-2-klein-4b-fp8.safetensors`（4 步，热态实测 `~10.6 秒/张` @ `1280×720`，180 镜长片仅需约 32 分钟）+ `flux2-vae.safetensors`；
+3. 一键批量出图（自动分批减少模型切换，跑完自动调用 `/free` 释放显存以便衔接 CosyVoice3）：
+   ```powershell
+   .\.venv\Scripts\python.exe pipeline\02_gen_images_api.py episodes\ep02_ancient_winter --backend comfyui --auto-start-comfyui
+   ```
 
 ### C. YouTube 自动发布（`social-auto-upload`）
 按全局发布规范，通过代理 `http://127.0.0.1:7897` 使用 `--descf` 传入每期目录下的 `youtube_desc.txt` 及 `out/cover_16x9.jpg` 自动上传。

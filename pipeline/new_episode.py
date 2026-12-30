@@ -42,6 +42,13 @@ def create_episode(ep_id: str, title: str, year: str, subtitle: str):
             "sub_3x4": subtitle.upper(),
             "footer_3x4": title.upper()[:42]
         },
+        "masters": [
+            {
+                "id": "m1_main_location",
+                "image_file": "masters/m1_main_location.jpg",
+                "image_prompt": "Wide establishing historical landscape matching the episode era and geography, empty background with NO characters or people."
+            }
+        ],
         "shots": [
             {
                 "id": "s01_hook",

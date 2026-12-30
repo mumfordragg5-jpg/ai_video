@@ -41,6 +41,34 @@ powershell -ExecutionPolicy Bypass -File .\pipeline\run_episode.ps1 episodes\ep0
 powershell -ExecutionPolicy Bypass -File .\pipeline\run_episode.ps1 episodes\ep01_dujiangyan_pilot -SkipTTS
 ```
 
+### 使用本机 CosyVoice 生成英文旁白
+
+如果已经有本地 CosyVoice 模型，可以替换 Kokoro。CosyVoice 模型只需加载一次，
+每个镜头仍会生成独立 WAV，并继续由 `storyboard.json` 控制画面时间轴。
+
+```powershell
+$env:PATH = "$PWD\.venv\Scripts;D:\ffmpeg\ffmpeg-8.1.1-full_build-shared\bin;$env:PATH"
+$cosy = "D:\work_doc\open_resource\CosyVoice"
+
+powershell -ExecutionPolicy Bypass -File .\pipeline\run_episode.ps1 `
+  episodes\ep01_dujiangyan_pilot `
+  -TTSBackend cosyvoice `
+  -CosyVoiceRoot $cosy `
+  -CosyVoiceModelDir "$cosy\pretrained_models\Fun-CosyVoice3-0.5B" `
+  -CosyVoicePromptWav "$cosy\voice-my-women-English.mp3" `
+  -OutName final_cosyvoice.mp4 `
+  -WithSubtitles
+```
+
+加上 `-WithSubtitles` 后，流水线会在保留无字幕原片 `out/final_cosyvoice.mp4` 的同时，自动输出 `out/final_cosyvoice.srt` 和烧录字幕版 `out/final_cosyvoice_subtitled.mp4`（含针对底部统计条与页脚的自动防遮挡避让），并分别执行自动 QC。如需单独重烧字幕，可直接运行 `pipeline/07_subtitles.py`。
+
+这条命令会先生成旁白和时间轴，再混音、渲染并执行 QC。只想重做旁白时，
+单独运行 `01_tts_align.py`，参数为 `--tts-backend cosyvoice` 和上面的三条路径参数。
+
+本机 CosyVoice3 输出是 24000 Hz，流水线会自动重采样到混音所需的 44100 Hz。
+CosyVoice 语速可在 `script_plan.json` 中通过 `cosyvoice_speed` 单独设置，默认是 `1.0`。
+如果显存或驱动不适合半精度，可在总装命令中增加 `-CosyVoiceFP32`。
+
 > 详细 5060 Ti 工作站配置见 [SETUP_5060Ti.md](SETUP_5060Ti.md)，完整项目规划见 [PLAN.md](PLAN.md)，分镜与生图 SOP 见 [docs/PIPELINE_GUIDE.md](docs/PIPELINE_GUIDE.md)。
 
 ---
@@ -62,10 +90,11 @@ ai_video/
 ├─ pipeline/                        # 可复用全自动生产流水线（零硬编码路径）
 │  ├─ new_episode.py                # 一键创建新期目录与 script_plan.json 模板
 │  ├─ 01_tts_align.py               # Audio-First 离线 Kokoro-82M 配音 + 专名注音 + 自动生成时间轴
-│  ├─ 02_gen_images_api.py          # 多图参考批量生图器（支持 Gemini Nano Banana / OpenAI / Contact Sheet）
+│  ├─ 02_gen_images_api.py          # 多图参考批量生图器（支持本地 ComfyUI 双模型离线出图 / Gemini / OpenAI / Contact Sheet）
 │  ├─ 04_mix_audio.py               # 播客级纯净人声 + 低频青铜氛围 + 章节音乐/实录 SFX 混音
 │  ├─ 05_assemble_video.py          # 总装引擎（静帧 + 连续 2D 动画 + 3D 视频段 + 双封面）
 │  ├─ 06_qc_check.py                # 自动化质检（音画同步、第 1 帧防黑屏检测、12 格抽帧拼图）
+│  ├─ 07_subtitles.py               # SRT + 布局自适应 ASS 字幕生成与烧录（不覆盖无字幕原片）
 │  ├─ render_overlays.cjs           # 零错字标题卡 / 左上角地标徽章 / 实景底部指标条 / 双封面渲染器
 │  ├─ render_yuzui_anim.cjs         # 30fps 连续手绘鱼嘴动态分水演示（概览 -> 枯水 -> 洪水排沙）
 │  ├─ prepare_composites.py         # 白底角色高精度抠图合成与电影景别裁切工具
@@ -87,11 +116,16 @@ ai_video/
 # 1. 创建新期骨架
 python pipeline/new_episode.py ep02_ancient_winter --title "How People Survived Winter in Ancient China" --year "1100 AD" --subtitle "NO COAL • NO GLASS"
 
-# 2. 在 episodes/ep02_ancient_winter/masters/ 放入 6-8 张母场景图，完善 script_plan.json
-# 3. （可选）调用 API 批量多图参考生成分镜并出联系表人工抽检
+# 2. 在 script_plan.json 中填写 masters（6-8 张空景母图）与 shots 分镜提示词
+# 3A. 本地 RTX 5060 Ti ComfyUI 离线零费用出图（推荐，先自动生成母图再双图参考批量出分镜，热态 ~10.6s/张）
+.\.venv\Scripts\python.exe pipeline\02_gen_images_api.py episodes\ep02_ancient_winter --backend comfyui --auto-start-comfyui
+# （如需局部重刷某几个穿帮镜头并换种子：）
+.\.venv\Scripts\python.exe pipeline\02_gen_images_api.py episodes\ep02_ancient_winter --backend comfyui --shots s08,s14 --seed 999
+
+# 3B. 或使用云端 API 批量多图参考出图
 $env:GEMINI_API_KEY = "<YOUR_KEY>"
 python pipeline/02_gen_images_api.py episodes/ep02_ancient_winter --backend gemini
 
-# 4. 一键配音、混音、总装与自动质检
-powershell -ExecutionPolicy Bypass -File .\pipeline\run_episode.ps1 episodes\ep02_ancient_winter --OutName final.mp4
+# 4. 一键配音、混音、总装、字幕烧录与自动质检
+powershell -ExecutionPolicy Bypass -File .\pipeline\run_episode.ps1 episodes\ep02_ancient_winter -OutName final.mp4 -WithSubtitles
 ```

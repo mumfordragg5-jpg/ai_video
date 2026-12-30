@@ -1,0 +1,239 @@
+[
+  {
+    "id": "s021_qin_conquest",
+    "visual_type": "scene",
+    "master_plate": "m4_chengdu_map",
+    "use_character": false,
+    "image_file": "frames/s021_qin_conquest.jpg",
+    "image_prompt": "Keep the exact wooden war-room table and sculpted relief map from image 1, now scattered with small carved wooden chess-like markers and tiny dark cloth flags planted across the basin in warm torchlight. Empty tabletop scene with no characters.",
+    "pad_after_sec": 0.35,
+    "badge": { "top": "316 BC  •  WARRING STATES", "sub": "THE STATE OF QIN CONQUERS SHU", "accent": "#B84B1D" },
+    "music_cue": { "type": "bell", "midi": 48, "offset_sec": 0.06, "gain": 0.20 },
+    "narration": "In 316 BC, the rising State of Qin conquered the chaotic kingdom of Shu.",
+    "tts_text": "In 316 BC, the rising State of Chin conquered the chaotic kingdom of Shoo."
+  },
+  {
+    "id": "s022_war_economy",
+    "visual_type": "scene",
+    "master_plate": "m7_qin_granary",
+    "use_character": false,
+    "image_file": "frames/s022_war_economy.jpg",
+    "image_prompt": "Keep the exact ancient wooden granary buildings and canal pier from image 1, looking half-empty and austere under cool overcast skies, with only a few sparse grain sacks sitting on the dock and empty barges tied up. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "Qin fought six rival kingdoms. Winning demanded one thing above swords: reliable grain.",
+    "tts_text": "Chin fought six rival kingdoms. Winning demanded one thing above swords: reliable grain."
+  },
+  {
+    "id": "s023_logistics_problem",
+    "visual_type": "scene",
+    "master_plate": "m7_qin_granary",
+    "use_character": true,
+    "image_file": "frames/s023_logistics_problem.jpg",
+    "image_prompt": "Keep the exact ancient granary yard and canal dock from image 1 under gloomy grey clouds. Place ONLY ONE single bamboo-hat stickman character from image 2 standing beside an open wooden grain crate in the center foreground, inspecting a tiny handful of damp grain with a worried frown.",
+    "pad_after_sec": 0.35,
+    "narration": "Half-million-man armies emptied granaries fast, while Sichuan floods ruined harvest after harvest.",
+    "tts_text": "Half-million-man armies emptied granaries fast, while Sichwan floods ruined harvest after harvest."
+  },
+  {
+    "id": "s024_straight_dam_idea",
+    "visual_type": "scene",
+    "master_plate": "m2_worksite_bank",
+    "use_character": false,
+    "image_file": "frames/s024_straight_dam_idea.jpg",
+    "image_prompt": "Keep the exact riverbank and distant hills from image 1, showing a crude thick earth-and-stone dam wall built straight across the rushing river from bank to bank, holding back dark swollen muddy water behind it. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "Human instinct is simple: stack rocks across the channel and force water to stop."
+  },
+  {
+    "id": "s025_dam_flaw_one",
+    "visual_type": "scene",
+    "master_plate": "m2_worksite_bank",
+    "use_character": false,
+    "image_file": "frames/s025_dam_flaw_one.jpg",
+    "image_prompt": "Keep the exact riverbank and cross-river stone wall from image 1, showing thick mud banks and piled river cobbles filling the water behind the wall almost up to its top crest, turning the reservoir into a brown gravel flat. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "On the Min River, that triggers three disasters. First, gravel buries the dam."
+  },
+  {
+    "id": "s026_dam_flaw_two",
+    "visual_type": "scene",
+    "master_plate": "m2_worksite_bank",
+    "use_character": false,
+    "image_file": "frames/s026_dam_flaw_two.jpg",
+    "image_prompt": "Keep the exact riverbank and stone dam wall from image 1, now cracking wide open as furious foaming muddy water blasts through a jagged breach in the center, scattering logs and rocks downstream under storm clouds. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "Within summers, stones fill the basin, pressure spikes, and flash floods shatter the wall."
+  },
+  {
+    "id": "s027_dam_flaw_three",
+    "visual_type": "scene",
+    "master_plate": "m1_river_valley",
+    "use_character": false,
+    "image_file": "frames/s027_dam_flaw_three.jpg",
+    "image_prompt": "Keep the exact valley and river bend from image 1, showing a shattered dam sending a towering brown wall of floodwater crashing down onto the riverside village huts and flat-bottom wooden boats smashed on the rocks. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "Worse, a solid wall blocks boat traffic and turns floods into sudden tsunamis."
+  },
+  {
+    "id": "s028_dam_failure_stats",
+    "visual_type": "scene_stats",
+    "master_plate": "m2_worksite_bank",
+    "image_file": "frames/s026_dam_flaw_two.jpg",
+    "pad_after_sec": 0.40,
+    "stats_overlay": {
+      "top": "WHY RIGID DAMS FAILED",
+      "sub": "THREE FATAL FLAWS ON A MOUNTAIN RIVER",
+      "items": [
+        { "num": "SILTS UP", "label": "GRAVEL CHOKES WALL" },
+        { "num": "BURSTS", "label": "FLASH FLOOD BLOWOUT" },
+        { "num": "BLOCKED", "label": "NO BOAT PASSAGE" }
+      ]
+    },
+    "narration": "Fighting a mountain river head-on with brute stone fails. The river always wins."
+  },
+  {
+    "id": "s029_king_zhao_appoints",
+    "visual_type": "scene",
+    "master_plate": "m4_chengdu_map",
+    "use_character": true,
+    "image_file": "frames/s029_king_zhao_appoints.jpg",
+    "image_prompt": "Keep the exact wooden map table and Sichuan relief terrain map from image 1 under warm golden lamp glow. Place ONLY ONE single bamboo-hat stickman character from image 2 standing on the floor BEHIND the far back edge of the wooden table (only waist-up visible behind the table, NEVER standing on top of the table or parchment map), holding a rolled wooden imperial scroll in one hand.",
+    "pad_after_sec": 0.35,
+    "badge": { "top": "256 BC  •  LI BING", "sub": "GOVERNOR OF SHU COMMANDERY", "accent": "#D97736" },
+    "narration": "Around 256 BC, King Zhao of Qin appointed Governor Li Bing to tame Shu.",
+    "tts_text": "Around 256 BC, King Jow of Chin appointed Governor Lee Bing to tame Shoo."
+  },
+  {
+    "id": "s030_libing_not_desk",
+    "visual_type": "scene",
+    "master_plate": "m1_river_valley",
+    "use_character": true,
+    "image_file": "frames/s030_libing_not_desk.jpg",
+    "image_prompt": "Keep the exact mountain valley and winding river from image 1 in crisp morning mist. Place ONLY ONE single bamboo-hat stickman character from image 2 standing on the rocky foreground ridge on the left with a walking staff and rolled bamboo map tucked under one arm, studying the river bend intently.",
+    "pad_after_sec": 0.35,
+    "narration": "Li Bing never worked from a palace desk. He hiked every bend himself.",
+    "tts_text": "Lee Bing never worked from a palace desk. He hiked every bend himself."
+  },
+  {
+    "id": "s031_measuring_depths",
+    "visual_type": "scene",
+    "master_plate": "m2_worksite_bank",
+    "use_character": true,
+    "image_file": "frames/s031_measuring_depths.jpg",
+    "image_prompt": "Keep the exact rocky riverbank and flowing turquoise river from image 1 in clear morning daylight. Place ONLY ONE single bamboo-hat stickman character from image 2 crouched near the water's edge on the left bank dipping a long marked bamboo pole straight down into the river to measure depth.",
+    "pad_after_sec": 0.35,
+    "narration": "He timed flood peaks, measured gravel shoals, and tracked where heavy boulders rolled."
+  },
+  {
+    "id": "s032_observing_bends",
+    "visual_type": "scene",
+    "master_plate": "m1_river_valley",
+    "use_character": false,
+    "image_file": "frames/s032_observing_bends.jpg",
+    "image_prompt": "Keep the exact curved river valley from image 1, highlighting the sharp river bend where deep dark-blue water hugs the concave outer rock bank while tan gravel bars settle smoothly along the shallower inner curve in bright daylight. Empty landscape with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "Then he spotted a principle fluid engineers still teach: curving rivers sort themselves."
+  },
+  {
+    "id": "s033_bend_physics_hint",
+    "visual_type": "scene",
+    "master_plate": "m3_cliff_face",
+    "use_character": true,
+    "image_file": "frames/s033_bend_physics_hint.jpg",
+    "image_prompt": "Keep the exact cliff wall and swirling river current from image 1 under clear sunlight, with crisp hand-drawn blue current swirls visible on the water surface. Place ONLY ONE single bamboo-hat stickman character from image 2 standing on the foreground stone ledge pointing down at the swirling water curve.",
+    "pad_after_sec": 0.35,
+    "narration": "Around a bend, fast top water swings outward while heavy silt pushes opposite."
+  },
+  {
+    "id": "s034_throw_out_dam",
+    "visual_type": "scene",
+    "master_plate": "m2_worksite_bank",
+    "use_character": true,
+    "image_file": "frames/s034_throw_out_dam.jpg",
+    "image_prompt": "Keep the exact riverbank clearing from image 1 in warm bright daylight. Place ONLY ONE single bamboo-hat stickman character from image 2 standing in the center foreground, holding out both hands in a decisive splitting gesture while looking confidently toward the river.",
+    "pad_after_sec": 0.35,
+    "narration": "That insight flipped the problem upside down. Li Bing threw out the dam.",
+    "tts_text": "That insight flipped the problem upside down. Lee Bing threw out the dam."
+  },
+  {
+    "id": "s035_three_part_concept",
+    "visual_type": "scene",
+    "master_plate": "m4_chengdu_map",
+    "use_character": true,
+    "image_file": "frames/s035_three_part_concept.jpg",
+    "image_prompt": "Keep the exact wooden table and terrain relief map from image 1 under crisp bright light, showing a small sculpted clay island wedge placed right in the middle of the river bend on the map. Place ONLY ONE single bamboo-hat stickman character from image 2 leaning over the map placing a tiny clay wedge.",
+    "pad_after_sec": 0.35,
+    "narration": "Instead of blocking the river, he guided it through three linked gravity pieces."
+  },
+  {
+    "id": "s036_preview_part1",
+    "visual_type": "scene",
+    "master_plate": "m1_river_valley",
+    "use_character": false,
+    "image_file": "frames/s036_preview_part1.jpg",
+    "image_prompt": "Keep the exact river valley and mountain gorge from image 1 in crisp morning sunlight, building a long low streamlined wedge-shaped stone-and-earth dividing dike island anchored solidly down the middle of the river bend to split the turquoise water cleanly into two parallel channels (NO boats, NO ships, NO huts on the island). Empty vista with no characters.",
+    "pad_after_sec": 0.30,
+    "narration": "First: Yuzui, the Fish Mouth island, splitting the river into two channels.",
+    "tts_text": "First: Yoo-zway, the Fish Mouth island, splitting the river into two channels."
+  },
+  {
+    "id": "s037_preview_part2",
+    "visual_type": "scene",
+    "master_plate": "m5_feishayan_weir",
+    "use_character": false,
+    "image_file": "frames/s037_preview_part2.jpg",
+    "image_prompt": "Keep the exact low curving cobble spillway weir and twin channels from image 1 in crisp daylight, showing excess foaming river water gently spilling sideways over the low stone crest into the wide rocky outer bed. Empty scene with no characters.",
+    "pad_after_sec": 0.30,
+    "narration": "Second: Feishayan, a low side spillway dumping excess floodwater and boulders.",
+    "tts_text": "Second: Fay-shah-yen, a low side spillway dumping excess floodwater and boulders."
+  },
+  {
+    "id": "s038_preview_part3",
+    "visual_type": "scene",
+    "master_plate": "m3_cliff_face",
+    "use_character": false,
+    "image_file": "frames/s038_preview_part3.jpg",
+    "image_prompt": "Keep the exact rocky cliff face and river bank from image 1, showing a clean narrow canyon throat carved straight through the rock spur with calm blue water pouring through toward sunlit green fields beyond. Empty scene with no characters.",
+    "pad_after_sec": 0.35,
+    "narration": "Third: Baopingkou, a narrow rock throat carved straight through solid mountain stone.",
+    "tts_text": "Third: Bow-ping-koh, a narrow rock throat carved straight through solid mountain stone."
+  },
+  {
+    "id": "s039_three_parts_stats",
+    "visual_type": "scene_stats",
+    "master_plate": "m1_river_valley",
+    "image_file": "frames/s036_preview_part1.jpg",
+    "pad_after_sec": 0.40,
+    "stats_overlay": {
+      "top": "THE THREE-PART ENGINE",
+      "sub": "GRAVITY + GEOMETRY  •  ZERO MOVING PARTS",
+      "items": [
+        { "num": "YUZUI", "label": "SPLITS FLOW" },
+        { "num": "FEISHAYAN", "label": "EJECTS SILT" },
+        { "num": "BAOPINGKOU", "label": "CAPS FLOOD" }
+      ]
+    },
+    "narration": "No gates to jam, no hinges to rust, no walls to burst—pure geometry."
+  },
+  {
+    "id": "s040_first_hurdle",
+    "visual_type": "scene",
+    "master_plate": "m2_worksite_bank",
+    "use_character": true,
+    "image_file": "frames/s040_first_hurdle.jpg",
+    "image_prompt": "Keep the exact riverbank worksite and roaring river from image 1 under brisk windy skies with choppy white-capped current. Place ONLY ONE single bamboo-hat stickman character from image 2 standing on the rocky shore staring out at the fast-moving water with hands on hips.",
+    "pad_after_sec": 0.35,
+    "narration": "Elegant on paper—now how do you build an island inside a roaring torrent?"
+  },
+  {
+    "id": "s041_no_concrete_hook",
+    "visual_type": "scene",
+    "master_plate": "m2_worksite_bank",
+    "use_character": false,
+    "image_file": "frames/s041_no_concrete_hook.jpg",
+    "image_prompt": "Keep the exact riverbank worksite from image 1 in daylight, focusing on raw local materials piled neatly along the shore: fresh green cut bamboo stalks, smooth grey river cobbles, and rough pine logs tied with hemp rope. Empty scene with no characters.",
+    "pad_after_sec": 0.40,
+    "narration": "Li Bing had no cement or steel cranes—only stones, pine timber, and bamboo.",
+    "tts_text": "Lee Bing had no cement or steel cranes—only stones, pine timber, and bamboo."
+  }
+]
