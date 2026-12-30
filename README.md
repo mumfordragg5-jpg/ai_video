@@ -85,7 +85,8 @@ ai_video/
 ├─ requirements.txt                 # Python 依赖清单
 ├─ .tools/                          # 轻量前端渲染工具链 (playwright-core + three；模型自动下载至此)
 ├─ assets_shared/
-│  ├─ character/protagonist_ref.jpg # 频道通用原创 IP：竹斗笠极简火柴人三视图设定卡
+│  ├─ branding/                     # @BronzeAndJade 频道官方视觉包（头像/2560×1440横幅/水印/Studio配置手册）
+│  ├─ character/protagonist_single.jpg # 频道永久原创 IP：青铜回纹斗笠镶翡翠玉璧火柴人单人设定卡（含 EP01 旧版备份）
 │  └─ sfx_library/                  # 真实录制的 CC0 Foley 音效库目录与规范
 ├─ pipeline/                        # 可复用全自动生产流水线（零硬编码路径）
 │  ├─ new_episode.py                # 一键创建新期目录与 script_plan.json 模板

@@ -63,7 +63,7 @@
 
 ## 四、多平台一键发布文案（全套宣发包）
 
-### A 套：YouTube 出海主频道包（主发平台 · Bronze & Jade 独立频道，账号待注册）
+### A 套：YouTube 出海主频道包（主发平台 · Bronze & Jade `@BronzeAndJade`）
 
 - **主标题（80 字符，严控 < 100 字符）**：
   ```text
@@ -81,11 +81,11 @@
   ```text
   Ancient Engineering,Dujiangyan,History of Engineering,China History,Fluid Dynamics,Li Bing,Ancient Technology,Hydraulic Engineering,Documentary,Bronze and Jade
   ```
-- **YouTube `sau` 一键上传/定时排期命令模板**（使用本地代理 `127.0.0.1:7897`；请替换为 Bronze & Jade 注册后的独立账号别名，**严禁误用科技频道 `FrontierTechExplainer`**）：
+- **YouTube `sau` 一键上传/定时排期命令模板**（使用本地代理 `127.0.0.1:7897`；专属别名 **`BronzeAndJade`**，**严禁误用科技频道 `FrontierTechExplainer`**）：
   ```powershell
   cd D:\work_doc\CapCutDemo\YouTubeVideo\social-auto-upload
   sau youtube upload-video `
-    --account <BRONZE_JADE_ACCOUNT> `
+    --account BronzeAndJade `
     --file "D:\work_file\ai_video\ai_video\episodes\ep01_dujiangyan_full\out\final_dujiangyan_full_subtitled_1080p_upload.mp4" `
     --thumbnail "D:\work_file\ai_video\ai_video\episodes\ep01_dujiangyan_full\out\cover_16x9.jpg" `
     --title "The 2,280-Year-Old Machine That Still Feeds 10 Million People — Without a Dam" `

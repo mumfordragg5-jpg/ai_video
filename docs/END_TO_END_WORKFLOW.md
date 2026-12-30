@@ -169,12 +169,12 @@ cd D:\work_file\ai_video\ai_video
 
 1. **精确校准时间戳**：严格按 `storyboard_cosyvoice.json` 中各章首镜 `start_sec` 更新 `youtube_desc.txt`。
 2. **YouTube 账号隔离规范**：
-   - **Bronze & Jade** 使用专属英文历史频道账号（当前待注册，模板统一用占位符 `<BRONZE_JADE_ACCOUNT>`），**严禁误用科技频道账号 `FrontierTechExplainer`**！
-   - 待账号注册并完成 `sau youtube login --account <BRONZE_JADE_ACCOUNT>` 后，再按以下模板排期上传（出海需开本地代理 `127.0.0.1:7897`）：
+   - **Bronze & Jade** 使用专属独立英文历史频道 **`@BronzeAndJade`**（`sau` 账号别名：**`BronzeAndJade`**），**严禁误用科技频道账号 `FrontierTechExplainer`**！
+   - 完成 `sau youtube login --account BronzeAndJade` 后，按以下模板排期上传（出海需开本地代理 `127.0.0.1:7897`）：
      ```powershell
      cd D:\work_doc\CapCutDemo\YouTubeVideo\social-auto-upload
      sau youtube upload-video `
-       --account <BRONZE_JADE_ACCOUNT> `
+       --account BronzeAndJade `
        --file "D:\work_file\ai_video\ai_video\episodes\<ep>\out\final_<ep>.mp4" `
        --thumbnail "D:\work_file\ai_video\ai_video\episodes\<ep>\out\cover_16x9.jpg" `
        --title "<TITLE_UNDER_100_CHARS>" `
