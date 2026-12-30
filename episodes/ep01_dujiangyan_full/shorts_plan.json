@@ -1,0 +1,66 @@
+{
+  "master_mp4": "final_dujiangyan_full.mp4",
+  "shorts": [
+    {
+      "slug": "short01_fire_and_ice_rock",
+      "title": "How Ancient China Split Solid Bedrock Without Gunpowder",
+      "kicker": "ANCIENT ENGINEERING · 256 BC",
+      "title_line1": "HOW CHINA SPLIT A MOUNTAIN",
+      "title_line2": "WITHOUT GUNPOWDER",
+      "cta_text": "FULL 18-MIN BREAKDOWN ON BRONZE & JADE",
+      "ep_tag": "DUJIANGYAN · BAOPINGKOU BOTTLENECK",
+      "stage_y": 560,
+      "stage_h": 608,
+      "shot_ids": [
+        "s082_no_gunpowder_era",
+        "s084_chapter4_cliffhanger",
+        "s086_bonfire_ignite",
+        "s089_thermal_quench",
+        "s090_thermal_shock_physics",
+        "s094_eight_years_grind",
+        "s095_breakthrough_moment",
+        "s097_baopingkou_stats"
+      ]
+    },
+    {
+      "slug": "short02_buried_iron_bars",
+      "title": "The Buried Iron Bars That Kept a 2,280-Year-Old Machine Alive",
+      "kicker": "ANCIENT ENGINEERING · 256 BC",
+      "title_line1": "THE ANTI-CHEATING TRICK",
+      "title_line2": "THAT LASTED 2,280 YEARS",
+      "cta_text": "FULL 18-MIN BREAKDOWN ON BRONZE & JADE",
+      "ep_tag": "DUJIANGYAN · SUIXIU & WOTIE",
+      "stage_y": 560,
+      "stage_h": 608,
+      "shot_ids": [
+        "s109_suixiu_ritual",
+        "s110_winter_block_inner",
+        "s112_cheat_problem",
+        "s113_wotie_reveal",
+        "s114_wotie_rule",
+        "s115_six_word_maxim",
+        "s116_why_both_matter"
+      ]
+    },
+    {
+      "slug": "short03_2008_earthquake",
+      "title": "A Magnitude 8.0 Quake Hit 13 Miles Away — This 256 BC Machine Never Stopped",
+      "kicker": "MAY 12, 2008 · MAGNITUDE 8.0",
+      "title_line1": "13 MILES FROM THE EPICENTER",
+      "title_line2": "NEVER STOPPED FOR 1 MINUTE",
+      "cta_text": "FULL 18-MIN BREAKDOWN ON BRONZE & JADE",
+      "ep_tag": "DUJIANGYAN · DAMLESS RIVER ENGINE",
+      "stage_y": 560,
+      "stage_h": 608,
+      "shot_ids": [
+        "s138_jump_to_2008",
+        "s139_wenchuan_strikes",
+        "s140_ground_shaking",
+        "s141_modern_fear",
+        "s142_ancient_intact",
+        "s143_why_it_survived",
+        "s145_disaster_lifeline"
+      ]
+    }
+  ]
+}

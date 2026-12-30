@@ -69,7 +69,7 @@ powershell -ExecutionPolicy Bypass -File .\pipeline\run_episode.ps1 `
 CosyVoice 语速可在 `script_plan.json` 中通过 `cosyvoice_speed` 单独设置，默认是 `1.0`。
 如果显存或驱动不适合半精度，可在总装命令中增加 `-CosyVoiceFP32`。
 
-> 详细 5060 Ti 工作站配置见 [SETUP_5060Ti.md](SETUP_5060Ti.md)，完整项目规划见 [PLAN.md](PLAN.md)，分镜与生图 SOP 见 [docs/PIPELINE_GUIDE.md](docs/PIPELINE_GUIDE.md)。
+> 详细 5060 Ti 工作站配置见 [SETUP_5060Ti.md](SETUP_5060Ti.md)，完整项目规划见 [PLAN.md](PLAN.md)，**端到端全流程生产 SOP（离线生图 → CosyVoice → 1080p 原生矢量字幕上传母版 → 9:16 Shorts 切片）** 见 [docs/END_TO_END_WORKFLOW.md](docs/END_TO_END_WORKFLOW.md)，基础协议速查见 [docs/PIPELINE_GUIDE.md](docs/PIPELINE_GUIDE.md)。
 
 ---
 
@@ -94,18 +94,23 @@ ai_video/
 │  ├─ 04_mix_audio.py               # 播客级纯净人声 + 低频青铜氛围 + 章节音乐/实录 SFX 混音
 │  ├─ 05_assemble_video.py          # 总装引擎（静帧 + 连续 2D 动画 + 3D 视频段 + 双封面）
 │  ├─ 06_qc_check.py                # 自动化质检（音画同步、第 1 帧防黑屏检测、12 格抽帧拼图）
-│  ├─ 07_subtitles.py               # SRT + 布局自适应 ASS 字幕生成与烧录（不覆盖无字幕原片）
+│  ├─ 07_subtitles.py               # SRT + 布局自适应 ASS 字幕生成与烧录（支持单次 Lanczos 1080p 上采样 + 原生矢量字幕）
+│  ├─ 08_render_shorts.py           # 9:16 竖版 Shorts 批量切片器（零裁切 16:9 舞台 + 重映射竖版字幕 + 4帧质检条）
 │  ├─ render_overlays.cjs           # 零错字标题卡 / 左上角地标徽章 / 实景底部指标条 / 双封面渲染器
+│  ├─ render_shorts_overlay.cjs     # 1080×1920 透明 RGBA Shorts 悬念顶栏 + 青铜边框 + 底部正片引流 CTA 渲染器
 │  ├─ render_yuzui_anim.cjs         # 30fps 连续手绘鱼嘴动态分水演示（概览 -> 枯水 -> 洪水排沙）
+│  ├─ validate_plan.py              # script_plan.json 严格剧本与分镜规范校验器
 │  ├─ prepare_composites.py         # 白底角色高精度抠图合成与电影景别裁切工具
 │  └─ run_episode.ps1               # 单期一键全流程总控脚本
 ├─ demos/
 │  └─ dujiangyan_3d/                # Three.js 纯代码 3D 都江堰流体演示（10s 样片 + 完整源码）
 ├─ episodes/
-│  └─ ep01_dujiangyan_pilot/        # 首条跑通样片（母图、分镜、脚本、封面、成片、YouTube 文案）
+│  ├─ ep01_dujiangyan_pilot/        # 首条跑通样片（母图、分镜、脚本、封面、成片、YouTube 文案）
+│  └─ ep01_dujiangyan_full/         # 首条 17:49 完整长片（152 镜、双封面、3 条 9:16 Shorts、完整宣发交付报告）
 └─ docs/
    ├─ competition_report.md         # YouTube 英文中国历史赛道 32 频道竞品验证报告
-   └─ PIPELINE_GUIDE.md             # 工业化制作 SOP（剧本 Schema、生图一致法、音频与连贯性避坑）
+   ├─ END_TO_END_WORKFLOW.md        # 端到端完整制作流程 SOP（离线生图 / CosyVoice / 1080p 上传母版 / Shorts / Git 规范）
+   └─ PIPELINE_GUIDE.md             # 工业化制作基础协议速查（剧本 Schema、生图一致法、避坑）
 ```
 
 ---

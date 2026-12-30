@@ -275,11 +275,12 @@ def write_ass(events: list[dict], ass_path: Path, width: int, height: int, font_
     font_size = max(24, int(round(29 * scale)))
     outline = max(6, int(round(8 * scale)))
     margin_lr = max(48, int(round(72 * scale)))
+    spacing = round(0.4 * scale, 2)
 
     # Vertical margins calibrated against render_overlays.cjs & render_yuzui_anim.cjs at 1280x720:
     # - Default: bottom 18px safe zone (stays clear below Yuzui ~80% silt callout at y=630)
     # - AboveFooter: clears end_footer (bottom 26px + ~40px height = 66px -> MarginV 78px)
-    # - AboveStats: clears scene_stats bottom-bar (bottom 34px + ~68px height = 102px -> MarginV 114px)
+    # - AboveStats: clears scene_stats bottom-bar (including 2-line wrapped stat pills -> MarginV 146px)
     mv_default = max(16, int(round(18 * scale)))
     mv_footer = max(68, int(round(78 * scale)))
     mv_stats = max(132, int(round(146 * scale)))
@@ -299,9 +300,9 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Default,{font_name},{font_size},{primary},{secondary},{box_bg},{back_shadow},1,0,0,0,100,100,0.4,0,3,{outline},0,2,{margin_lr},{margin_lr},{mv_default},1
-Style: AboveFooter,{font_name},{font_size},{primary},{secondary},{box_bg},{back_shadow},1,0,0,0,100,100,0.4,0,3,{outline},0,2,{margin_lr},{margin_lr},{mv_footer},1
-Style: AboveStats,{font_name},{font_size},{primary},{secondary},{box_bg},{back_shadow},1,0,0,0,100,100,0.4,0,3,{outline},0,2,{margin_lr},{margin_lr},{mv_stats},1
+Style: Default,{font_name},{font_size},{primary},{secondary},{box_bg},{back_shadow},1,0,0,0,100,100,{spacing},0,3,{outline},0,2,{margin_lr},{margin_lr},{mv_default},1
+Style: AboveFooter,{font_name},{font_size},{primary},{secondary},{box_bg},{back_shadow},1,0,0,0,100,100,{spacing},0,3,{outline},0,2,{margin_lr},{margin_lr},{mv_footer},1
+Style: AboveStats,{font_name},{font_size},{primary},{secondary},{box_bg},{back_shadow},1,0,0,0,100,100,{spacing},0,3,{outline},0,2,{margin_lr},{margin_lr},{mv_stats},1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -323,6 +324,9 @@ def burn_subtitles(
     out_mp4: Path,
     crf: int = 18,
     preset: str = "medium",
+    scale_width: int | None = None,
+    scale_height: int | None = None,
+    profile: str | None = None,
 ):
     if in_mp4.resolve() == out_mp4.resolve():
         raise ValueError("Refusing to overwrite original clean MP4; out_mp4 must differ from in_mp4.")
@@ -330,11 +334,22 @@ def burn_subtitles(
     out_mp4.parent.mkdir(parents=True, exist_ok=True)
     # Run FFmpeg with cwd=ass_path.parent and pass bare filename to `ass=` so Windows
     # drive-letter colons and backslashes never break libass filter parsing.
+    vf_parts = []
+    if scale_width and scale_height:
+        vf_parts.append(f"scale={scale_width}:{scale_height}:flags=lanczos")
+    vf_parts.append(f"ass={ass_path.name}")
+    vf = ",".join(vf_parts)
+
     cmd = [
         "ffmpeg", "-y", "-v", "error",
         "-i", str(in_mp4.resolve()),
-        "-vf", f"ass={ass_path.name}",
-        "-c:v", "libx264", "-preset", preset, "-crf", str(crf), "-pix_fmt", "yuv420p",
+        "-vf", vf,
+        "-c:v", "libx264",
+    ]
+    if profile:
+        cmd += ["-profile:v", profile]
+    cmd += [
+        "-preset", preset, "-crf", str(crf), "-pix_fmt", "yuv420p",
         "-c:a", "copy",
         "-movflags", "+faststart",
         str(out_mp4.resolve()),
@@ -354,6 +369,9 @@ def process_subtitles(
     hard_max: int = 48,
     crf: int = 18,
     preset: str = "medium",
+    target_width: int | None = None,
+    target_height: int | None = None,
+    profile: str | None = None,
     srt_only: bool = False,
     run_qc: bool = False,
     qc_sheet_name: str | None = None,
@@ -365,8 +383,11 @@ def process_subtitles(
         raise FileNotFoundError(f"Storyboard not found: {sb_path}")
 
     sb = json.loads(sb_path.read_text(encoding="utf-8-sig"))
-    width = int(sb.get("width", 1280))
-    height = int(sb.get("height", 720))
+    sb_width = int(sb.get("width", 1280))
+    sb_height = int(sb.get("height", 720))
+    width = int(target_width) if target_width else sb_width
+    height = int(target_height) if target_height else sb_height
+    upscaling = (width != sb_width) or (height != sb_height)
 
     out_dir = ep_dir / "out"
     seg_dir = ep_dir / "build_segs"
@@ -374,7 +395,8 @@ def process_subtitles(
     stem = Path(video_name).stem
 
     srt_path = out_dir / (out_srt_name or f"{stem}.srt")
-    ass_path = seg_dir / f"{stem}_subtitles.ass"
+    ass_suffix = f"_{width}x{height}" if upscaling else ""
+    ass_path = seg_dir / f"{stem}_subtitles{ass_suffix}.ass"
     out_mp4_name = out_video_name or f"{stem}_subtitled.mp4"
     out_mp4 = out_dir / out_mp4_name
 
@@ -391,7 +413,7 @@ def process_subtitles(
     max_line_len = max(len(line) for ev in events for line in ev["lines"])
     max_lines = max(len(ev["lines"]) for ev in events)
     print(f"[OK] Generated {len(events)} subtitle cues covering {len(covered_shots)}/{len(sb['shots'])} shots")
-    print(f"     max_lines={max_lines}, max_chars_per_line={max_line_len}")
+    print(f"     canvas={width}x{height} (upscale={upscaling}), max_lines={max_lines}, max_chars_per_line={max_line_len}")
     print(f"     SRT -> {srt_path}")
     print(f"     ASS -> {ass_path}")
 
@@ -401,7 +423,16 @@ def process_subtitles(
     if not in_mp4.exists():
         raise FileNotFoundError(f"Input video not found: {in_mp4}")
 
-    burn_subtitles(in_mp4, ass_path, out_mp4, crf=crf, preset=preset)
+    burn_subtitles(
+        in_mp4,
+        ass_path,
+        out_mp4,
+        crf=crf,
+        preset=preset,
+        scale_width=width if upscaling else None,
+        scale_height=height if upscaling else None,
+        profile=profile,
+    )
     size_mb = out_mp4.stat().st_size / (1024 * 1024)
     print(f"[OK] Burned subtitled video -> {out_mp4} ({size_mb:.2f} MB)")
 
@@ -432,6 +463,9 @@ if __name__ == "__main__":
     parser.add_argument("--hard-max", type=int, default=48, help="Hard max characters per line")
     parser.add_argument("--crf", type=int, default=18, help="libx264 CRF quality")
     parser.add_argument("--preset", default="medium", help="libx264 preset")
+    parser.add_argument("--target-width", type=int, default=None, help="Optional upscale target width (lanczos + native ASS canvas)")
+    parser.add_argument("--target-height", type=int, default=None, help="Optional upscale target height (lanczos + native ASS canvas)")
+    parser.add_argument("--profile", default=None, help="Optional H.264 profile (e.g. high)")
     parser.add_argument("--srt-only", action="store_true", help="Only export SRT and ASS without burning video")
     parser.add_argument("--run-qc", action="store_true", help="Run 06_qc_check.py on the subtitled MP4")
     parser.add_argument("--qc-sheet-name", default=None, help="Custom QC contact sheet filename inside out/")
@@ -448,6 +482,9 @@ if __name__ == "__main__":
         hard_max=args.hard_max,
         crf=args.crf,
         preset=args.preset,
+        target_width=args.target_width,
+        target_height=args.target_height,
+        profile=args.profile,
         srt_only=args.srt_only,
         run_qc=args.run_qc,
         qc_sheet_name=args.qc_sheet_name,
