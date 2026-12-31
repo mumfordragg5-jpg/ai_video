@@ -15,7 +15,7 @@
 | **独立外挂字幕文件** | [final_dujiangyan_full.srt](file:///D:/work_file/ai_video/ai_video/episodes/ep01_dujiangyan_full/out/final_dujiangyan_full.srt)（222 条字幕块，覆盖 152/152 镜，单行 ≤ 48 字符，双行上限） |
 | **视频画面规格** | **原生 `1920×1080`**（16:9 Full HD）、`30 fps`、`H.264 (High)`、总帧数 **29,179 帧**；纯画面 `scene` 全部启用交替 1.5× 超采样 Ken Burns 运镜 + 章节 0.25s 淡入 |
 | **精确成片时长与语速** | **16:13**（`972.60s`，较 v1 收紧 96 秒，语速 `1.08×` / `~136 WPM` 紧凑纪录片节奏） |
-| **音频母带与响度实测** | `AAC 44.1 kHz 2ch 192 kbps`；CosyVoice3 真人声纹 + 章节渐变低频氛围 Pad（`7.5%` + 50% 侧链闪避）+ 两遍式 EBU R128 标准化：**实测 `I = -14.1 LUFS`、`LRA = 4.3 LU`、`Peak = -1.2 dBFS`**（PASS）；`sync_diff = 0.031s` |
+| **音频母带与响度实测（Plan A 纯净播客风）** | `AAC 44.1 kHz 2ch 192 kbps`；CosyVoice3 真人声纹 + 广播级人声 EQ/轻压缩（`pad=0` 零底噪嗡鸣，停顿底噪 `-48.1 dBFS`）+ 极轻章节青铜钟点缀（`0.42×`）+ 两遍式 EBU R128 标准化：**实测 `I = -14.0 LUFS`、`LRA = 3.6 LU`、`Peak = -1.3 dBFS`**（PASS）；`sync_diff = 0.009s` |
 | **第 1 帧亮场校验** | `Frame 1 mean_luma = 69.8`（首帧即满幅震撼标题卡，零黑屏、零延迟淡入） |
 | **字幕防遮挡数学校验** | `06_qc_check.py --ass` 逐条校验 **`222/222` 条字幕坐标（`PlayResY=1080`）：`0 overlaps`，最小 UI 净空 `+6px`** |
 | **双规格高清封面** | 16:9 YouTube 封面：[cover_16x9.jpg](file:///D:/work_file/ai_video/ai_video/episodes/ep01_dujiangyan_full/out/cover_16x9.jpg)（`1280×720`, 295 KB）<br>3:4 竖版安全区封面：[cover_3x4.jpg](file:///D:/work_file/ai_video/ai_video/episodes/ep01_dujiangyan_full/out/cover_3x4.jpg)（`1080×1440`, 268 KB） |

@@ -94,7 +94,7 @@ cd D:\work_file\ai_video\ai_video
 
 ## 五、阶段 3：增量 CosyVoice3 配音、-14 LUFS 混音、运镜总装与自动 QC
 
-一条总控命令串起 **增量配音对齐 → 章节渐变氛围音 + 两遍式 `-14 LUFS` 响度标准化 → 原生 1080p Playwright 叠层 + 交替 Ken Burns 运镜 + 章节淡入 + 30fps 动效/3D/双封面 → 字幕 → 严格 QC（含响度门禁与 ASS 坐标防遮挡校验）**：
+一条总控命令串起 **增量配音对齐 → Plan A 纯净广播级人声 EQ/轻压缩 + 极轻章节钟声 + 两遍式 `-14 LUFS`（零持续嗡鸣） → 原生 1080p Playwright 叠层 + 交替 Ken Burns 运镜 + 章节淡入 + 30fps 动效/3D/双封面 → 字幕 → 严格 QC（含响度门禁与 ASS 坐标防遮挡校验）**：
 
 ```powershell
 cd D:\work_file\ai_video\ai_video
@@ -150,7 +150,7 @@ cd D:\work_file\ai_video\ai_video
 编写 `episodes/<ep>/shorts_plan.json`（每条严控 **48–58 秒**）：
 - 推荐为每条 Short 准备独立 2–3 秒钩子语音 `hook_wav` + `hook_text`，避免从正片中段无上下文切入；
 - 含三栏宽数据卡的段落设 `"stage_aspect": "16:9"`（保留全宽零裁切），纯动作高燃段落可设 `"stage_aspect": "4:3"`（`1080×810` 更大竖屏画面占比）；
-- 默认启用连续氛围底噪（基于纯人声轨 `audio/narration_full.wav` 重建不间断底噪，消除跳剪音跳）+ 两遍式 `-14 LUFS` 响度标准化。
+- 默认启用 Plan A 纯净广播级人声母带（基于纯人声轨 `audio/narration_full.wav` 切片平滑淡入淡出、`pad_level = 0.0` 零低频嗡鸣）+ 两遍式 `-14 LUFS` 响度标准化。
 
 ```powershell
 cd D:\work_file\ai_video\ai_video

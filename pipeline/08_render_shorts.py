@@ -112,12 +112,12 @@ def build_continuous_short_audio(
     segments: list[tuple[float, float]],
     out_wav: Path,
     hook_wav: Path | None = None,
-    pad_level: float = 0.075,
+    pad_level: float = 0.0,
 ) -> float:
     """
-    Build a click-free stereo audio track for a Short by slicing pure voice narration
-    (plus optional voiced hook intro), laying ONE unbroken warm bronze ambient bed
-    with 50% sidechain ducking, and applying two-pass -14 LUFS loudnorm.
+    Build a click-free broadcast-clean stereo audio track for a Short by slicing pure voice narration
+    (plus optional voiced hook intro), applying subtle podcast EQ + 2.4:1 compression, optional pad
+    (default 0.0 = zero synthetic hum), and two-pass -14.0 LUFS EBU R128 loudnorm.
     """
     voice_src, sr = sf.read(str(voice_wav), dtype="float64")
     if voice_src.ndim > 1:
@@ -149,30 +149,53 @@ def build_continuous_short_audio(
         chunks.append(seg)
 
     voice = np.concatenate(chunks)
-    b, a = butter(2, 75.0 / (0.5 * SR), btype="high")
-    voice = lfilter(b, a, voice)
+    # Apply broadcast vocal conditioning (75Hz HPF + subtle warmth/presence EQ + 2.4:1 compressor)
+    v_in = out_wav.with_suffix(".voice_in.wav")
+    v_out = out_wav.with_suffix(".voice_cond.wav")
+    try:
+        sf.write(str(v_in), (voice / (np.max(np.abs(voice)) + 1e-9) * 0.55), SR, subtype="PCM_16")
+        af_v = (
+            "highpass=f=75,"
+            "equalizer=f=180:t=q:w=1.0:g=1.2,"
+            "equalizer=f=3200:t=q:w=1.2:g=1.4,"
+            "acompressor=threshold=-24dB:ratio=2.4:attack=12:release=120:makeup=2.5"
+        )
+        subprocess.run(
+            ["ffmpeg", "-y", "-v", "warning", "-i", str(v_in), "-af", af_v, "-ar", str(SR), "-ac", "1", "-c:a", "pcm_s16le", str(v_out)],
+            check=True,
+        )
+        voice, _ = sf.read(str(v_out), dtype="float64")
+        if voice.ndim > 1:
+            voice = voice[:, 0]
+    finally:
+        v_in.unlink(missing_ok=True)
+        v_out.unlink(missing_ok=True)
+
     voice = voice / (np.max(np.abs(voice)) + 1e-9) * 0.88
 
-    b_env, a_env = butter(2, 5.0 / (0.5 * SR), btype="low")
-    env = lfilter(b_env, a_env, np.abs(voice))
-    env = np.clip(env / (np.percentile(env, 95) + 1e-6), 0.0, 1.0)
-    duck = 1.0 - 0.50 * env
+    if pad_level > 0.0:
+        b_env, a_env = butter(2, 5.0 / (0.5 * SR), btype="low")
+        env = lfilter(b_env, a_env, np.abs(voice))
+        env = np.clip(env / (np.percentile(env, 95) + 1e-6), 0.0, 1.0)
+        duck = 1.0 - 0.55 * env
 
-    t = np.arange(len(voice)) / SR
-    lfo1 = 0.78 + 0.22 * np.sin(TAU * 0.07 * t)
-    lfo2 = 0.82 + 0.18 * np.sin(TAU * 0.05 * t + 1.4)
-    pad_l = (
-        0.55 * np.sin(TAU * 73.42 * t)
-        + 0.30 * np.sin(TAU * 110.00 * t + 0.2)
-        + 0.16 * np.sin(TAU * 146.83 * t + 0.7)
-    ) * pad_level * lfo1
-    pad_r = (
-        0.55 * np.sin(TAU * 73.42 * t + 0.08)
-        + 0.30 * np.sin(TAU * 110.00 * t + 0.5)
-        + 0.16 * np.sin(TAU * 146.83 * t + 1.1)
-    ) * pad_level * lfo2
+        t = np.arange(len(voice)) / SR
+        lfo1 = 0.78 + 0.22 * np.sin(TAU * 0.07 * t)
+        lfo2 = 0.82 + 0.18 * np.sin(TAU * 0.05 * t + 1.4)
+        pad_l = (
+            0.55 * np.sin(TAU * 73.42 * t)
+            + 0.30 * np.sin(TAU * 110.00 * t + 0.2)
+            + 0.16 * np.sin(TAU * 146.83 * t + 0.7)
+        ) * pad_level * lfo1
+        pad_r = (
+            0.55 * np.sin(TAU * 73.42 * t + 0.08)
+            + 0.30 * np.sin(TAU * 110.00 * t + 0.5)
+            + 0.16 * np.sin(TAU * 146.83 * t + 1.1)
+        ) * pad_level * lfo2
+        mix = np.vstack([voice + pad_l * duck, voice + pad_r * duck])
+    else:
+        mix = np.vstack([voice, voice])
 
-    mix = np.vstack([voice + pad_l * duck, voice + pad_r * duck])
     tail_n = min(int(0.30 * SR), mix.shape[1] // 6)
     mix[:, -tail_n:] *= np.linspace(1.0, 0.0, tail_n)
     peak = np.max(np.abs(mix)) + 1e-9

@@ -1,12 +1,13 @@
 """
-Step 4 of Automated Pipeline: Clean Studio Audio Mixer (Data-Driven + EBU R128 -14 LUFS)
-- Studio-clean narrator voice as the absolute foreground (75Hz high-pass + peak leveling).
-- Warm low-frequency pentatonic bronze harmonic pad (~7.5% floor with chapter-varied tonal roots
-  and smooth 50% sidechain ducking under speech — zero white-noise hiss, zero 18-min monotony).
-- Optional real recorded CC0 Foley WAV cues from `assets_shared/sfx_library/<name>.wav` when present.
-- Data-driven musical chapter accents read from `shot.music_cue` in storyboard.json.
-- Automatic two-pass EBU R128 loudness normalization (default -14.0 LUFS / -1.5 dBTP) via FFmpeg
-  so YouTube / Shorts playback matches commercial documentary loudness.
+Step 4 of Automated Pipeline: Clean Broadcast Podcast & Documentary Audio Mixer (EBU R128 -14 LUFS)
+- Studio-clean narrator voice as the absolute foreground:
+    75 Hz high-pass -> subtle warmth/clarity EQ (+1.2 dB @ 180 Hz, +1.4 dB @ 3.2 kHz)
+    -> gentle broadcast compression (2.4:1 @ -20 dB) so speech feels warm, close, and effortless.
+- Zero synthetic background hum by default (`pad_level=0.0`, Plan A pure documentary voiceover).
+  Optional subtle harmonic pad (`--pad-level 0.012`) or real CC0 Foley cues in `assets_shared/sfx_library/`.
+- Whisper-soft data-driven musical chapter accents (`shot.music_cue`, scaled by `--accent-scale 0.42`
+  so bronze bell / guzheng transitions stay ~24 dB below speech and never startle).
+- Automatic two-pass EBU R128 loudness normalization (-14.0 LUFS / -1.5 dBTP) via FFmpeg.
 """
 import argparse
 import json
@@ -191,9 +192,51 @@ def apply_two_pass_loudnorm(
     return stats
 
 
+def condition_broadcast_voice(voice: np.ndarray, work_dir: Path) -> np.ndarray:
+    """
+    Apply gentle broadcast podcast vocal conditioning via FFmpeg:
+    75 Hz high-pass, subtle warmth (+1.2 dB @ 180 Hz) & presence (+1.4 dB @ 3.2 kHz),
+    and smooth 2.4:1 compression so voice stays intimate and consistent without pumping silence.
+    """
+    raw_v = work_dir / "_voice_cond_in.wav"
+    out_v = work_dir / "_voice_cond_out.wav"
+    try:
+        v_peak = float(np.max(np.abs(voice))) + 1e-9
+        # Leave ~5.2 dB headroom before EQ boosts so hot syllables never clip
+        sf.write(str(raw_v), (voice / v_peak * 0.55).astype(np.float64), SR, subtype="PCM_16")
+        af = (
+            "highpass=f=75,"
+            "equalizer=f=180:t=q:w=1.0:g=1.2,"
+            "equalizer=f=3200:t=q:w=1.2:g=1.4,"
+            "acompressor=threshold=-24dB:ratio=2.4:attack=12:release=120:makeup=2.5"
+        )
+        subprocess.run(
+            [
+                "ffmpeg", "-y", "-v", "warning",
+                "-i", str(raw_v),
+                "-af", af,
+                "-ar", str(SR), "-ac", "1", "-c:a", "pcm_s16le",
+                str(out_v),
+            ],
+            check=True,
+        )
+        cond, _ = sf.read(str(out_v), dtype="float64")
+        if cond.ndim > 1:
+            cond = cond[:, 0]
+        if len(cond) < len(voice):
+            cond = np.pad(cond, (0, len(voice) - len(cond)))
+        elif len(cond) > len(voice):
+            cond = cond[:len(voice)]
+        return cond
+    finally:
+        raw_v.unlink(missing_ok=True)
+        out_v.unlink(missing_ok=True)
+
+
 def mix_episode(
     ep_dir: Path,
-    pad_level: float = 0.075,
+    pad_level: float = 0.0,
+    accent_scale: float = 0.42,
     target_lufs: float = -14.0,
     true_peak: float = -1.5,
     enable_loudnorm: bool = True,
@@ -208,28 +251,28 @@ def mix_episode(
     if len(voice) < total_n:
         voice = np.pad(voice, (0, total_n - len(voice)))
 
-    # Clean studio vocal conditioning: 75Hz high-pass + crisp peak leveling
-    voice = filt(voice, 75.0, "high", order=2)
+    # Clean broadcast podcast vocal conditioning (warmth + clarity + gentle 2.4:1 compression)
+    voice = condition_broadcast_voice(voice, ep_dir / "audio")
     v_peak = np.max(np.abs(voice)) + 1e-9
     voice = voice / v_peak * 0.88
 
-    # Smooth sidechain envelope so harmonic pad breathes cleanly under speech
+    # Smooth sidechain envelope so accents / optional pad breathe cleanly under speech
     env_v = filt(np.abs(voice), 5.0, "low", order=2)
     env_v = np.clip(env_v / (np.percentile(env_v, 95) + 1e-6), 0.0, 1.0)
-    duck = 1.0 - 0.50 * env_v
+    duck = 1.0 - 0.55 * env_v
 
-    # Chapter-varied low-volume warm bronze harmonic pad (~7.5% floor, zero white-noise hiss!)
+    # Optional harmonic pad (default 0.0 = zero synthetic hum for clean YouTube documentary sound)
     pad_l, pad_r = build_chapter_harmonic_pad(total_n, sb, pad_level=pad_level)
 
     accent = np.zeros((2, total_n), dtype=np.float64)
     for shot in sb["shots"]:
-        # 1) Data-driven musical chapter cue
+        # 1) Whisper-soft data-driven musical chapter cue (~24 dB below active speech)
         mc = shot.get("music_cue")
-        if mc:
+        if mc and accent_scale > 0.0:
             kind = mc.get("type", "bell")
             wave = soft_bell(int(mc.get("midi", 50))) if kind == "bell" else soft_guzheng_arp()
             pos = int(round((shot["start_sec"] + float(mc.get("offset_sec", 0.05))) * SR))
-            g = float(mc.get("gain", 0.22))
+            g = float(mc.get("gain", 0.22)) * accent_scale
             L = min(len(wave), max(0, total_n - pos))
             if L > 0:
                 accent[0, pos:pos + L] += wave[:L] * g * 0.95
@@ -248,8 +291,8 @@ def mix_episode(
                 accent[1, pos:pos + L] += wav[:L] * g
 
     master = np.zeros((2, total_n), dtype=np.float64)
-    master[0] = voice + pad_l * duck + accent[0] * (0.65 + 0.35 * duck)
-    master[1] = voice + pad_r * duck + accent[1] * (0.65 + 0.35 * duck)
+    master[0] = voice + pad_l * duck + accent[0] * (0.45 + 0.55 * duck)
+    master[1] = voice + pad_r * duck + accent[1] * (0.45 + 0.55 * duck)
 
     fade_out_n = min(int(0.7 * SR), total_n // 5)
     master[:, -fade_out_n:] *= np.linspace(1.0, 0.0, fade_out_n)
@@ -267,7 +310,7 @@ def mix_episode(
         print(
             f"Mixed & loudnormed studio audio: {out_wav} ({total_n / SR:.2f}s, "
             f"pre={stats['input_i']} LUFS -> target={target_lufs:.1f} LUFS / {true_peak:.1f} dBTP, "
-            f"pad={pad_level:.3f})"
+            f"pad={pad_level:.3f}, accent_scale={accent_scale:.2f})"
         )
     else:
         sf.write(str(out_wav), master.T, SR, subtype="PCM_16")
@@ -275,9 +318,10 @@ def mix_episode(
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description="Clean studio voice + chapter-varied pad + EBU R128 loudnorm mixer")
+    parser = argparse.ArgumentParser(description="Clean broadcast podcast voice + soft accents + EBU R128 loudnorm mixer")
     parser.add_argument("episode_dir", nargs="?", default=str(REPO_ROOT / "episodes" / "ep01_dujiangyan_pilot"))
-    parser.add_argument("--pad-level", type=float, default=0.075, help="Warm harmonic floor gain (0 to disable, default 0.075)")
+    parser.add_argument("--pad-level", type=float, default=0.0, help="Optional harmonic floor gain (default 0.0 = zero hum)")
+    parser.add_argument("--accent-scale", type=float, default=0.42, help="Scale factor for soft chapter bell/harp cues (0 to mute, default 0.42)")
     parser.add_argument("--target-lufs", type=float, default=-14.0, help="Target EBU R128 integrated loudness (default -14.0 LUFS)")
     parser.add_argument("--true-peak", type=float, default=-1.5, help="Target max true peak in dBTP (default -1.5)")
     parser.add_argument("--no-loudnorm", action="store_true", help="Disable two-pass EBU R128 loudness normalization")
@@ -285,6 +329,7 @@ if __name__ == "__main__":
     mix_episode(
         Path(args.episode_dir).resolve(),
         pad_level=args.pad_level,
+        accent_scale=args.accent_scale,
         target_lufs=args.target_lufs,
         true_peak=args.true_peak,
         enable_loudnorm=not args.no_loudnorm,

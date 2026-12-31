@@ -15,7 +15,7 @@
 | **独立外挂字幕文件** | [final_ep02_ancient_winter.srt](file:///D:/work_file/ai_video/ai_video/episodes/ep02_ancient_winter/out/final_ep02_ancient_winter.srt)（163 条字幕块，覆盖 144/144 镜，单行 ≤ 48 字符，双行上限） |
 | **视频画面规格** | **原生 `1920×1080`**（16:9 Full HD）、`30 fps`、`H.264 (High)`、总帧数 **26,400 帧**；纯画面 `scene` 全部启用交替 1.5× 超采样 Ken Burns 运镜 + 章节 0.25s 淡入 |
 | **精确成片时长与语速** | **14:40**（`880.00s`；1,879 词，`CosyVoice3 @ 1.08×`，平均 `6.1s/镜`含气口留白） |
-| **音频母带与响度实测** | `AAC 44.1 kHz 2ch 192 kbps`；CosyVoice3 真人英文克隆 + 章节渐变低频氛围 Pad（`7.5%` + 50% 侧链闪避）+ 两遍式 EBU R128 标准化：**实测 `I = -14.0 LUFS`、`LRA = 3.6 LU`、`Peak = -1.2 dBFS`**（PASS）；`sync_diff = 0.010s` |
+| **音频母带与响度实测（Plan A 纯净播客风）** | `AAC 44.1 kHz 2ch 192 kbps`；CosyVoice3 真人英文克隆 + 广播级人声 EQ/轻压缩（`pad=0` 零底噪嗡鸣，停顿底噪 `-51.3 dBFS`）+ 极轻章节青铜钟点缀（`0.42×`）+ 两遍式 EBU R128 标准化：**实测 `I = -14.0 LUFS`、`LRA = 3.1 LU`、`Peak = -1.3 dBFS`**（PASS）；`sync_diff = 0.010s` |
 | **第 1 帧亮场校验** | `Frame 1 mean_luma = 103.9`（首帧即满幅震撼标题卡，零黑屏、零延迟淡入） |
 | **字幕防遮挡数学校验** | `06_qc_check.py --ass` 逐条校验 **`163/163` 条原生 1080p 字幕坐标（`PlayResY=1080`）：`0 overlaps`，最小 UI 净空 `+6px`** |
 | **双规格高清封面** | 16:9 YouTube 爆款封面：[cover_16x9.jpg](file:///D:/work_file/ai_video/ai_video/episodes/ep02_ancient_winter/out/cover_16x9.jpg)（`1280×720`, 228 KB）<br>3:4 竖版黄金安全区封面：[cover_3x4.jpg](file:///D:/work_file/ai_video/ai_video/episodes/ep02_ancient_winter/out/cover_3x4.jpg)（`1080×1440`, 245 KB） |
