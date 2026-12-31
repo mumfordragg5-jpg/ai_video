@@ -1,0 +1,253 @@
+[
+  {
+    "id": "s023_kang_intro",
+    "visual_type": "scene",
+    "master_plate": "m2_kang_interior",
+    "use_character": true,
+    "image_file": "frames/s023_kang_intro.jpg",
+    "image_prompt": "Keep the exact raised adobe Kang platform, wooden low table, and kitchen stove from image 1 in warm daytime interior light. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing in the foreground gesturing proudly toward the wide elevated brick sleeping platform.",
+    "pad_after_sec": 0.22,
+    "badge": { "top": "ACT I  •  THE THERMAL BATTERY", "sub": "HOW THE KANG BEAT OPEN HEARTHS", "accent": "#D97736" },
+    "music_cue": { "type": "bell", "midi": 52, "offset_sec": 0.05, "gain": 0.18 },
+    "narration": "To outsiders, a Kang looks like a plain brick bench beside the window.",
+    "tts_text": "To outsiders, a Kahng looks like a plain brick bench beside the window."
+  },
+  {
+    "id": "s024_all_day_hub",
+    "visual_type": "scene",
+    "master_plate": "m2_kang_interior",
+    "use_character": true,
+    "image_file": "frames/s024_all_day_hub.jpg",
+    "image_prompt": "Keep the exact Kang platform and low wooden table from image 1 in warm afternoon sunlight streaming through the lattice window, with folded quilted bedding stacked neatly at the far end of the platform and steaming bowls on the low table. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 sitting comfortably on the Kang mending a bamboo tool beside the low table.",
+    "pad_after_sec": 0.22,
+    "narration": "All winter, the whole family ate, sewed, talked, and slept right on top."
+  },
+  {
+    "id": "s025_neolithic_roots",
+    "visual_type": "scene",
+    "master_plate": "m5_charcoal_hearth",
+    "use_character": false,
+    "image_file": "frames/s025_neolithic_roots.jpg",
+    "image_prompt": "Keep the exact rustic earthen interior feel from image 1, transformed into an ancient Neolithic northern dwelling floor with fire-baked hardened reddish-ochre earth glowing faintly with warm heat around a small sunken hearth pit. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Its roots went back five millennia to Neolithic tribes baking clay sleeping floors."
+  },
+  {
+    "id": "s026_song_jin_maturity",
+    "visual_type": "scene",
+    "master_plate": "m2_kang_interior",
+    "use_character": true,
+    "image_file": "frames/s026_song_jin_maturity.jpg",
+    "image_prompt": "Keep the exact mud-brick Kang and connected left cooking stove from image 1, shown mid-construction with neat rows of sun-dried clay bricks stacked along the open hollow interior channels of the platform. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 kneeling beside the half-built brick bed laying an adobe brick into place.",
+    "pad_after_sec": 0.22,
+    "narration": "By Song and Jin times, builders perfected the coupled stove-and-flue masonry bed.",
+    "tts_text": "By Sohng and Jin times, builders perfected the coupled stove-and-flue masonry bed."
+  },
+  {
+    "id": "s027_kitchen_link",
+    "visual_type": "scene",
+    "master_plate": "m2_kang_interior",
+    "use_character": true,
+    "image_file": "frames/s027_kitchen_link.jpg",
+    "image_prompt": "Keep the exact Kang interior, raised brick bed platform, and left mud-brick cooking stove with its round black iron wok from image 1, showing bright crackling orange flames burning cleanly inside the left stove firebox beneath the steaming iron wok (NO fire on top of the brick bed). Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 crouching on the dirt floor beside the left stove feeding a handful of dry millet straw into the stove firebox mouth.",
+    "pad_after_sec": 0.22,
+    "narration": "Here was the trick: the kitchen stove connected straight into the bed itself."
+  },
+  {
+    "id": "s028_free_dinner_heat",
+    "visual_type": "scene",
+    "master_plate": "m2_kang_interior",
+    "use_character": false,
+    "image_file": "frames/s028_free_dinner_heat.jpg",
+    "image_prompt": "Keep the exact left mud-brick cooking stove and adjacent raised Kang platform from image 1, bathed in rich evening firelight as thick white steam rises from the bubbling pot of millet porridge while warm orange light flickers beneath the stove grate. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Cooking dinner porridge and heating tonight's bed used the exact same straw bundle."
+  },
+  {
+    "id": "s029_inside_maze",
+    "visual_type": "scene",
+    "master_plate": "m7_kang_cross_section",
+    "use_character": false,
+    "image_file": "frames/s029_inside_maze.jpg",
+    "image_prompt": "Keep the exact architectural cutaway layout of the stove on the left, winding brick channels under the raised bed platform, and tall chimney on the right from image 1, shown cleanly in daylight with bare earthen brick channels before any fire is lit. Empty diagram scene with no characters and NO text.",
+    "pad_after_sec": 0.22,
+    "narration": "Beneath those flat mud-brick slabs lay winding brick flues called fire passages—huolong.",
+    "tts_text": "Beneath those flat mud-brick slabs lay winding brick flues called fire passages—hwo-long."
+  },
+  {
+    "id": "s030_why_winding",
+    "visual_type": "scene",
+    "master_plate": "m7_kang_cross_section",
+    "use_character": false,
+    "image_file": "frames/s030_why_winding.jpg",
+    "image_prompt": "Keep the exact Kang cross-section from image 1 (left brick stove with black wok, center raised bed with blue rolled quilt and yellow straw mat, hollow brick flue channels below, tall right brick chimney), showing bright orange fire contained neatly inside the arched firebox under the stove (NO flames above the wok) sending glowing amber-orange hot smoke streams winding horizontally through the dark hollow brick channels underneath the bed toward the right chimney. Empty diagram scene with no characters and NO text.",
+    "pad_after_sec": 0.22,
+    "narration": "If smoke shot straight outside, most of its heat escaped wasted into winter air."
+  },
+  {
+    "id": "s031_slow_heat_transfer",
+    "visual_type": "scene",
+    "master_plate": "m7_kang_cross_section",
+    "use_character": false,
+    "image_file": "frames/s031_slow_heat_transfer.jpg",
+    "image_prompt": "Keep the exact Kang cross-section from image 1 (left brick stove, center raised bed with blue rolled quilt and straw mat, hollow brick baffle channels underneath, tall right brick chimney), showing the underground brick baffle pillars glowing warmly terracotta-amber inside the sealed hollow channels while cool pale grey smoke exits ONLY straight up out of the top of the tall right brick chimney (ZERO smoke rising above the sleeping mat). Empty diagram scene with no characters and NO text.",
+    "pad_after_sec": 0.22,
+    "narration": "Winding baffles slowed exhaust down, dumping heat into hundreds of pounds of clay."
+  },
+  {
+    "id": "s032_stack_effect",
+    "visual_type": "scene",
+    "master_plate": "m1_winter_courtyard",
+    "use_character": false,
+    "image_file": "frames/s032_stack_effect.jpg",
+    "image_prompt": "Keep the exact northern rural courtyard house from image 1 in twilight snow, highlighting a tall slender mud-brick chimney rising well above the tiled roof ridge with a steady plume of pale smoke drawing cleanly upward into the dark evening sky. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "A tall chimney drove natural stack draft, pulling smoke sideways without any fan."
+  },
+  {
+    "id": "s033_clay_damper",
+    "visual_type": "scene",
+    "master_plate": "m2_kang_interior",
+    "use_character": true,
+    "image_file": "frames/s033_clay_damper.jpg",
+    "image_prompt": "Keep the exact Kang interior and left mud-brick stove from image 1 in dim warm after-dinner ember light with only soft glowing red embers remaining inside the left stove firebox. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 kneeling on the floor right beside the left stove holding a flat rectangular baked-clay damper tile shut cleanly across the stove firebox opening.",
+    "pad_after_sec": 0.22,
+    "narration": "Once embers died to ash, families slid a clay damper shut to lock heat inside."
+  },
+  {
+    "id": "s034_thermal_mass",
+    "visual_type": "scene",
+    "master_plate": "m2_kang_interior",
+    "use_character": false,
+    "image_file": "frames/s034_thermal_mass.jpg",
+    "image_prompt": "Keep the exact Kang interior at midnight from image 1, with the stove fire completely out and dark blue moonlight outside the paper window, while the thick adobe brick platform radiates a gentle cozy golden-amber warmth across the rolled quilts resting on top. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Mud brick has massive thermal inertia: it stores heat slowly and radiates all night."
+  },
+  {
+    "id": "s035_surface_temp",
+    "visual_type": "scene",
+    "master_plate": "m2_kang_interior",
+    "use_character": true,
+    "image_file": "frames/s035_surface_temp.jpg",
+    "image_prompt": "Keep the exact cozy midnight Kang interior from image 1 under soft warm ambient glow while frosted blue night shadows fill the window lattice. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 lying peacefully tucked under a thick quilted blanket on top of the warm adobe Kang platform, smiling calmly in sleep.",
+    "pad_after_sec": 0.22,
+    "narration": "Past midnight, the bed surface still held near thirty-five to forty degrees Celsius."
+  },
+  {
+    "id": "s036_kang_cutaway_anim",
+    "visual_type": "diagram",
+    "master_plate": "m7_kang_cross_section",
+    "image_file": "masters/m7_kang_cross_section.jpg",
+    "custom_anim_script": "pipeline/render_kang_anim.cjs",
+    "pad_after_sec": 0.22,
+    "music_cue": { "type": "harp", "offset_sec": 0.05, "gain": 0.16 },
+    "narration": "Watch the cycle: dinner smoke winds through brick flues, charging the masonry battery."
+  },
+  {
+    "id": "s037_kang_heat_flow_cont",
+    "visual_type": "diagram_continuation",
+    "merged_into_prev": true,
+    "pad_after_sec": 0.22,
+    "narration": "Once flames die at bedtime, radiant warmth rises straight into sleepers while air stays cool."
+  },
+  {
+    "id": "s038_efficiency_stats",
+    "visual_type": "scene_stats",
+    "master_plate": "m7_kang_cross_section",
+    "image_file": "masters/m7_kang_cross_section.jpg",
+    "pad_after_sec": 0.22,
+    "stats_overlay": {
+      "top": "THERMAL EFFICIENCY COMPARISON",
+      "sub": "COUPLED KANG VS. OPEN FIREPLACE",
+      "items": [
+        { "num": "36-64%", "label": "KANG EFFICIENCY" },
+        { "num": "10-20%", "label": "OPEN HEARTH" },
+        { "num": "35-40°C", "label": "OVERNIGHT BED" }
+      ]
+    },
+    "narration": "Traditional Kangs captured thirty-six to sixty-four percent of fuel heat—triple open fireplaces.",
+    "tts_text": "Traditional Kahngs captured thirty-six to sixty-four percent of fuel heat—triple open fireplaces."
+  },
+  {
+    "id": "s039_head_vs_feet",
+    "visual_type": "scene",
+    "master_plate": "m2_kang_interior",
+    "use_character": true,
+    "image_file": "frames/s039_head_vs_feet.jpg",
+    "image_prompt": "Keep the exact Kang platform and left kitchen stove from image 1 in warm evening light, showing a thicker woven reed mat layered over the hotter left side nearest the stove firebox. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing beside the Kang adjusting a woven straw sleeping mat over the warm left end.",
+    "pad_after_sec": 0.22,
+    "narration": "Builders graded clay thickness: thicker near the hot stove, thinner near the chimney."
+  },
+  {
+    "id": "s040_elder_seat",
+    "visual_type": "scene",
+    "master_plate": "m2_kang_interior",
+    "use_character": true,
+    "image_file": "frames/s040_elder_seat.jpg",
+    "image_prompt": "Keep the exact Kang interior, wide raised brick sleeping bed with two round straw cushions, low wooden tea table, and left cooking stove from image 1 in warm golden dusk light. Sitting cross-legged on the left straw cushion ON TOP OF THE RAISED BRICK BED is a complete full-body friendly bearded village elder wearing a warm ochre winter tunic and plain black skullcap (NO conical hat); sitting across the low wooden table on the right straw cushion is ONLY ONE single stickman protagonist wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 respectfully pouring hot tea into a cup.",
+    "pad_after_sec": 0.22,
+    "narration": "That heat gradient shaped etiquette: the warmest stove-side spot always went to elders."
+  },
+  {
+    "id": "s041_conduction_secret",
+    "visual_type": "scene",
+    "master_plate": "m2_kang_interior",
+    "use_character": false,
+    "image_file": "frames/s041_conduction_secret.jpg",
+    "image_prompt": "Keep the exact Kang sleeping platform from image 1 in quiet blue winter dawn light, showing frost crystals clinging to the window frame while a gentle haze of warm air still rises from the thick clay bed beneath a quilted blanket. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Even when dawn room air neared freezing, sleepers tucked under quilts stayed toasty."
+  },
+  {
+    "id": "s042_no_smoke_inside",
+    "visual_type": "scene",
+    "master_plate": "m2_kang_interior",
+    "use_character": true,
+    "image_file": "frames/s042_no_smoke_inside.jpg",
+    "image_prompt": "Keep the exact Kang bed platform and left stove from image 1 in clear bright morning light, showing completely clean smoke-free indoor air and neatly plastered walls above the smooth clay sleeping deck. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing firmly on the earthen floor in front of the raised brick Kang bed inspecting the cleanly sealed clay brick masonry.",
+    "pad_after_sec": 0.22,
+    "narration": "Fresh clay plaster sealed every seam so smoke vented outside, keeping bedroom air clean."
+  },
+  {
+    "id": "s043_fuel_flexibility",
+    "visual_type": "scene",
+    "master_plate": "m1_winter_courtyard",
+    "use_character": false,
+    "image_file": "frames/s043_fuel_flexibility.jpg",
+    "image_prompt": "Keep the exact rural courtyard shed from image 1 in dry winter daylight, showing neat separated piles of golden millet straw, bundled sorghum stalks, dried bean vines, and kindling twigs sheltered neatly beneath the wooden shed roof. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Unlike coal grates, a Kang burned anything dry: millet straw, bean vines, or brushwood.",
+    "tts_text": "Unlike coal grates, a Kahng burned anything dry: millet straw, bean vines, or brushwood."
+  },
+  {
+    "id": "s044_heat_leak_problem",
+    "visual_type": "scene",
+    "master_plate": "m3_window_workshop",
+    "use_character": false,
+    "image_file": "frames/s044_heat_leak_problem.jpg",
+    "image_prompt": "Keep the exact wooden lattice window from image 1, transformed into a storm scene where an old torn piece of dry paper flaps wildly in a howling snow gust blowing straight through the open wooden grid. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Yet heated beds fail if icy winds rip straight through your window frames."
+  },
+  {
+    "id": "s045_glass_missing",
+    "visual_type": "scene",
+    "master_plate": "m3_window_workshop",
+    "use_character": true,
+    "image_file": "frames/s045_glass_missing.jpg",
+    "image_prompt": "Keep the exact wooden lattice window frame and rustic workbench from image 1 in chilly overcast autumn light, showing the bare empty wooden grid before paper is pasted on. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing left of the bare lattice inspecting the wooden grid thoughtfully.",
+    "pad_after_sec": 0.22,
+    "narration": "Clear flat glass did not reach rural Chinese homes until the twentieth century."
+  },
+  {
+    "id": "s046_act2_bridge",
+    "visual_type": "scene",
+    "master_plate": "m3_window_workshop",
+    "use_character": false,
+    "image_file": "frames/s046_act2_bridge.jpg",
+    "image_prompt": "Keep the exact wooden workbench and lattice window from image 1 in crisp golden autumn light, displaying a thick roll of fibrous cream mulberry paper, a ceramic bowl of pale tung oil, and a flat bristle brush laid neatly on the table. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "So how did thin sheets of paper hold back minus thirty degree Siberian winds?"
+  }
+]

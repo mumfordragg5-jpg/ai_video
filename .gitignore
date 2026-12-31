@@ -22,6 +22,7 @@ demos/*/build/
 episodes/*/out/*_1080p_upload.mp4
 episodes/*/out/*_1440p_upload.mp4
 episodes/ep01_dujiangyan_full/out/final_dujiangyan_full*.mp4
+episodes/ep02_ancient_winter/out/final_ep02_ancient_winter*.mp4
 episodes/*/out/shorts/_overlays/
 episodes/*/out/shorts/*.ass
 

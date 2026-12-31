@@ -1,0 +1,243 @@
+[
+  {
+    "id": "s047_not_notebook_paper",
+    "visual_type": "scene",
+    "master_plate": "m3_window_workshop",
+    "use_character": true,
+    "image_file": "frames/s047_not_notebook_paper.jpg",
+    "image_prompt": "Keep the exact rustic workbench and lattice window from image 1 in bright clear daylight. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing at the table pulling taut a tough cream sheet of fibrous bark paper with both hands to demonstrate its strength.",
+    "pad_after_sec": 0.22,
+    "badge": { "top": "ACT II  •  PAPER ARMOR", "sub": "OILED MULBERRY WINDOWS", "accent": "#2E8B6E" },
+    "music_cue": { "type": "bell", "midi": 55, "offset_sec": 0.05, "gain": 0.18 },
+    "narration": "First, forget fragile notebook paper turning to mush in one winter storm."
+  },
+  {
+    "id": "s048_mulberry_bark",
+    "visual_type": "scene",
+    "master_plate": "m6_frozen_village_path",
+    "use_character": true,
+    "image_file": "frames/s048_mulberry_bark.jpg",
+    "image_prompt": "Keep the exact northern village path and bare trees from image 1 in crisp late-autumn sunlight, showing stripped bundles of pale tough inner mulberry tree bark soaking beside the clear river edge. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 kneeling by the bank peeling long tough fibrous bark strands.",
+    "pad_after_sec": 0.22,
+    "narration": "Window paper—chuangzhi—was beaten from long, tough inner mulberry bark fibers.",
+    "tts_text": "Window paper—chwahng-jur—was beaten from long, tough inner mulberry bark fibers."
+  },
+  {
+    "id": "s049_fiber_mesh",
+    "visual_type": "scene",
+    "master_plate": "m3_window_workshop",
+    "use_character": false,
+    "image_file": "frames/s049_fiber_mesh.jpg",
+    "image_prompt": "Keep the warm earthy ink-illustration style of image 1, zoomed tightly onto a backlit sheet of handmade mulberry bark paper held against winter sunlight, visibly showing long interlocking criss-crossed natural plant fibers woven like a tough translucent fabric. Empty close-up with no characters and NO text.",
+    "pad_after_sec": 0.22,
+    "narration": "Those tangled fibers acted like woven fabric—flexing under gusts without tearing."
+  },
+  {
+    "id": "s050_tung_oil_coat",
+    "visual_type": "scene",
+    "master_plate": "m3_window_workshop",
+    "use_character": true,
+    "image_file": "frames/s050_tung_oil_coat.jpg",
+    "image_prompt": "Keep the exact wooden workbench and lattice window from image 1 in soft warm daylight, with a ceramic bowl of amber tung oil resting on the left side of the bench and a large flat sheet of cream mulberry paper spread smoothly across the table. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 leaning over the bench holding a wooden paintbrush in his right hand brushing a thin even golden coat of oil smoothly across the flat paper sheet (no puddles, no floating streams).",
+    "pad_after_sec": 0.22,
+    "narration": "Next came waterproofing: brushing sheets with tung oil, sesame oil, or animal fat."
+  },
+  {
+    "id": "s051_oil_physics",
+    "visual_type": "scene",
+    "master_plate": "m3_window_workshop",
+    "use_character": false,
+    "image_file": "frames/s051_oil_physics.jpg",
+    "image_prompt": "Keep the exact lattice window from image 1, split visually: the left half shows dry opaque white matte paper while the freshly oiled right half glows softly translucent golden-amber with snowy daylight shining evenly through while water beads roll harmlessly off. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Oil sealed tiny air pores, turning matte paper into a waterproof translucent skin."
+  },
+  {
+    "id": "s052_lattice_grid",
+    "visual_type": "scene",
+    "master_plate": "m3_window_workshop",
+    "use_character": false,
+    "image_file": "frames/s052_lattice_grid.jpg",
+    "image_prompt": "Keep the exact carved wooden lattice window frame from image 1 in sharp afternoon light, clearly showing dozens of small tight rectangular timber grid cells reinforced by fine wooden muntin bars supporting the stretched oiled paper from behind. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Why carve windows into tiny squares? Small spans stopped gales from snapping paper."
+  },
+  {
+    "id": "s053_double_glazing",
+    "visual_type": "scene",
+    "master_plate": "m3_window_workshop",
+    "use_character": true,
+    "image_file": "frames/s053_double_glazing.jpg",
+    "image_prompt": "Keep the exact wooden lattice window from image 1 in cool autumn light, showing the craftsman pasting a second smooth sheet of oiled paper across the opposite face of the thick wooden lattice grid to enclose tiny still air pockets inside. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing beside the window smoothing down the second paper layer with a brush.",
+    "pad_after_sec": 0.22,
+    "narration": "In colder prefectures, paper went on both sides—forming primitive double-glazing air pockets."
+  },
+  {
+    "id": "s054_paper_vs_glass",
+    "visual_type": "scene_stats",
+    "master_plate": "m3_window_workshop",
+    "image_file": "frames/s051_oil_physics.jpg",
+    "pad_after_sec": 0.22,
+    "stats_overlay": {
+      "top": "OILED MULBERRY WINDOW SPECS",
+      "sub": "CHUANGZHI  •  LOW-TECH DOUBLE GLAZING",
+      "items": [
+        { "num": "LONG FIBER", "label": "MULBERRY BARK" },
+        { "num": "TUNG OIL", "label": "WIND & SNOW SEAL" },
+        { "num": "2 LAYERS", "label": "TRAPPED AIR GAP" }
+      ]
+    },
+    "narration": "Trapped still air slows heat loss far better than one thin glass pane."
+  },
+  {
+    "id": "s055_flour_paste",
+    "visual_type": "scene",
+    "master_plate": "m3_window_workshop",
+    "use_character": true,
+    "image_file": "frames/s055_flour_paste.jpg",
+    "image_prompt": "Keep the exact workbench and window from image 1 in cozy autumn light, showing a small wooden bowl of sticky boiled wheat-flour glue with a narrow brush. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 carefully brushing white flour paste along the outer wooden lattice strips.",
+    "pad_after_sec": 0.22,
+    "narration": "Every autumn, families boiled wheat paste and re-skinned each window before snow arrived."
+  },
+  {
+    "id": "s056_paste_outside",
+    "visual_type": "scene",
+    "master_plate": "m1_winter_courtyard",
+    "use_character": true,
+    "image_file": "frames/s056_paste_outside.jpg",
+    "image_prompt": "Keep the exact south-facing northern rural courtyard house from image 1 in sunny late-October air, showing crisp fresh golden-cream paper sheets smoothly pasted onto the EXTERIOR face of the south wooden lattice windows. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing outside the window pressing down the fresh paper edge.",
+    "pad_after_sec": 0.22,
+    "narration": "Northern builders pasted paper outside, so winter gusts pressed it tighter against wood."
+  },
+  {
+    "id": "s057_soft_light",
+    "visual_type": "scene",
+    "master_plate": "m2_kang_interior",
+    "use_character": false,
+    "image_file": "frames/s057_soft_light.jpg",
+    "image_prompt": "Keep the exact Kang interior from image 1 at midday in winter, bathed in a serene, evenly diffused milky-amber sunlight glowing warmly through the oiled paper lattice windows with zero harsh glare and cozy total privacy. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Oiled paper also diffused low winter sun softly indoors while guarding total privacy."
+  },
+  {
+    "id": "s058_poke_window_idiom",
+    "visual_type": "scene",
+    "master_plate": "m3_window_workshop",
+    "use_character": true,
+    "image_file": "frames/s058_poke_window_idiom.jpg",
+    "image_prompt": "Keep the exact backlit oiled paper lattice window from image 1 in crisp winter light, showing one tiny round finger-poked peephole right in the center square of paper with a bright beam of cold air and sunlight poking through. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 leaning playfully from the right peering closely at the tiny round hole.",
+    "pad_after_sec": 0.22,
+    "narration": "Its lone weakness birthed a Chinese idiom: poking window paper means exposing secrets."
+  },
+  {
+    "id": "s059_patch_easy",
+    "visual_type": "scene",
+    "master_plate": "m3_window_workshop",
+    "use_character": true,
+    "image_file": "frames/s059_patch_easy.jpg",
+    "image_prompt": "Keep the exact wooden lattice window from image 1 in bright winter light, showing a neat little diamond-shaped red decorative paper patch pasted cleanly over the tiny poked hole in the oiled paper grid. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing on the right pressing the neat patch firmly into place.",
+    "pad_after_sec": 0.22,
+    "narration": "If hail punched through, one drop of paste and scrap paper sealed it fast."
+  },
+  {
+    "id": "s060_door_weakspot",
+    "visual_type": "scene",
+    "master_plate": "m1_winter_courtyard",
+    "use_character": true,
+    "image_file": "frames/s060_door_weakspot.jpg",
+    "image_prompt": "Keep the exact snowy northern courtyard house from image 1 in dusk winter wind, focusing on the front wooden doorway now hung with a thick heavy quilted cotton-or-felt thermal curtain weighted at the bottom hem. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 stepping through the doorway pulling the heavy padded curtain snugly closed behind him.",
+    "pad_after_sec": 0.22,
+    "narration": "Doors leaked worse than windows, so thick quilted felt curtains hung across entrances."
+  },
+  {
+    "id": "s061_threshold_airlock",
+    "visual_type": "scene",
+    "master_plate": "m5_charcoal_hearth",
+    "use_character": false,
+    "image_file": "frames/s061_threshold_airlock.jpg",
+    "image_prompt": "Keep the exact enclosed timber bedroom doorway from image 1 at dusk, clearly showing a high raised wooden door sill (threshold beam) at floor level beneath a heavy draped felt door curtain sealing out a swirling white drift of cold floor air. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "High wooden thresholds worked like floor dams, blocking dense icy drafts creeping inside."
+  },
+  {
+    "id": "s062_paper_ceilings",
+    "visual_type": "scene",
+    "master_plate": "m2_kang_interior",
+    "use_character": false,
+    "image_file": "frames/s062_paper_ceilings.jpg",
+    "image_prompt": "Keep the exact Kang interior from image 1 angled slightly upward in warm lantern light, showing sorghum-stalk reed matting plastered with clay and crisp white paper stretched cleanly below the dark roof rafters to form a low heat-trapping false ceiling. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Overhead, reed mats and pasted paper lowered ceilings so warm air stayed down."
+  },
+  {
+    "id": "s063_roof_insulation",
+    "visual_type": "scene",
+    "master_plate": "m1_winter_courtyard",
+    "use_character": false,
+    "image_file": "frames/s063_roof_insulation.jpg",
+    "image_prompt": "Keep the exact rural northern courtyard house from image 1 after a heavy snowfall in calm bright morning light, showing a thick undisturbed white blanket of snow resting cleanly across the clay-and-tile pitched roof with no bare melted streaks. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Even fresh snow on thick mud roofs helped—adding a natural insulating white blanket."
+  },
+  {
+    "id": "s064_room_envelope",
+    "visual_type": "scene",
+    "master_plate": "m2_kang_interior",
+    "use_character": true,
+    "image_file": "frames/s064_room_envelope.jpg",
+    "image_prompt": "Keep the exact cozy Kang interior from image 1 in golden evening light with sealed glowing oiled paper windows, thick felt door curtain closed, and snug plastered clay walls, with a single small brass candlestick burning straight upright with a calm steady flame on the low wooden table. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing calmly on the floor beside the Kang holding a warm ceramic teacup with a relaxed smile (NO flames on hands).",
+    "pad_after_sec": 0.22,
+    "narration": "Mud walls, low ceilings, felt curtains, and oiled paper turned houses into thermoses."
+  },
+  {
+    "id": "s065_window_frost_art",
+    "visual_type": "scene",
+    "master_plate": "m3_window_workshop",
+    "use_character": false,
+    "image_file": "frames/s065_window_frost_art.jpg",
+    "image_prompt": "Keep the exact wooden lattice window from image 1 at icy blue sunrise, showing intricate feathery frost crystals shimmering along the exterior paper skin while warm amber indoor light glows quietly on the wooden sill inside. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Outside, howling wind hit minus twenty-five. Inside, not one candle flame flickered."
+  },
+  {
+    "id": "s066_sealing_trap",
+    "visual_type": "scene",
+    "master_plate": "m5_charcoal_hearth",
+    "use_character": false,
+    "image_file": "frames/s066_sealing_trap.jpg",
+    "image_prompt": "Keep the exact tightly sealed dark bedroom from image 1 at night with heavy curtain drawn and lattice window shut, showing a clay charcoal brazier glowing eerie deep cherry-red on the stone floor slab with faint invisible-feeling heat shimmer rising into the stagnant room. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Sealing rooms that tightly beat the wind. It also created a deadly trap."
+  },
+  {
+    "id": "s067_brazier_temptation",
+    "visual_type": "scene",
+    "master_plate": "m5_charcoal_hearth",
+    "use_character": true,
+    "image_file": "frames/s067_brazier_temptation.jpg",
+    "image_prompt": "Keep the exact dim enclosed bedroom from image 1 at night with glowing red coals in the central clay brazier. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 sitting close beside the glowing clay brazier warming his hands over the embers.",
+    "pad_after_sec": 0.22,
+    "narration": "On bitter nights, families carried glowing charcoal braziers—huopen—into shut bedrooms.",
+    "tts_text": "On bitter nights, families carried glowing charcoal braziers—hwo-pun—into shut bedrooms."
+  },
+  {
+    "id": "s068_invisible_threat",
+    "visual_type": "scene",
+    "master_plate": "m5_charcoal_hearth",
+    "use_character": false,
+    "image_file": "frames/s068_invisible_threat.jpg",
+    "image_prompt": "Keep the exact enclosed dark bedroom and glowing clay brazier from image 1 at midnight, visually depicting faint pale eerie translucent grey wisps drifting silently up from smoldering dark-red charcoal embers toward the sealed ceiling in total stillness. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "No smoke stung eyes. No odor warned sleepers. Yet the room turned lethal."
+  },
+  {
+    "id": "s069_act3_bridge",
+    "visual_type": "scene",
+    "master_plate": "m5_charcoal_hearth",
+    "use_character": true,
+    "image_file": "frames/s069_act3_bridge.jpg",
+    "image_prompt": "Keep the exact dim night bedroom and smoldering charcoal brazier from image 1, with deep moody shadows along the sealed paper window. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 looking drowsy and rubbing his forehead beside the glowing coals.",
+    "pad_after_sec": 0.22,
+    "narration": "Surviving winter meant outsmarting both scarce fuel and an invisible bedroom killer."
+  }
+]

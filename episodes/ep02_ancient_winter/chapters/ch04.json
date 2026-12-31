@@ -1,0 +1,268 @@
+[
+  {
+    "id": "s070_silent_killer",
+    "visual_type": "scene",
+    "master_plate": "m5_charcoal_hearth",
+    "use_character": false,
+    "image_file": "frames/s070_silent_killer.jpg",
+    "image_prompt": "Keep the exact dimly lit sealed bedroom and clay brazier from image 1 at midnight, showing glowing dark orange charcoal embers smoldering quietly on ash while faint ghostly wavy heat lines rise into the tightly shut room. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "badge": { "top": "ACT III  •  THE SILENT KILLER", "sub": "FUEL, CHARCOAL & CARBON MONOXIDE", "accent": "#C94A2A" },
+    "music_cue": { "type": "bell", "midi": 50, "offset_sec": 0.05, "gain": 0.18 },
+    "narration": "Smoldering charcoal emits carbon monoxide—colorless, odorless, and lethal to sleeping families."
+  },
+  {
+    "id": "s071_historical_tragedy",
+    "visual_type": "scene",
+    "master_plate": "m5_charcoal_hearth",
+    "use_character": false,
+    "image_file": "frames/s071_historical_tragedy.jpg",
+    "image_prompt": "Keep the exact enclosed bedroom from image 1 at cold grey dawn, with the clay charcoal brazier now reduced to cold dead white ash while frost glitters on the sealed lattice window and the room sits eerily silent. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Old chronicles describe households sealing every window tight, sleeping warm, and never waking."
+  },
+  {
+    "id": "s072_rich_vs_poor_fuel",
+    "visual_type": "scene",
+    "master_plate": "m5_charcoal_hearth",
+    "use_character": true,
+    "image_file": "frames/s072_rich_vs_poor_fuel.jpg",
+    "image_prompt": "Keep the exact enclosed hearth room from image 1 in soft lantern light, displaying an ornate bronze brazier burning crisp clean pale-glowing white hardwood charcoal on the left beside a rough earthen pot of smoky black twigs on the right. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 kneeling beside the two braziers comparing the fuel.",
+    "pad_after_sec": 0.22,
+    "narration": "Palaces bought kiln-baked white hardwood charcoal that burned far cleaner and hotter."
+  },
+  {
+    "id": "s073_poor_charcoal_risk",
+    "visual_type": "scene",
+    "master_plate": "m1_winter_courtyard",
+    "use_character": true,
+    "image_file": "frames/s073_poor_charcoal_risk.jpg",
+    "image_prompt": "Keep the exact snow-dusted northern rural courtyard from image 1 in overcast winter daylight, showing a small shallow earthen pit beside the wood shed where dark charred wood scraps cool beneath grey ash. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing beside the pit raking half-charred sticks with an iron poker.",
+    "pad_after_sec": 0.22,
+    "narration": "Villagers rarely afforded prime charcoal; damp, cheap fuel smoldered dirtier and deadlier."
+  },
+  {
+    "id": "s074_preburn_outdoors",
+    "visual_type": "scene",
+    "master_plate": "m1_winter_courtyard",
+    "use_character": true,
+    "image_file": "frames/s074_preburn_outdoors.jpg",
+    "image_prompt": "Keep the exact twilight snowy courtyard from image 1, with a small clay brazier placed outside in the open frosty yard sending bright sparks and heavy grey smoke up into the crisp evening sky as coals ignite completely. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 crouched beside the outdoor brazier fanning the glowing coals with a woven straw fan.",
+    "pad_after_sec": 0.22,
+    "narration": "Rule one: ignite braziers outdoors in the yard until blue flames vanished completely."
+  },
+  {
+    "id": "s075_vent_crack_rule",
+    "visual_type": "scene",
+    "master_plate": "m3_window_workshop",
+    "use_character": true,
+    "image_file": "frames/s075_vent_crack_rule.jpg",
+    "image_prompt": "Keep the exact wooden lattice window from image 1 at twilight, showing one small upper hinged wooden vent pane deliberately propped open by a tiny wooden wedge to let a thin ribbon of cool fresh night air circulate near the ceiling. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 reaching up to prop open the small top vent pane.",
+    "pad_after_sec": 0.22,
+    "narration": "Rule two sounded bold at minus twenty: leave a finger-wide upper vent cracked."
+  },
+  {
+    "id": "s076_outdoor_firebox",
+    "visual_type": "scene",
+    "master_plate": "m2_kang_interior",
+    "use_character": false,
+    "image_file": "frames/s076_outdoor_firebox.jpg",
+    "image_prompt": "Keep the exact Kang interior and left kitchen stove from image 1 in warm firelight, clearly emphasizing the thick plastered mud wall separating the kitchen stove firebox on the left from the clean sealed sleeping platform on the right. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Better still, northern Kangs kept fire in kitchens while venting exhaust straight outdoors.",
+    "tts_text": "Better still, northern Kahngs kept fire in kitchens while venting exhaust straight outdoors."
+  },
+  {
+    "id": "s077_fuel_economics",
+    "visual_type": "scene",
+    "master_plate": "m6_frozen_village_path",
+    "use_character": true,
+    "image_file": "frames/s077_fuel_economics.jpg",
+    "image_prompt": "Keep the exact frozen northern village lane and snow-dusted bare slopes from image 1 under pale winter sky, showing almost no large trees remaining on the nearby hills—only sparse low dry scrub bushes. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 walking along the snowy path carrying a bundle of dry brushwood twigs on his back.",
+    "pad_after_sec": 0.22,
+    "narration": "Even with Kangs, firewood grew scarce across heavily farmed northern plains by 1100 AD.",
+    "tts_text": "Even with Kahngs, firewood grew scarce across heavily farmed northern plains by 1100 AD."
+  },
+  {
+    "id": "s078_crop_waste_gold",
+    "visual_type": "scene",
+    "master_plate": "m1_winter_courtyard",
+    "use_character": false,
+    "image_file": "frames/s078_crop_waste_gold.jpg",
+    "image_prompt": "Keep the exact rural courtyard shed from image 1 in crisp dry winter sun, showing massive neatly stacked yellow hayricks of dried sorghum stalks, wheat straw, and dried tree leaves towering almost as tall as the mud-brick roof eaves. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "So farm waste became gold: sorghum stalks, wheat straw, roots, and swept leaves."
+  },
+  {
+    "id": "s079_ash_recycle",
+    "visual_type": "scene",
+    "master_plate": "m1_winter_courtyard",
+    "use_character": true,
+    "image_file": "frames/s079_ash_recycle.jpg",
+    "image_prompt": "Keep the exact northern rural courtyard from image 1 in bright cold winter light, showing a woven wooden basket filled with fine clean pale-grey wood ash beside the garden patch. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 scooping pale grey stove ash into a storage bucket.",
+    "pad_after_sec": 0.22,
+    "narration": "Even cooled ash was saved—hauled onto spring fields as rich potassium fertilizer."
+  },
+  {
+    "id": "s080_fuel_stats",
+    "visual_type": "scene_stats",
+    "master_plate": "m5_charcoal_hearth",
+    "image_file": "frames/s070_silent_killer.jpg",
+    "pad_after_sec": 0.22,
+    "stats_overlay": {
+      "top": "WINTER FUEL & SAFETY RULES",
+      "sub": "SURVIVING WITHOUT COAL OR CENTRAL HEAT",
+      "items": [
+        { "num": "STALKS", "label": "MILLET & SORGHUM" },
+        { "num": "OUTDOOR", "label": "BRAZIER PRE-BURN" },
+        { "num": "VENT GAP", "label": "STOP CO BUILDUP" }
+      ]
+    },
+    "narration": "Every flame balanced scarce fuel, trapped heat, and keeping indoor air breathable."
+  },
+  {
+    "id": "s081_tangpozi_reveal",
+    "visual_type": "scene",
+    "master_plate": "m2_kang_interior",
+    "use_character": true,
+    "image_file": "frames/s081_tangpozi_reveal.jpg",
+    "image_prompt": "Keep the exact warm Kang interior and low wooden table from image 1 in cozy evening lantern light, showing a round smooth polished copper-bronze hot-water flask with a tiny screw-top stopper sitting prominently on the low table beside a steaming iron kettle. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 sitting beside the table pouring steaming boiling water into the round copper flask.",
+    "pad_after_sec": 0.22,
+    "music_cue": { "type": "harp", "offset_sec": 0.05, "gain": 0.16 },
+    "narration": "Song inventors solved bed safety with a zero-smoke gadget called the 'hot-water wife.'",
+    "tts_text": "Sohng inventors solved bed safety with a zero-smoke gadget called the 'hot-water wife.'"
+  },
+  {
+    "id": "s082_tangpozi_design",
+    "visual_type": "scene",
+    "master_plate": "m2_kang_interior",
+    "use_character": false,
+    "image_file": "frames/s082_tangpozi_design.jpg",
+    "image_prompt": "Keep the warm flat hand-drawn style of image 1, focused tightly on the low wooden table on the Kang where a plump pumpkin-shaped antique copper-bronze Tangpozi hot-water flask with a brass screw lid rests beside its soft stitched cloth pouch and glowing lantern. Empty close-up with no characters and NO text.",
+    "pad_after_sec": 0.22,
+    "narration": "Known as tangpozi, it was a sealed copper flask filled with boiling water.",
+    "tts_text": "Known as tahng-pwo-dzuh, it was a sealed copper flask filled with boiling water."
+  },
+  {
+    "id": "s083_tangpozi_bed",
+    "visual_type": "scene",
+    "master_plate": "m2_kang_interior",
+    "use_character": true,
+    "image_file": "frames/s083_tangpozi_bed.jpg",
+    "image_prompt": "Keep the exact cozy midnight Kang interior from image 1 in soft lantern light, showing folded quilts laid out for sleep on the bed platform. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 sliding the cloth-wrapped round copper hot-water flask neatly down under the foot of the quilted blanket.",
+    "pad_after_sec": 0.22,
+    "narration": "Wrapped in cloth under quilts, its water stayed warm right until dawn."
+  },
+  {
+    "id": "s084_tangpozi_bonus",
+    "visual_type": "scene",
+    "master_plate": "m2_kang_interior",
+    "use_character": true,
+    "image_file": "frames/s084_tangpozi_bonus.jpg",
+    "image_prompt": "Keep the exact Kang interior from image 1 in crisp pale frosty morning light, showing a wooden washbasin on a stool beside the bed. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 pouring lukewarm steaming water out of the round copper flask into the wooden washbasin to wash his face.",
+    "pad_after_sec": 0.22,
+    "narration": "Bonus trick: at sunrise, that lukewarm water became ready-made morning face wash."
+  },
+  {
+    "id": "s085_yutanpo_legacy",
+    "visual_type": "scene",
+    "master_plate": "m3_window_workshop",
+    "use_character": false,
+    "image_file": "frames/s085_yutanpo_legacy.jpg",
+    "image_prompt": "Keep the warm hand-drawn workbench aesthetic of image 1 in golden daylight, displaying three neatly lined antique water-warming flasks side by side: a simple glazed earthenware jug, a ribbed copper flask, and a polished bronze flat oval flask. Empty tabletop scene with no characters and NO text.",
+    "pad_after_sec": 0.22,
+    "narration": "With zero toxic gas and zero sparks, it spread across East Asia for centuries."
+  },
+  {
+    "id": "s086_hand_warmer",
+    "visual_type": "scene",
+    "master_plate": "m3_window_workshop",
+    "use_character": true,
+    "image_file": "frames/s086_hand_warmer.jpg",
+    "image_prompt": "Keep the exact wooden desk and sunlit oiled paper window from image 1 in crisp winter morning light, with inkstone and brush on the desk. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 sitting at the desk cradling a small ornate pierced-lid brass hand warmer glowing softly between his palms.",
+    "pad_after_sec": 0.22,
+    "narration": "Scholars and travelers tucked pierced brass hand warmers full of embers inside sleeves."
+  },
+  {
+    "id": "s087_ash_throttle",
+    "visual_type": "scene",
+    "master_plate": "m5_charcoal_hearth",
+    "use_character": false,
+    "image_file": "frames/s087_ash_throttle.jpg",
+    "image_prompt": "Keep the warm ink-illustration aesthetic of image 1, zoomed cleanly onto a small open antique brass hand-warmer bowl showing two glowing red charcoal cubes buried half-deep inside a fluffy layer of fine pale wood ash to slow combustion gently. Empty close-up with no characters and NO text.",
+    "pad_after_sec": 0.22,
+    "narration": "Burying embers under wood ash throttled oxygen—giving four hours of gentle warmth."
+  },
+  {
+    "id": "s088_no_waste_heat",
+    "visual_type": "scene",
+    "master_plate": "m2_kang_interior",
+    "use_character": false,
+    "image_file": "frames/s088_no_waste_heat.jpg",
+    "image_prompt": "Keep the exact cozy Kang interior from image 1 at twilight, showing the gentle glow of the warm Kang bed, the steaming tea kettle on the low wooden table, and the cloth-wrapped copper hot-water flask resting ready beside the quilts. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "See the pattern? Instead of heating rooms, every tool warmed clay, water, or hands."
+  },
+  {
+    "id": "s089_step_outside_shock",
+    "visual_type": "scene",
+    "master_plate": "m1_winter_courtyard",
+    "use_character": true,
+    "image_file": "frames/s089_step_outside_shock.jpg",
+    "image_prompt": "Keep the exact snow-buried northern rural courtyard from image 1 under blinding white snow glare and fierce drifting wind. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 stepping outside the doorway holding an empty water bucket while icy wind whips snow around him.",
+    "pad_after_sec": 0.22,
+    "narration": "Still, nobody could hibernate on a Kang all winter. Chores waited outside.",
+    "tts_text": "Still, nobody could hibernate on a Kahng all winter. Chores waited outside."
+  },
+  {
+    "id": "s090_water_haul",
+    "visual_type": "scene",
+    "master_plate": "m6_frozen_village_path",
+    "use_character": true,
+    "image_file": "frames/s090_water_haul.jpg",
+    "image_prompt": "Keep the exact frozen northern stream and snowy riverbank from image 1 in crisp morning chill, showing a round hole chopped through thick blue-white river ice. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 kneeling carefully beside the ice hole dipping a wooden bucket into dark freezing water.",
+    "pad_after_sec": 0.22,
+    "narration": "Every dawn meant chopping river ice for water while wind bit through cloth."
+  },
+  {
+    "id": "s091_no_cotton_surprise",
+    "visual_type": "scene",
+    "master_plate": "m6_frozen_village_path",
+    "use_character": false,
+    "image_file": "frames/s091_no_cotton_surprise.jpg",
+    "image_prompt": "Keep the exact snowy northern village path and vast pale reed marsh along the icy shore from image 1 in stark crisp winter daylight, highlighting tall dry golden-tan cattails and fluffy white reed seed plumes swaying in the freezing wind. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Here is a surprise: in 1100 AD, northern China barely had cotton."
+  },
+  {
+    "id": "s092_cotton_timeline",
+    "visual_type": "scene",
+    "master_plate": "m3_window_workshop",
+    "use_character": false,
+    "image_file": "frames/s092_cotton_timeline.jpg",
+    "image_prompt": "Keep the rustic wooden workbench from image 1 in clear neutral daylight, neatly displaying coarse tan woven hemp fabric on the left, fluffy pale cream silk cocoon floss in the center, and dried wild fluffy cattail reed down on the right. Empty tabletop scene with no characters and NO text.",
+    "pad_after_sec": 0.22,
+    "narration": "Widespread cotton coats arrived only in late Song and Yuan times centuries later.",
+    "tts_text": "Widespread cotton coats arrived only in late Sohng and Yoo-ahn times centuries later."
+  },
+  {
+    "id": "s093_clothing_question",
+    "visual_type": "scene",
+    "master_plate": "m6_frozen_village_path",
+    "use_character": true,
+    "image_file": "frames/s093_clothing_question.jpg",
+    "image_prompt": "Keep the exact windswept snowy northern lane from image 1 under cold pale winter light. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing along the snowy trail inspecting a fluffy dried wild reed plume held in his hand while icy gusts blow snow past him.",
+    "pad_after_sec": 0.22,
+    "narration": "Without cotton, what stuffed villagers' jackets—and how did they eat all winter?"
+  },
+  {
+    "id": "s094_act4_bridge",
+    "visual_type": "scene",
+    "master_plate": "m4_root_cellar",
+    "use_character": false,
+    "image_file": "frames/s094_act4_bridge.jpg",
+    "image_prompt": "Keep the exact deep underground earth root cellar from image 1 in warm glowing oil-lamp light, showing rows of tall sealed glazed ceramic crocks and woven baskets overflowing with winter vegetables resting safely below the frost line. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Staying alive meant winning two battles: trapping body heat and hoarding calories."
+  }
+]

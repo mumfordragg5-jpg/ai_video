@@ -1,0 +1,273 @@
+[
+  {
+    "id": "s095_hemp_reality",
+    "visual_type": "scene",
+    "master_plate": "m3_window_workshop",
+    "use_character": true,
+    "image_file": "frames/s095_hemp_reality.jpg",
+    "image_prompt": "Keep the exact rustic wooden workbench and winter lattice window from image 1 in crisp cool daylight, showing a coarse loosely woven tan hemp robe draped across the bench. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 holding up the coarse hemp fabric toward the window light showing tiny gaps between rough threads.",
+    "pad_after_sec": 0.22,
+    "badge": { "top": "ACT IV  •  CLOTHES & CALORIES", "sub": "PRE-COTTON INSULATION & CELLARS", "accent": "#8C6239" },
+    "music_cue": { "type": "bell", "midi": 53, "offset_sec": 0.05, "gain": 0.18 },
+    "narration": "Peasant clothes were rough hemp or ramie—tough for plowing, terrible in wind."
+  },
+  {
+    "id": "s096_silk_floss_secret",
+    "visual_type": "scene",
+    "master_plate": "m3_window_workshop",
+    "use_character": false,
+    "image_file": "frames/s096_silk_floss_secret.jpg",
+    "image_prompt": "Keep the exact wooden workbench from image 1 in warm golden daylight, displaying pale creamy-white silkworm cocoons beside a cloud-like mound of soft fluffy stretched silk floss padding tucked cleanly between two layers of quilted cloth. Empty scene with no characters and NO text.",
+    "pad_after_sec": 0.22,
+    "narration": "Wealthier families padded robes with silk floss—broken cocoon fibers trapping warm air."
+  },
+  {
+    "id": "s097_fur_elite",
+    "visual_type": "scene",
+    "master_plate": "m6_frozen_village_path",
+    "use_character": false,
+    "image_file": "frames/s097_fur_elite.jpg",
+    "image_prompt": "Keep the exact snowy northern village path from image 1 in pale golden winter afternoon light, showing a heavy warm winter coat lined richly with fluffy reddish-brown fox fur hanging neatly over a timber courtyard rail beside a lantern. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Officials and rich merchants layered silk robes over thick fox or lamb fur."
+  },
+  {
+    "id": "s098_sheepskin_workhorse",
+    "visual_type": "scene",
+    "master_plate": "m1_winter_courtyard",
+    "use_character": true,
+    "image_file": "frames/s098_sheepskin_workhorse.jpg",
+    "image_prompt": "Keep the exact snowy northern rural courtyard from image 1 in crisp winter daylight. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing in the yard wearing a thick rugged tanned sheepskin vest with curly cream wool facing inward over his shoulders, looking warm and sturdy.",
+    "pad_after_sec": 0.22,
+    "narration": "Northern herders and middling farmers wore rugged raw sheepskins turned wool-side inward."
+  },
+  {
+    "id": "s099_reed_fluff_poor",
+    "visual_type": "scene",
+    "master_plate": "m6_frozen_village_path",
+    "use_character": true,
+    "image_file": "frames/s099_reed_fluff_poor.jpg",
+    "image_prompt": "Keep the exact frozen northern reed marsh along the icy riverbank from image 1 under a clear cold autumn-winter sky, filled with tall dry tan marsh reeds topped with fluffy silky white seed heads. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing at the marsh edge gathering fluffy dried reed seed plumes into a woven basket.",
+    "pad_after_sec": 0.22,
+    "narration": "Poorest villagers gathered fluffy wild marsh reeds and cattail down—called luhua.",
+    "tts_text": "Poorest villagers gathered fluffy wild marsh reeds and cattail down—called loo-hwah."
+  },
+  {
+    "id": "s100_luhua_physics",
+    "visual_type": "scene",
+    "master_plate": "m3_window_workshop",
+    "use_character": true,
+    "image_file": "frames/s100_luhua_physics.jpg",
+    "image_prompt": "Keep the exact wooden workbench from image 1 in warm lamp light, showing a stitched hemp jacket laid open flat on the table being padded with thick fluffy handfuls of silvery-white dried reed down and cattail fluff. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing at the bench stuffing fluffy reed down neatly inside the cloth lining.",
+    "pad_after_sec": 0.22,
+    "narration": "Stuffed inside hemp jackets, hollow reed fibers trapped air—until dampness clumped them."
+  },
+  {
+    "id": "s101_cotton_revolution",
+    "visual_type": "scene",
+    "master_plate": "m3_window_workshop",
+    "use_character": false,
+    "image_file": "frames/s101_cotton_revolution.jpg",
+    "image_prompt": "Keep the exact sunlit wooden workbench from image 1 in warm bright daylight, showing fluffy white raw cotton bolls beside a wooden hand spindle and a neatly folded thick quilted indigo-dyed padded cotton winter coat. Empty scene with no characters and NO text.",
+    "pad_after_sec": 0.22,
+    "narration": "Later, when Song and Yuan policies spread cotton north, quilted coats changed survival.",
+    "tts_text": "Later, when Sohng and Yoo-ahn policies spread cotton north, quilted coats changed survival."
+  },
+  {
+    "id": "s102_clothing_stats",
+    "visual_type": "scene_stats",
+    "master_plate": "m3_window_workshop",
+    "image_file": "frames/s101_cotton_revolution.jpg",
+    "pad_after_sec": 0.22,
+    "stats_overlay": {
+      "top": "PRE-COTTON INSULATION TIERS",
+      "sub": "TRAPPING STILL AIR BEFORE COTTON SPREAD",
+      "items": [
+        { "num": "SILK FLOSS", "label": "ELITE LIGHTWEIGHT" },
+        { "num": "SHEEPSKIN", "label": "NORTHERN WORKHORSE" },
+        { "num": "REED DOWN", "label": "POOR MAN'S PADDING" }
+      ]
+    },
+    "narration": "Every tier obeyed one rule: trap dry, motionless air close to human skin."
+  },
+  {
+    "id": "s103_calorie_engine",
+    "visual_type": "scene",
+    "master_plate": "m2_kang_interior",
+    "use_character": true,
+    "image_file": "frames/s103_calorie_engine.jpg",
+    "image_prompt": "Keep the exact cozy Kang interior and low wooden table from image 1 in warm evening light, with a big steaming stoneware pot of thick golden millet gruel and small dishes of pickled cabbage on the table. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 sitting at the low table lifting a hot bowl of millet porridge.",
+    "pad_after_sec": 0.22,
+    "narration": "Coats only slow heat loss. Your real furnace runs on daily food calories."
+  },
+  {
+    "id": "s104_qimin_yaoshu",
+    "visual_type": "scene",
+    "master_plate": "m4_root_cellar",
+    "use_character": false,
+    "image_file": "frames/s104_qimin_yaoshu.jpg",
+    "image_prompt": "Keep the exact earthen root cellar from image 1 in warm glowing oil-lamp light, showing neatly stacked clay storage jars, hanging dried turnip strips, and an old rolled bamboo-and-paper agricultural manual resting on a dry wooden crate. Empty scene with no characters and NO text.",
+    "pad_after_sec": 0.22,
+    "narration": "Centuries earlier, the manual Qimin Yaoshu already mapped out winter food storage.",
+    "tts_text": "Centuries earlier, the manual Chee-min Yow-shoo already mapped out winter food storage."
+  },
+  {
+    "id": "s105_frost_line_cellar",
+    "visual_type": "scene",
+    "master_plate": "m4_root_cellar",
+    "use_character": true,
+    "image_file": "frames/s105_frost_line_cellar.jpg",
+    "image_prompt": "Keep the exact deep underground earth root cellar and wooden ladder from image 1 in warm hanging lantern light, with snow visible only at the small square trapdoor opening high overhead while the deep earth walls stay frost-free. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 climbing down the wooden ladder carrying a small lantern.",
+    "pad_after_sec": 0.22,
+    "narration": "Farmers dug root cellars—called jiao—meters deep below winter's frozen topsoil.",
+    "tts_text": "Farmers dug root cellars—called jyow—meters deep below winter's frozen topsoil."
+  },
+  {
+    "id": "s106_earth_thermostat",
+    "visual_type": "scene",
+    "master_plate": "m4_root_cellar",
+    "use_character": false,
+    "image_file": "frames/s106_earth_thermostat.jpg",
+    "image_prompt": "Keep the exact underground earth root cellar from image 1 in soft amber lamp light, focusing on crisp fresh pale green napa cabbages, firm white radishes, and earthy turnips nestled neatly in dry golden straw and damp sand layers. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "At minus twenty-five outside, deep earth stayed above freezing—nature's crisp refrigerator."
+  },
+  {
+    "id": "s107_cabbage_lifeline",
+    "visual_type": "scene",
+    "master_plate": "m1_winter_courtyard",
+    "use_character": true,
+    "image_file": "frames/s107_cabbage_lifeline.jpg",
+    "image_prompt": "Keep the exact sunlit October rural courtyard from image 1, with hundreds of large pale-green napa cabbages spread neatly across dry wooden boards and sun-baked earth walls to dry their outer leaves before winter storage. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 stacking crisp cabbages neatly beside the wall.",
+    "pad_after_sec": 0.22,
+    "narration": "Every October, courtyards filled with hundreds of pounds of drying cabbages and radishes."
+  },
+  {
+    "id": "s108_suancai_vats",
+    "visual_type": "scene",
+    "master_plate": "m4_root_cellar",
+    "use_character": true,
+    "image_file": "frames/s108_suancai_vats.jpg",
+    "image_prompt": "Keep the exact underground earth root cellar and tall glazed stoneware crocks from image 1 in warm lantern light, showing a wide ceramic vat packed tightly with salted napa cabbages weighted down under a clean smooth flat river stone. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 lowering a smooth round river stone onto the cabbage vat.",
+    "pad_after_sec": 0.22,
+    "narration": "The rest went into salted stoneware vats pressed down under heavy river stones."
+  },
+  {
+    "id": "s109_lacto_ferment",
+    "visual_type": "scene",
+    "master_plate": "m4_root_cellar",
+    "use_character": false,
+    "image_file": "frames/s109_lacto_ferment.jpg",
+    "image_prompt": "Keep the warm hand-drawn cellar aesthetic of image 1, focused tightly on an open glazed brown stoneware crock filled with golden-translucent fermented pickled cabbage submerged in clear tangy brine with tiny natural fermentation bubbles rising gently. Empty close-up with no characters and NO text.",
+    "pad_after_sec": 0.22,
+    "narration": "Fermentation turned raw cabbage into sour suancai—locking in vital winter vitamins.",
+    "tts_text": "Fermentation turned raw cabbage into sour swahn-tsye—locking in vital winter vitamins."
+  },
+  {
+    "id": "s110_frozen_pantry",
+    "visual_type": "scene",
+    "master_plate": "m1_winter_courtyard",
+    "use_character": true,
+    "image_file": "frames/s110_frozen_pantry.jpg",
+    "image_prompt": "Keep the exact snow-covered northern courtyard house from image 1 in bright cold winter morning light, showing cured pork strips, dried fish, and clay crocks of frozen dumplings tucked safely inside a high snow-packed wooden box under the shaded northern eaves. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 lifting a wooden lid to retrieve frozen food from the natural outdoor snow freezer.",
+    "pad_after_sec": 0.22,
+    "narration": "Shaded northern eaves became free deep-freezers for pork, dried fish, and frozen dumplings."
+  },
+  {
+    "id": "s111_two_meals_rule",
+    "visual_type": "scene",
+    "master_plate": "m2_kang_interior",
+    "use_character": false,
+    "image_file": "frames/s111_two_meals_rule.jpg",
+    "image_prompt": "Keep the exact cozy Kang interior and low wooden table from image 1 in soft pale winter midday light, displaying two simple steaming stoneware bowls of thick golden millet porridge, flatbread, and pickled cabbage on the low table. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "To stretch grain until April, farming families dropped to two hot meals daily."
+  },
+  {
+    "id": "s112_winter_rest",
+    "visual_type": "scene",
+    "master_plate": "m2_kang_interior",
+    "use_character": true,
+    "image_file": "frames/s112_winter_rest.jpg",
+    "image_prompt": "Keep the exact quiet Kang interior from image 1 at early winter dusk with dim blue twilight outside the glowing paper windows and cozy warm light on the bed platform. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 sitting calmly on the warm Kang weaving a straw rope by dim oil-lamp light.",
+    "pad_after_sec": 0.22,
+    "narration": "Short days and quiet indoor tasks cut calorie burn—human winter low-power mode."
+  },
+  {
+    "id": "s113_soy_fat_protein",
+    "visual_type": "scene",
+    "master_plate": "m2_kang_interior",
+    "use_character": false,
+    "image_file": "frames/s113_soy_fat_protein.jpg",
+    "image_prompt": "Keep the exact warm stove and low wooden table from image 1 in cozy golden evening light, showing a steaming clay stewpot simmering with pale cubes of frozen tofu, pickled cabbage, and rich slices of salted pork beside woven baskets of dry soybeans. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Fresh tofu froze outdoors into spongy ice-tofu, soaking up every drop of broth."
+  },
+  {
+    "id": "s114_food_stats",
+    "visual_type": "scene_stats",
+    "master_plate": "m4_root_cellar",
+    "image_file": "frames/s106_earth_thermostat.jpg",
+    "pad_after_sec": 0.22,
+    "stats_overlay": {
+      "top": "WINTER FOOD PRESERVATION",
+      "sub": "QIMIN YAOSHU  •  ZERO ELECTRIC FRIDGES",
+      "items": [
+        { "num": "ROOT PIT", "label": "BELOW FROST LINE" },
+        { "num": "SUANCAI", "label": "FERMENTED VITAMINS" },
+        { "num": "2 MEALS", "label": "CALORIE BUDGET" }
+      ]
+    },
+    "narration": "Deep earth, salt brine, and natural frost fed households across five frozen months."
+  },
+  {
+    "id": "s115_ice_harvest_bonus",
+    "visual_type": "scene",
+    "master_plate": "m6_frozen_village_path",
+    "use_character": true,
+    "image_file": "frames/s115_ice_harvest_bonus.jpg",
+    "image_prompt": "Keep the exact frozen northern river and snowy village lane from image 1 under a crisp pale blue January winter sky, showing thick translucent rectangular blocks of clear river ice stacked neatly beside the frozen shore. Place ONLY ONE single stickman character (strictly ONE solitary figure, NO second character anywhere) wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing alone in the center foreground pulling a rope attached to a wooden sled carrying one gleaming rectangular ice block along the snowy riverbank.",
+    "pad_after_sec": 0.22,
+    "narration": "In January, some towns even profited—sawing river ice into deep straw-lined pits."
+  },
+  {
+    "id": "s116_ice_to_summer",
+    "visual_type": "scene",
+    "master_plate": "m4_root_cellar",
+    "use_character": false,
+    "image_file": "frames/s116_ice_to_summer.jpg",
+    "image_prompt": "Keep the exact deep underground earth cellar structure from image 1, transformed into an insulated ice pit packed tightly with massive crystal-blue blocks of river ice buried beneath thick golden layers of dry straw and chaff. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Buried under thick straw, January's freeze lasted all the way to July markets."
+  },
+  {
+    "id": "s117_well_prepared",
+    "visual_type": "scene",
+    "master_plate": "m1_winter_courtyard",
+    "use_character": false,
+    "image_file": "frames/s117_well_prepared.jpg",
+    "image_prompt": "Keep the exact snowy northern courtyard house from image 1 under a calm starry midnight winter sky, with warm golden light shining peacefully behind the oiled paper windows and a neat gentle plume of chimney smoke rising smoothly. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "On paper, a ready house looked invincible—warm bed, sealed windows, stocked cellar."
+  },
+  {
+    "id": "s118_three_traps_hook",
+    "visual_type": "scene",
+    "master_plate": "m6_frozen_village_path",
+    "use_character": true,
+    "image_file": "frames/s118_three_traps_hook.jpg",
+    "image_prompt": "Keep the exact windswept snowy northern lane from image 1 under a dark brooding late-winter storm cloud front rolling down from the northern hills. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing along the icy lane peering nervously up at the darkening blizzard sky.",
+    "pad_after_sec": 0.22,
+    "narration": "Yet every winter, three sneaky mistakes still broke even seasoned northern homes."
+  },
+  {
+    "id": "s119_act5_bridge",
+    "visual_type": "scene",
+    "master_plate": "m5_charcoal_hearth",
+    "use_character": false,
+    "image_file": "frames/s119_act5_bridge.jpg",
+    "image_prompt": "Keep the exact dimly lit winter interior from image 1, showing a pair of wet muddy straw-and-cloth winter shoes resting beside a cracked mud-plaster wall while dark grey soot smudges appear faintly near a ceiling flue seam. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Wet feet, clogged chimney flues, and the cruelest trap: false spring in March."
+  }
+]

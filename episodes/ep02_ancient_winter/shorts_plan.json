@@ -1,0 +1,68 @@
+{
+  "master_mp4": "final_ep02_ancient_winter.mp4",
+  "shorts": [
+    {
+      "slug": "short01_oiled_paper_windows",
+      "title": "Why Ancient China Used Paper Windows in -30°C Winters (Not Glass!)",
+      "kicker": "ANCIENT SURVIVAL · 1100 AD",
+      "title_line1": "WHY ANCIENT CHINA USED",
+      "title_line2": "PAPER WINDOWS AT -30°C",
+      "cta_text": "FULL 14-MIN BREAKDOWN ON BRONZE & JADE",
+      "ep_tag": "ANCIENT WINTER · OILED PAPER ARMOR",
+      "stage_y": 560,
+      "stage_h": 608,
+      "shot_ids": [
+        "s045_glass_missing",
+        "s046_act2_bridge",
+        "s047_not_notebook_paper",
+        "s048_mulberry_bark",
+        "s050_tung_oil_coat",
+        "s051_oil_physics",
+        "s053_double_glazing",
+        "s054_paper_vs_glass"
+      ]
+    },
+    {
+      "slug": "short02_heated_kang_bed",
+      "title": "The Ancient Mud Bed That Stayed 40°C All Night Without Coal (Kang)",
+      "kicker": "ANCIENT ENGINEERING · 1100 AD",
+      "title_line1": "THE MUD BED THAT STAYED",
+      "title_line2": "40°C ALL NIGHT (NO COAL)",
+      "cta_text": "FULL 14-MIN BREAKDOWN ON BRONZE & JADE",
+      "ep_tag": "ANCIENT WINTER · THE HEATED KANG",
+      "stage_y": 560,
+      "stage_h": 608,
+      "shot_ids": [
+        "s027_kitchen_link",
+        "s028_free_dinner_heat",
+        "s029_inside_maze",
+        "s030_why_winding",
+        "s031_slow_heat_transfer",
+        "s036_kang_cutaway_anim",
+        "s037_kang_heat_flow_cont",
+        "s038_efficiency_stats"
+      ]
+    },
+    {
+      "slug": "short03_hot_water_wife",
+      "title": "The Deadly Winter Trap That Led Ancient China to Invent This Gadget",
+      "kicker": "SONG DYNASTY · 1100 AD",
+      "title_line1": "THE SILENT BEDROOM KILLER",
+      "title_line2": "& THE 'HOT-WATER WIFE'",
+      "cta_text": "FULL 14-MIN BREAKDOWN ON BRONZE & JADE",
+      "ep_tag": "ANCIENT WINTER · TANGPOZI WARMER",
+      "stage_y": 560,
+      "stage_h": 608,
+      "shot_ids": [
+        "s066_sealing_trap",
+        "s067_brazier_temptation",
+        "s070_silent_killer",
+        "s081_tangpozi_reveal",
+        "s082_tangpozi_design",
+        "s083_tangpozi_bed",
+        "s084_tangpozi_bonus",
+        "s085_yutanpo_legacy"
+      ]
+    }
+  ]
+}

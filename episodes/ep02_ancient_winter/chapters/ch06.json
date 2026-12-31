@@ -1,0 +1,282 @@
+[
+  {
+    "id": "s120_trap1_wet_boots",
+    "visual_type": "scene",
+    "master_plate": "m6_frozen_village_path",
+    "use_character": true,
+    "image_file": "frames/s120_trap1_wet_boots.jpg",
+    "image_prompt": "Keep the exact snowy northern village path from image 1 in slushy grey freezing afternoon melt-and-freeze weather, showing deep icy slush puddles along the muddy wheel ruts. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 stepping carefully beside an icy slush puddle looking down worriedly at his cloth winter boots.",
+    "pad_after_sec": 0.22,
+    "badge": { "top": "ACT V  •  THE DEEPEST FREEZE", "sub": "THREE DEADLY WINTER MISTAKES", "accent": "#B84A39" },
+    "music_cue": { "type": "bell", "midi": 50, "offset_sec": 0.05, "gain": 0.18 },
+    "narration": "Trap one was moisture. Water steals body heat twenty-five times faster than air."
+  },
+  {
+    "id": "s121_wula_grass",
+    "visual_type": "scene",
+    "master_plate": "m2_kang_interior",
+    "use_character": true,
+    "image_file": "frames/s121_wula_grass.jpg",
+    "image_prompt": "Keep the exact cozy Kang interior from image 1 in warm lamp light, showing soft hammered pale dried sedge grass bundles sitting beside a pair of stitched cloth-and-leather winter boots near the edge of the warm bed. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 sitting on the edge of the Kang stuffing soft dry grass neatly inside his winter boot.",
+    "pad_after_sec": 0.22,
+    "narration": "To prevent frostbite, travelers packed boots with soft hammered grass that wicked sweat."
+  },
+  {
+    "id": "s122_dry_shoes_kang",
+    "visual_type": "scene",
+    "master_plate": "m2_kang_interior",
+    "use_character": false,
+    "image_file": "frames/s122_dry_shoes_kang.jpg",
+    "image_prompt": "Keep the exact warm Kang interior and stove edge from image 1 in quiet evening firelight, showing pairs of damp cloth winter shoes and wool socks lined neatly along the warm dry outer masonry rim of the heated bed drying gently overnight. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Wet boots lined the Kang's warm outer rim nightly—never left frozen by doors.",
+    "tts_text": "Wet boots lined the Kahng's warm outer rim nightly—never left frozen by doors."
+  },
+  {
+    "id": "s123_trap2_soot",
+    "visual_type": "scene",
+    "master_plate": "m7_kang_cross_section",
+    "use_character": false,
+    "image_file": "frames/s123_trap2_soot.jpg",
+    "image_prompt": "Keep the exact Kang architectural cross-section from image 1, transformed to show thick dark black soot mounds choking the narrow brick flue bends beneath the bed, forcing angry grey smoke to curl backward out of the stove mouth instead of rising up the chimney. Empty diagram scene with no characters and NO text.",
+    "pad_after_sec": 0.22,
+    "narration": "Trap two hid inside the Kang: greasy straw soot slowly choked narrow flues.",
+    "tts_text": "Trap two hid inside the Kahng: greasy straw soot slowly choked narrow flues."
+  },
+  {
+    "id": "s124_chimney_backdraft",
+    "visual_type": "scene",
+    "master_plate": "m2_kang_interior",
+    "use_character": true,
+    "image_file": "frames/s124_chimney_backdraft.jpg",
+    "image_prompt": "Keep the exact Kang interior and left kitchen stove from image 1, now filled with swirling grey puffs of backdraft smoke pouring out of the stove mouth into the room. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 waving one hand in front of his face while pulling open the front door to clear smoke.",
+    "pad_after_sec": 0.22,
+    "narration": "When draft stalled, smoke backed indoors—or trapped heat cracked dry mud seals."
+  },
+  {
+    "id": "s125_flue_sweep",
+    "visual_type": "scene",
+    "master_plate": "m2_kang_interior",
+    "use_character": true,
+    "image_file": "frames/s125_flue_sweep.jpg",
+    "image_prompt": "Keep the exact Kang interior from image 1 in bright clear daylight, showing one loose brick cover slab lifted aside near the base of the chimney revealing dark powdery soot inside the flue access port. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 kneeling beside the open port scraping out black soot with a long iron hoe.",
+    "pad_after_sec": 0.22,
+    "narration": "Every autumn—and midwinter if needed—families lifted access bricks and raked soot bare."
+  },
+  {
+    "id": "s126_roof_fire_risk",
+    "visual_type": "scene",
+    "master_plate": "m1_winter_courtyard",
+    "use_character": false,
+    "image_file": "frames/s126_roof_fire_risk.jpg",
+    "image_prompt": "Keep the exact snowy northern courtyard house from image 1 at windy winter twilight, showing bright red sparks snapping dangerously out of the tall brick chimney toward the dry thatch and piled straw stacks below. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Clean flues also stopped chimney sparks from torching dry courtyard straw stacks."
+  },
+  {
+    "id": "s127_trap3_march",
+    "visual_type": "scene",
+    "master_plate": "m4_root_cellar",
+    "use_character": true,
+    "image_file": "frames/s127_trap3_march.jpg",
+    "image_prompt": "Keep the exact underground earth root cellar from image 1 in dim lantern light, now looking starkly depleted: almost all the willow baskets sit empty on scattered straw, leaving only a few small shriveled radishes and one nearly empty stoneware crock. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing in the cellar peering down into an almost empty cabbage basket.",
+    "pad_after_sec": 0.22,
+    "narration": "Trap three was psychological. The hardest weeks were rarely January—they were March."
+  },
+  {
+    "id": "s128_hungry_gap",
+    "visual_type": "scene",
+    "master_plate": "m1_winter_courtyard",
+    "use_character": false,
+    "image_file": "frames/s128_hungry_gap.jpg",
+    "image_prompt": "Keep the exact northern rural courtyard and left firewood shed from image 1 in dreary muddy late-March sleet, showing the once towering stalk and firewood piles now shrunken down to just a few scattered twigs on damp earth. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "By March, stalk piles hit bottom, grain ran thin, and harvests stayed distant."
+  },
+  {
+    "id": "s129_false_spring",
+    "visual_type": "scene",
+    "master_plate": "m6_frozen_village_path",
+    "use_character": true,
+    "image_file": "frames/s129_false_spring.jpg",
+    "image_prompt": "Keep the exact northern village lane and riverbank from image 1, transformed into a sudden late-March cold snap where wet heavy spring snow blasts sideways over half-melted muddy ground and tiny budding willow twigs. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 bracing against the sudden sleet storm pulling his cloak tight.",
+    "pad_after_sec": 0.22,
+    "narration": "Farmers named it 'late spring cold'—a sudden March freeze catching low-fuel homes."
+  },
+  {
+    "id": "s130_traps_stats",
+    "visual_type": "scene_stats",
+    "master_plate": "m7_kang_cross_section",
+    "image_file": "frames/s123_trap2_soot.jpg",
+    "pad_after_sec": 0.22,
+    "stats_overlay": {
+      "top": "THE THREE WINTER FAILURE MODES",
+      "sub": "SMALL HABITS SEPARATED SURVIVAL FROM DISASTER",
+      "items": [
+        { "num": "25x", "label": "WET HEAT LOSS" },
+        { "num": "SOOT", "label": "FLUE BACKDRAFT" },
+        { "num": "MARCH", "label": "FUEL & FOOD LOW" }
+      ]
+    },
+    "narration": "Dry boots, clean flues, and March rationing decided who reached planting season."
+  },
+  {
+    "id": "s131_village_cooperation",
+    "visual_type": "scene",
+    "master_plate": "m1_winter_courtyard",
+    "use_character": true,
+    "image_file": "frames/s131_village_cooperation.jpg",
+    "image_prompt": "Keep the exact northern rural courtyard from image 1 in crisp bright late-winter sunlight. Place ONLY ONE single stickman protagonist wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing in the center yard handing a tied bundle of dry twigs and a stoneware jar of pickled cabbage to a smaller plain stickman neighbor wearing a simple dark cloth winter headscarf and NO conical hat standing on the right.",
+    "pad_after_sec": 0.22,
+    "narration": "Winter was no solo stunt—extended families shared one warm Kang and pooled grain.",
+    "tts_text": "Winter was no solo stunt—extended families shared one warm Kahng and pooled grain."
+  },
+  {
+    "id": "s132_shared_body_heat",
+    "visual_type": "scene",
+    "master_plate": "m2_kang_interior",
+    "use_character": false,
+    "image_file": "frames/s132_shared_body_heat.jpg",
+    "image_prompt": "Keep the exact wide raised Kang platform from image 1 in warm golden lamplight at night, showing four neatly aligned colorful padded quilts laid side by side across the broad clay bed deck with a glowing brass oil lamp on the wooden side chest. Empty cozy scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Four sleepers sharing one brick deck burned almost the same fuel as one."
+  },
+  {
+    "id": "s133_lunar_new_year",
+    "visual_type": "scene",
+    "master_plate": "m1_winter_courtyard",
+    "use_character": true,
+    "image_file": "frames/s133_lunar_new_year.jpg",
+    "image_prompt": "Keep the exact snow-dusted northern rural courtyard house from image 1 on a crisp festive winter twilight, now decorated with glowing red paper lanterns beside the front doorway and fresh red auspicious paper trim framing the clean oiled windows. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing in the courtyard hanging a bright red lantern under the wooden eaves.",
+    "pad_after_sec": 0.22,
+    "music_cue": { "type": "harp", "offset_sec": 0.05, "gain": 0.16 },
+    "narration": "Winter festivals even engineered morale—feasting on dumplings at midwinter's darkest midpoint."
+  },
+  {
+    "id": "s134_ice_cracks_thaw",
+    "visual_type": "scene",
+    "master_plate": "m6_frozen_village_path",
+    "use_character": false,
+    "image_file": "frames/s134_ice_cracks_thaw.jpg",
+    "image_prompt": "Keep the exact northern riverbank and village lane from image 1, transformed into early April spring thaw: bright turquoise meltwater surges through fractured white river ice slabs while fresh pale green buds dot the willow branches under warm golden sun. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "badge": { "top": "APRIL  •  THE SPRING THAW", "sub": "QINGMING  •  WINTER CONQUERED", "accent": "#2E8B6E" },
+    "narration": "Then near Qingming in April, river ice cracked and south winds returned.",
+    "tts_text": "Then near Ching-ming in April, river ice cracked and south winds returned."
+  },
+  {
+    "id": "s135_curtains_down",
+    "visual_type": "scene",
+    "master_plate": "m1_winter_courtyard",
+    "use_character": true,
+    "image_file": "frames/s135_curtains_down.jpg",
+    "image_prompt": "Keep the exact northern rural courtyard house from image 1 in bright warm April sunshine with all snow melted, soft green shoots along the yard edge, and the front wooden door swung wide open to let fresh spring breeze inside. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 rolling up the thick felt door curtain outside the open doorway.",
+    "pad_after_sec": 0.22,
+    "narration": "Families rolled up felt curtains, flung doors wide, and aired winter quilts outdoors."
+  },
+  {
+    "id": "s136_window_unseal",
+    "visual_type": "scene",
+    "master_plate": "m3_window_workshop",
+    "use_character": true,
+    "image_file": "frames/s136_window_unseal.jpg",
+    "image_prompt": "Keep the exact wooden lattice window from image 1 in cheerful warm April sunshine, now propped wide open on wooden support sticks revealing blooming pale pink spring tree blossoms outside. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing beside the open lattice window smiling out at the spring breeze.",
+    "pad_after_sec": 0.22,
+    "narration": "Those tough oiled paper panes held back five frosty months without shattering once."
+  },
+  {
+    "id": "s137_kang_still_alive",
+    "visual_type": "scene",
+    "master_plate": "m2_kang_interior",
+    "use_character": false,
+    "image_file": "frames/s137_kang_still_alive.jpg",
+    "image_prompt": "Keep the exact tidy Kang interior from image 1 in crisp bright modern-day rural northern sunlight, showing the timeless raised brick Kang sleeping platform neatly covered in clean woven mats beside sunlit windows. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Modern Kangs still warm tens of millions of rural northern Chinese homes today.",
+    "tts_text": "Modern Kahngs still warm tens of millions of rural northern Chinese homes today."
+  },
+  {
+    "id": "s138_modern_contrast",
+    "visual_type": "scene",
+    "master_plate": "m1_winter_courtyard",
+    "use_character": false,
+    "image_file": "frames/s138_modern_contrast.jpg",
+    "image_prompt": "Keep the exact northern courtyard house and distant hills from image 1 in bright clear golden sunset light, emphasizing the simple elegance of passive south-facing architecture, thick earthen thermal mass, and tall slim chimney harmonizing with the landscape. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Modern heating uses brute force: pumping vast power into empty rooms all day."
+  },
+  {
+    "id": "s139_ancient_principle",
+    "visual_type": "scene",
+    "master_plate": "m7_kang_cross_section",
+    "use_character": false,
+    "image_file": "frames/s139_ancient_principle.jpg",
+    "image_prompt": "Keep the exact Kang architectural cross-section from image 1 (preserving the left brick stove with black wok, center raised bed with rolled blue quilt and yellow straw mat, hollow brick flue baffles underneath, and tall right brick chimney) bathed in serene golden sunset warmth with a subtle gentle amber thermal glow softly radiating inside the clay brick channels beneath the sleeping mat and a faint wisp of clean white vapor rising from the tall chimney top (NO flames on top of the bed). Empty diagram scene with no characters and NO text.",
+    "pad_after_sec": 0.22,
+    "narration": "Ancient China flipped that logic: catch every calorie and send it straight to people."
+  },
+  {
+    "id": "s140_three_lessons",
+    "visual_type": "scene_stats",
+    "master_plate": "m1_winter_courtyard",
+    "image_file": "frames/s138_modern_contrast.jpg",
+    "pad_after_sec": 0.22,
+    "stats_overlay": {
+      "top": "THE ANCIENT THERMAL PLAYBOOK",
+      "sub": "LOW-TECH SYSTEMS THAT BEAT -30°C",
+      "items": [
+        { "num": "STORE IT", "label": "CLAY THERMAL MASS" },
+        { "num": "SEAL IT", "label": "OILED PAPER & FELT" },
+        { "num": "BUDGET IT", "label": "CELLARS & STALKS" }
+      ]
+    },
+    "narration": "Heat beds instead of ceilings. Trap air with paper. Bury food below frost."
+  },
+  {
+    "id": "s141_zero_tech_genius",
+    "visual_type": "scene",
+    "master_plate": "m6_frozen_village_path",
+    "use_character": true,
+    "image_file": "frames/s141_zero_tech_genius.jpg",
+    "image_prompt": "Keep the exact northern village riverbank path from image 1 in warm glowing spring sunset light with fresh green grass along the thawed stream. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 walking peacefully along the sunlit riverbank path holding a walking staff.",
+    "pad_after_sec": 0.22,
+    "narration": "Without radiators, glass plants, or power grids, mud and physics kept civilizations alive."
+  },
+  {
+    "id": "s142_next_ep_tease",
+    "visual_type": "scene",
+    "master_plate": "m1_winter_courtyard",
+    "use_character": false,
+    "image_file": "frames/s142_next_ep_tease.jpg",
+    "image_prompt": "Keep the exact northern hills and warm twilight horizon from image 1, with the silhouette of a tall multi-story ancient Chinese timber pagoda rising gracefully in the far golden distance beneath soft clouds. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Next time: a 950-year-old wooden pagoda that rode out forty quakes using wooden joints."
+  },
+  {
+    "id": "s143_quiet_respect",
+    "visual_type": "scene",
+    "master_plate": "m1_winter_courtyard",
+    "use_character": true,
+    "image_file": "frames/s143_quiet_respect.jpg",
+    "image_prompt": "Keep the exact northern rural courtyard house from image 1 bathed in warm golden-amber dusk light as early evening lantern light glows softly behind the south paper windows. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing peacefully in the foreground yard looking back toward the cozy glowing courtyard home.",
+    "pad_after_sec": 0.22,
+    "narration": "Every October, long before snow fell, quiet rural engineering saved millions of lives."
+  },
+  {
+    "id": "s144_finale_end",
+    "visual_type": "end_scene",
+    "master_plate": "m6_frozen_village_path",
+    "use_character": true,
+    "image_file": "frames/s144_finale_end.jpg",
+    "image_prompt": "Keep the exact sweeping northern plain, thawed turquoise stream, and distant mud-brick village with gentle evening chimney smoke from image 1 bathed in radiant golden sunset light. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing calmly on the left foreground ridge gazing out across the golden valley.",
+    "pad_after_sec": 1.10,
+    "badge": {
+      "top": "1100 AD  •  NORTHERN CHINA",
+      "sub": "NO COAL  •  NO GLASS  •  PURE PHYSICS",
+      "accent": "#2E8B6E"
+    },
+    "end_footer": "BRONZE & JADE  •  ANCIENT SURVIVAL",
+    "music_cue": { "type": "bell", "midi": 50, "offset_sec": 0.05, "gain": 0.16 },
+    "narration": "Surviving minus thirty without modern power was never luck—it was earth-built thermodynamics."
+  }
+]
