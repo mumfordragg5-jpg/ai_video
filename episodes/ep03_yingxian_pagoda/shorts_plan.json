@@ -1,0 +1,67 @@
+{
+  "master_mp4": "final_ep03_yingxian_pagoda.mp4",
+  "shorts": [
+    {
+      "slug": "short01_zero_nails_dougong",
+      "title": "Why Ancient China Built a 20-Story Tower With Zero Iron Nails",
+      "kicker": "ANCIENT ENGINEERING · 1056 AD",
+      "title_line1": "A 20-STORY WOODEN TOWER",
+      "title_line2": "WITH ZERO IRON NAILS",
+      "cta_text": "FULL 15-MIN BREAKDOWN ON BRONZE & JADE",
+      "ep_tag": "YINGXIAN PAGODA · DOUGONG DAMPERS",
+      "stage_y": 560,
+      "stage_h": 608,
+      "shot_ids": [
+        "s046_act2_bridge",
+        "s047_dougong_intro",
+        "s048_sunmao_carving",
+        "s054_seismic_magic",
+        "s056_friction_heat",
+        "s067_seismic_anim",
+        "s068_seismic_anim_cont",
+        "s069_dougong_stats"
+      ]
+    },
+    {
+      "slug": "short02_200_artillery_shells",
+      "title": "200 Artillery Shells Hit This 970-Year-Old Wooden Tower — It Stood",
+      "kicker": "1926 WARLORD BATTLE · SHANXI",
+      "title_line1": "200 CANNON SHELLS HIT IT",
+      "title_line2": "THE 1056 AD TOWER STOOD",
+      "cta_text": "FULL 15-MIN BREAKDOWN ON BRONZE & JADE",
+      "ep_tag": "YINGXIAN PAGODA · TUBE-IN-TUBE CORE",
+      "stage_y": 560,
+      "stage_h": 608,
+      "shot_ids": [
+        "s082_1926_warlord_era",
+        "s083_1926_lookout",
+        "s084_200_artillery_shells",
+        "s085_severed_columns",
+        "s086_redundancy_saves",
+        "s087_load_redistribution",
+        "s088_stress_test_stats"
+      ]
+    },
+    {
+      "slug": "short03_1935_renovation_mistake",
+      "title": "40 Earthquakes Couldn't Break It — One 1935 Renovation Nearly Did",
+      "kicker": "1935 ENGINEERING TRAGEDY",
+      "title_line1": "40 QUAKES COULDN'T BREAK IT",
+      "title_line2": "ONE FIX NEARLY BROKE IT",
+      "cta_text": "FULL 15-MIN BREAKDOWN ON BRONZE & JADE",
+      "ep_tag": "YINGXIAN PAGODA · THE 1935 LEAN",
+      "stage_y": 560,
+      "stage_h": 608,
+      "shot_ids": [
+        "s093_local_plan_1935",
+        "s095_1935_demolition",
+        "s096_why_they_did_it",
+        "s098_cardboard_box_analogy",
+        "s099_shear_walls_explained",
+        "s100_torsion_begins",
+        "s103_fifty_cm_lean",
+        "s105_1935_stats"
+      ]
+    }
+  ]
+}

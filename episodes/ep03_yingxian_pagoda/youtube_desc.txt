@@ -1,0 +1,34 @@
+In 1305 AD, a violent earthquake shook northern China for seven consecutive days, collapsing brick houses and stone temples across the Shanxi valley. Yet one 67.31-meter (221-foot) building made almost entirely of stacked North China larch logs groaned, flexed like bamboo, and refused to fall.
+
+Completed in 1056 AD during the Liao Dynasty, the Sakyamuni Pagoda of Fogong Temple—known worldwide as the Yingxian Wooden Pagoda—is the tallest and oldest surviving pure-timber multi-story pagoda on Earth. Its original load-bearing timber skeleton used zero iron nails, bolts, or concrete—and over 970 years it withstood more than 40 recorded earthquakes and over 200 warlord artillery shells in 1926.
+
+Yet the one crisis that nearly broke this 970-year-old skyscraper wasn't an earthquake or a cannon—it was a well-meaning 1935 renovation that accidentally stripped out its structural shear walls.
+
+In this episode of Bronze & Jade, we break down the ancient structural physics inside Yingxian Wooden Pagoda:
+• Why 5 visible exterior stories conceal 4 hidden structural mezzanine floors (9 internal levels) packed with diagonal X-braces—an 11th-century octagonal tube-in-tube skyscraper
+• How 54 distinct types (~480+ sets) of nail-free interlocking dougong brackets act as semi-rigid sliding friction shock absorbers during major quakes
+• The one intentional metal exception: a 10-meter iron finial spire (tacha) and 8 iron ridge chains that helped shield the wooden roof from lightning for nearly a millennium
+• The 1926 warlord bombardment (200+ artillery shells, two severed columns) and why octagonal load redistribution prevented pancake collapse
+• The 1935 "modernization" tragedy: removing ancient clay-brick shear walls to install breezy lattice doors—triggering >50 cm of second-floor column tilt and today's urgent conservation dilemma
+
+⏱️ CHAPTERS:
+00:00 - The 1305 Earthquake & The 67.3m Wooden Tower (1056 AD)
+02:13 - Act I: The Hidden Skeleton — 5 Visible Stories, 4 Secret X-Brace Floors
+04:48 - Act II: Dougong — 54 Types of Zero-Nail Seismic Shock Absorbers
+07:03 - Animated Cutaway: Seismic Shockwave & Dougong Friction Damping
+07:27 - Act III: Lightning Chains, 40 Quakes & 200 Artillery Shells (1926)
+09:59 - Act IV: The 1935 Renovation Mistake & 50 cm Second-Floor Tilt
+12:29 - Act V: Timeless Physics & Counting Down to 2056
+
+📚 HISTORICAL & STRUCTURAL ENGINEERING SOURCES:
+• Fogong Temple Sakyamuni Pagoda (1056 AD, Liao Dynasty) heritage & UNESCO Tentative List architectural records
+• Liang Sicheng (1933), Society for Research in Chinese Architecture field survey & Li Jie (1103), Yingzao Fashi
+• Contemporary structural engineering & ANSYS finite-element studies on Yingxian Wooden Pagoda's octagonal tube-in-tube frame, dougong friction damping, 1935 mud-wall removal, and second-story torsional lean
+
+💬 QUESTION FOR YOU:
+If you led the conservation engineering team trying to keep Yingxian Wooden Pagoda standing past its 1,000th birthday in 2056, would you stabilize it gently in place—or risk dismantling its 970-year-old mortise-and-tenon joints? Tell us in the comments!
+
+🔔 Subscribe to Bronze & Jade (@BronzeAndJade) for animated ancient engineering & survival documentaries!
+Next episode teaser: What real scientific scans found inside China's sealed 2,200-year-old First Emperor tomb.
+
+#AncientEngineering #YingxianPagoda #WoodenSkyscraper #Dougong #SeismicEngineering #AncientChina #ArchitectureHistory #BronzeAndJade #LiaoDynasty #HistoryDocumentary

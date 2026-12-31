@@ -9,8 +9,8 @@
 | 期数 | 状态 | 内容线 | 英文高 CTR 标题 | 封面大字钩子 | 专属 2D/3D 动效壁垒 | 战略目标 |
 |:---:|:---:|---|---|---|---|---|
 | **EP01** | ✅ v2.0 已完工 | 古代工程 | *The 2,280-Year-Old Machine That Still Feeds 10 Million People — Without a Dam* | **`256 BC`**<br>`ZERO DAMS` | 30fps 鱼嘴弯道环流动画 + Three.js 3D 飞沙堰泄洪 | 频道首发代表作（16:13，原生 1080p，`-14.1 LUFS`，3 条 Shorts） |
-| **EP02** | 🚀 制作中 | **古代生存 + 热工** | *How People Survived -30°C Winters in Ancient China (No Coal, No Glass)* | **`-30°C`**<br>`NO COAL` | **30fps 火炕（Kang）烟道热对流与蓄热动画** + 油纸窗气室/CO 中毒对比图 | **新青铜玉笠主角首秀**；A/B 测试“极端生存线”破圈 CTR（对标 286 万播放模型） |
-| **EP03** | 📋 规划中 | 古代工程（抗震） | *The 950-Year-Old Wooden Skyscraper That Survived 40+ Earthquakes — With Zero Nails* | **`1056 AD`**<br>`ZERO NAILS` | **Three.js 3D 斗拱（Dougong）地震晃动耗能剖面** + 榫卯拆解动画 | 承接 EP01“以柔克刚抗震”受众，做强站内连播（应县木塔） |
+| **EP02** | ✅ v2.0 已完工 | **古代生存 + 热工** | *How People Survived -30°C Winters in Ancient China (No Coal, No Glass)* | **`-30°C`**<br>`NO COAL` | **30fps 火炕（Kang）烟道热对流与蓄热动画** + 油纸窗气室/CO 中毒对比图 | **新青铜玉笠主角首秀**（14:40，原生 1080p，Plan A 纯净人声 `-14.0 LUFS`，3 条 Shorts） |
+| **EP03** | ✅ v2.0 已完工 | 古代工程（抗震） | *The 970-Year-Old Wooden Skyscraper That Survived 40 Earthquakes* | **`1056 AD`**<br>`ZERO NAILS` | **原生 1080p 30fps 斗拱（Dougong）+ 套筒暗层抗震晃动耗能剖面动画** | 承接 EP01“以柔克刚抗震”受众（15:04，原生 1080p，Plan A 纯净人声 `-14.0 LUFS`，3 条 Shorts） |
 | **EP04** | 📋 规划中 | 考古悬念 + 工程 | *What's Actually Inside the Sealed Tomb of China's First Emperor?* | **`210 BC`**<br>`STILL SEALED` | 地宫分层剖面 + 排水暗渠与实测汞含量分布动态图 | 竞品验证的超级流量词（1,520 订阅小号单月 40 万播放），用真实物探数据降维打击 |
 | **EP05** | 📋 规划中 | 古代生存（军档） | *How a Han Dynasty Soldier Survived 365 Days on the Great Wall* | **`100 BC`**<br>`365 DAYS` | 烽燧“昼烟夜火”传信编码动态图 + 居延汉简口粮/军饷实录 | 一手出土简牍加持，沉浸式边塞生存故事 |
 | **EP06** | 📋 规划中 | 古代工程（水力） | *How Ancient China Moved 400,000 Tons of Grain Uphill — Without Engines* | **`984 AD`**<br>`UPHILL SHIPS` | 30fps 宋代复式船闸（Pound Lock）水位阶梯升降动画 | 乔维岳大运河复式船闸，与都江堰构成古代水利工程双璧 |

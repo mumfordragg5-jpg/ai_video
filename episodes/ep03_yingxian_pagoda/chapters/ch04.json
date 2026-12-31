@@ -1,0 +1,263 @@
+[
+  {
+    "id": "s071_fire_killer",
+    "visual_type": "scene",
+    "master_plate": "m6_shanxi_seismic_valley",
+    "use_character": false,
+    "image_file": "frames/s071_fire_killer.jpg",
+    "image_prompt": "Keep the exact northern Chinese valley ink-illustration style of image 1 under a brooding red-orange stormy night sky, showing the distant silhouette of an ancient rival wooden tower engulfed in tall orange lightning flames across the plain. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "badge": { "top": "ACT III  •  LIGHTNING, QUAKES & CANNONS", "sub": "970 YEARS OF REAL-WORLD STRESS TESTS", "accent": "#C94A2A" },
+    "music_cue": { "type": "bell", "midi": 50, "offset_sec": 0.05, "gain": 0.18 },
+    "narration": "Across Chinese history, dozens of taller wooden pagodas existed—almost all burned from lightning."
+  },
+  {
+    "id": "s072_yongning_lesson",
+    "visual_type": "scene",
+    "master_plate": "m6_shanxi_seismic_valley",
+    "use_character": false,
+    "image_file": "frames/s072_yongning_lesson.jpg",
+    "image_prompt": "Keep the exact wide valley landscape of image 1 at pale misty morning after a storm, showing only a lonely flat square earthen ruin mound where an ancient burned pagoda once stood beneath drifting grey smoke wisps. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Luoyang's famed Yongning Pagoda soared even higher in 516 AD—until lightning erased it completely.",
+    "tts_text": "Lwo-yahng's famed Yong-ning Pagoda soared even higher in 516 AD—until lightning erased it completely."
+  },
+  {
+    "id": "s073_iron_spire_reveal",
+    "visual_type": "scene",
+    "master_plate": "m5_upper_balcony_horizon",
+    "use_character": false,
+    "image_file": "frames/s073_iron_spire_reveal.jpg",
+    "image_prompt": "Keep the exact high-altitude pagoda roof style of image 1 angled upward against dramatic sunlit clouds, showcasing the monumental ten-meter dark cast-iron finial spire rising sharply from the octagonal tiled summit with eight heavy iron link chains stretching tautly down to every roof corner. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Now look at Yingxian's summit. Here is the one intentional exception to zero iron.",
+    "tts_text": "Now look at Ying-shyen's summit. Here is the one intentional exception to zero iron."
+  },
+  {
+    "id": "s074_tacha_chains",
+    "visual_type": "scene",
+    "master_plate": "m5_upper_balcony_horizon",
+    "use_character": true,
+    "image_file": "frames/s074_tacha_chains.jpg",
+    "image_prompt": "Keep the exact top wooden gallery walkway and sweeping upper tiled roof corner from image 1 in crisp breezy daylight, showing one heavy rusted antique iron anchor chain fastened securely to an iron ring bolted on the upturned roof ridge corner. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing beside the balcony railing inspecting the heavy iron ridge chain.",
+    "pad_after_sec": 0.22,
+    "narration": "Crowning the roof stands a ten-meter iron spire—tacha—tethered by eight heavy iron chains.",
+    "tts_text": "Crowning the roof stands a ten-meter iron spire—tah-chah—tethered by eight heavy iron chains."
+  },
+  {
+    "id": "s075_lightning_cage",
+    "visual_type": "scene",
+    "master_plate": "m1_pagoda_courtyard",
+    "use_character": false,
+    "image_file": "frames/s075_lightning_cage.jpg",
+    "image_prompt": "Keep the exact monumental wooden pagoda from image 1 at midnight during a dramatic thunderstorm, showing a dazzling bright white-blue lightning bolt striking the tall dark iron spire at the very tip while glowing blue electrical arcs harmlessly trace down the eight outer iron chains along the dark tiled roof ridges. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Centuries before Franklin, that iron spire and chain web shielded the roof."
+  },
+  {
+    "id": "s076_chains_wind_tie",
+    "visual_type": "scene",
+    "master_plate": "m5_upper_balcony_horizon",
+    "use_character": false,
+    "image_file": "frames/s076_chains_wind_tie.jpg",
+    "image_prompt": "Keep the exact high-altitude pagoda roof apex from image 1 during roaring windy autumn clouds, clearly showing the heavy taut iron chains acting like symmetrical tent guy-wires anchoring the tall central spire solidly to all eight octagonal roof ridges. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Those eight iron chains also acted like guy-wires—stabilizing the upper roof in howling gales."
+  },
+  {
+    "id": "s077_fire_barrier_yard",
+    "visual_type": "scene",
+    "master_plate": "m1_pagoda_courtyard",
+    "use_character": false,
+    "image_file": "frames/s077_fire_barrier_yard.jpg",
+    "image_prompt": "Keep the exact wide open stone-paved temple courtyard around the wooden pagoda from image 1 in clear daylight, highlighting the broad empty firebreak plaza keeping nearby wooden dwellings safely distant from the thick mud-brick ground-floor walls. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Wide stone yards and ground-floor mud walls shielded it from town fires."
+  },
+  {
+    "id": "s078_1305_quake_scene",
+    "visual_type": "scene",
+    "master_plate": "m6_shanxi_seismic_valley",
+    "use_character": false,
+    "image_file": "frames/s078_1305_quake_scene.jpg",
+    "image_prompt": "Keep the exact northern Shanxi valley and town around the tall wooden pagoda from image 1 under dramatic dusty ochre earthquake haze, showing billowing clouds of grey dust rising from cracked brick roofs across the town while the pagoda stands tall above the smoke. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Then came the brutal tests. In 1305, Yuan chronicles recorded seven days of tremors.",
+    "tts_text": "Then came the brutal tests. In 1305, Yoo-ahn chronicles recorded seven days of tremors."
+  },
+  {
+    "id": "s079_1305_survived",
+    "visual_type": "scene",
+    "master_plate": "m1_pagoda_courtyard",
+    "use_character": true,
+    "image_file": "frames/s079_1305_survived.jpg",
+    "image_prompt": "Keep the exact stone temple courtyard and towering wooden pagoda from image 1 in quiet pale post-earthquake morning light with a few fallen roof tiles scattered on the stone flags while every wooden story stands intact above. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 walking calmly across the courtyard picking up a chipped clay tile and gazing upward in relief.",
+    "pad_after_sec": 0.22,
+    "narration": "Thousands of surrounding houses crumbled across Yingzhou. The wooden pagoda stood unbowed.",
+    "tts_text": "Thousands of surrounding houses crumbled across Ying-joh. The wooden pagoda stood unbowed."
+  },
+  {
+    "id": "s080_1626_1683_quakes",
+    "visual_type": "scene",
+    "master_plate": "m4_mezzanine_truss",
+    "use_character": false,
+    "image_file": "frames/s080_1626_1683_quakes.jpg",
+    "image_prompt": "Keep the exact dim secret mezzanine timber X-brace interior from image 1 in moody high-contrast light, showing fine ancient dust shaking gently down through bright light beams as the interlocking wooden brackets and diagonal struts hold rock-steady under lateral strain. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "In 1626 and 1683, twin magnitude seven earthquakes rattled Shanxi—its hidden X-braces absorbed both.",
+    "tts_text": "In 1626 and 1683, twin magnitude seven earthquakes rattled Shahn-shee—its hidden X-braces absorbed both."
+  },
+  {
+    "id": "s081_wind_bell_sound",
+    "visual_type": "scene",
+    "master_plate": "m5_upper_balcony_horizon",
+    "use_character": false,
+    "image_file": "frames/s081_wind_bell_sound.jpg",
+    "image_prompt": "Keep the exact curved upturned tiled pagoda eave corner overlooking the misty Shanxi plain from image 1, focused tightly on a weathered antique cast-iron wind bell suspended beneath the wooden eave corner swaying gently in the high wind. Empty close-up with no characters.",
+    "pad_after_sec": 0.22,
+    "music_cue": { "type": "bell", "midi": 62, "offset_sec": 0.05, "gain": 0.16 },
+    "narration": "Locals said iron wind bells rang wildly whenever tremors rolled past."
+  },
+  {
+    "id": "s082_1926_warlord_era",
+    "visual_type": "scene",
+    "master_plate": "m6_shanxi_seismic_valley",
+    "use_character": false,
+    "image_file": "frames/s082_1926_warlord_era.jpg",
+    "image_prompt": "Keep the exact northern Shanxi basin and distant tall wooden pagoda silhouette from image 1 transformed into a tense grey 1926 battlefield dusk, with distant flashes of artillery fire and thin columns of grey gunsmoke rising across the outer plains. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Centuries later, the tower faced a weapon Liao builders never imagined.",
+    "tts_text": "Centuries later, the tower faced a weapon Lyow builders never imagined."
+  },
+  {
+    "id": "s083_1926_lookout",
+    "visual_type": "scene",
+    "master_plate": "m5_upper_balcony_horizon",
+    "use_character": false,
+    "image_file": "frames/s083_1926_lookout.jpg",
+    "image_prompt": "Keep the exact high pagoda gallery walkway overlooking the wide northern Shanxi valley from image 1 under brooding stormy 1926 grey skies, showing sandbags stacked defensively beside the carved wooden railing overlooking the distant smoky roads below. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "During China's 1926 warlord civil war, rival armies battled right outside Yingxian's walls.",
+    "tts_text": "During China's 1926 warlord civil war, rival armies battled right outside Ying-shyen's walls."
+  },
+  {
+    "id": "s084_200_artillery_shells",
+    "visual_type": "scene",
+    "master_plate": "m1_pagoda_courtyard",
+    "use_character": false,
+    "image_file": "frames/s084_200_artillery_shells.jpg",
+    "image_prompt": "Keep the exact monumental wooden pagoda from image 1 in dramatic smoky overcast daylight, showing multiple bright orange-grey artillery shell burst puffs exploding against the second and third floor wooden eaves sending wooden splinters flying while the tall tower stays upright. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Spotting scouts upstairs, enemy gunners hammered it with two hundred artillery shells."
+  },
+  {
+    "id": "s085_severed_columns",
+    "visual_type": "scene",
+    "master_plate": "m2_interior_buddha_hall",
+    "use_character": true,
+    "image_file": "frames/s085_severed_columns.jpg",
+    "image_prompt": "Keep the exact octagonal timber interior from image 1 in dusty smoky shafts of daylight, showing one outer red timber column blasted jaggedly half-through with splintered raw wood fibers and wooden debris on the floor while the neighboring pillars stand solid. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing beside the shattered pillar examining the jagged blast scar in disbelief.",
+    "pad_after_sec": 0.22,
+    "narration": "Shrapnel shredded wooden lattice panels and even severed two thick load-bearing larch columns."
+  },
+  {
+    "id": "s086_redundancy_saves",
+    "visual_type": "scene",
+    "master_plate": "m4_mezzanine_truss",
+    "use_character": false,
+    "image_file": "frames/s086_redundancy_saves.jpg",
+    "image_prompt": "Keep the exact hidden mezzanine timber X-brace and heavy octagonal ring beam framework from image 1 in dramatic warm shafts of light, highlighting how the tight interconnected octagonal beams bridge weight smoothly across adjacent intact vertical pillars around a damaged zone. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "In an ordinary tower, losing two main columns triggers instant pancake collapse."
+  },
+  {
+    "id": "s087_load_redistribution",
+    "visual_type": "scene",
+    "master_plate": "m7_pagoda_seismic_cutaway",
+    "use_character": false,
+    "image_file": "frames/s087_load_redistribution.jpg",
+    "image_prompt": "Keep the exact vertical architectural cross-section of the wooden pagoda from image 1 on warm parchment, subtly showing warm golden structural force paths bypassing a dark damaged notch on one outer column and flowing safely down through the intact inner core columns and mezzanine trusses. Empty diagram with no characters and NO text.",
+    "pad_after_sec": 0.22,
+    "narration": "Here, the octagonal ring beams and inner core columns rerouted overhead weight automatically."
+  },
+  {
+    "id": "s088_stress_test_stats",
+    "visual_type": "scene_stats",
+    "master_plate": "m1_pagoda_courtyard",
+    "image_file": "frames/s084_200_artillery_shells.jpg",
+    "pad_after_sec": 0.22,
+    "stats_overlay": {
+      "top": "970-YEAR SURVIVAL RECORD",
+      "sub": "DOCUMENTED DISASTERS WITHSTOOD",
+      "items": [
+        { "num": "40+", "label": "RECORDED EARTHQUAKES" },
+        { "num": "200+", "label": "1926 ARTILLERY SHELLS" },
+        { "num": "10 M", "label": "IRON LIGHTNING SPIRE" }
+      ]
+    },
+    "narration": "Lightning, magnitude seven quakes, and two hundred cannon shells all failed."
+  },
+  {
+    "id": "s089_1933_liang_arrives",
+    "visual_type": "scene",
+    "master_plate": "m1_pagoda_courtyard",
+    "use_character": true,
+    "image_file": "frames/s089_1933_liang_arrives.jpg",
+    "image_prompt": "Keep the exact monumental wooden pagoda and stone courtyard from image 1 in crisp clear 1933 autumn sunlight. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing in the center yard holding an open sketchbook and brass measuring tape while looking up in delighted fascination at the soaring timber eaves.",
+    "pad_after_sec": 0.22,
+    "music_cue": { "type": "harp", "offset_sec": 0.05, "gain": 0.16 },
+    "narration": "In 1933, pioneering architectural historian Liang Sicheng finally reached this forgotten Shanxi town.",
+    "tts_text": "In 1933, pioneering architectural historian Lyahng Suh-chung finally reached this forgotten Shahn-shee town."
+  },
+  {
+    "id": "s090_liang_climbing",
+    "visual_type": "scene",
+    "master_plate": "m5_upper_balcony_horizon",
+    "use_character": true,
+    "image_file": "frames/s090_liang_climbing.jpg",
+    "image_prompt": "Keep the exact high-altitude wooden pagoda balcony on the left, dark overhanging curved tiled eaves with intricate wooden brackets above, and vast sunlit Shanxi plains on the right from image 1 in crisp bright 1933 autumn sunlight. Place STRICTLY ONE solitary stickman character (ONLY ONE single figure, NO second person anywhere, NO oversized giant ruler) wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing inside the left wooden balcony holding a small open sketchbook and pencil looking up closely at the carved wooden brackets under the eave.",
+    "pad_after_sec": 0.22,
+    "narration": "He climbed all the way to the iron spire—sketching every hidden floor and bracket."
+  },
+  {
+    "id": "s091_liang_warning",
+    "visual_type": "scene",
+    "master_plate": "m2_interior_buddha_hall",
+    "use_character": true,
+    "image_file": "frames/s091_liang_warning.jpg",
+    "image_prompt": "Keep the exact soaring octagonal ground-floor wooden interior from image 1 in quiet morning light, highlighting the thick ancient plastered mud-brick walls resting intact between the sturdy red pillars. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 writing carefully in a field journal beside the intact perimeter mud wall.",
+    "pad_after_sec": 0.22,
+    "narration": "When Liang left in 1933, its core still stood remarkably straight.",
+    "tts_text": "When Lyahng left in 1933, its core still stood remarkably straight."
+  },
+  {
+    "id": "s092_shells_scarred_not_fatal",
+    "visual_type": "scene",
+    "master_plate": "m1_pagoda_courtyard",
+    "use_character": false,
+    "image_file": "frames/s092_shells_scarred_not_fatal.jpg",
+    "image_prompt": "Keep the exact octagonal wooden pagoda from image 1 in quiet golden 1934 overcast daylight, showing minor patched wooden boards from the 1926 bombardment while its vertical silhouette stands proud and nearly plumb against the pale sky. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Even after 1926 shelling, original mud-brick shear walls kept it braced."
+  },
+  {
+    "id": "s093_local_plan_1935",
+    "visual_type": "scene",
+    "master_plate": "m2_interior_buddha_hall",
+    "use_character": false,
+    "image_file": "frames/s093_local_plan_1935.jpg",
+    "image_prompt": "Keep the exact dim ancient octagonal timber interior from image 1, showing the thick dark dusty original mud-brick infill walls blocking outside sunlight between the columns while iron crowbars and wooden ladders lean ominously against the wall. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Two years later, local officials saw those gloomy clay walls as eyesores."
+  },
+  {
+    "id": "s094_act4_bridge",
+    "visual_type": "scene",
+    "master_plate": "m1_pagoda_courtyard",
+    "use_character": false,
+    "image_file": "frames/s094_act4_bridge.jpg",
+    "image_prompt": "Keep the exact monumental wooden pagoda from image 1 under ominous darkening grey clouds, highlighting the second story subtly wrapped in rustic wooden repair scaffolding as dark shadow gathers across the upper timber eaves. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "In 1935, they ordered a 'modernization' that triggered the worst crisis in nine centuries."
+  }
+]

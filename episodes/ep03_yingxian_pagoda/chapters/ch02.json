@@ -1,0 +1,256 @@
+[
+  {
+    "id": "s023_five_visible_nine_real",
+    "visual_type": "scene",
+    "master_plate": "m7_pagoda_seismic_cutaway",
+    "use_character": false,
+    "image_file": "frames/s023_five_visible_nine_real.jpg",
+    "image_prompt": "Keep the exact vertical architectural cross-section of the wooden pagoda from image 1 on warm pale parchment, subtly highlighting the four narrow dark hidden mezzanine structural stories wedged tightly between the five tall open Buddha halls in warm terracotta contrast. Empty diagram with no characters and NO text.",
+    "pad_after_sec": 0.22,
+    "badge": { "top": "ACT I  •  THE HIDDEN SKELETON", "sub": "TUBE-IN-TUBE & FOUR SECRET FLOORS", "accent": "#2E7D6B" },
+    "music_cue": { "type": "bell", "midi": 53, "offset_sec": 0.05, "gain": 0.18 },
+    "narration": "Inside those five visible stories hide four secret structural floors—making nine levels total."
+  },
+  {
+    "id": "s024_enter_dark_floor",
+    "visual_type": "scene",
+    "master_plate": "m4_mezzanine_truss",
+    "use_character": true,
+    "image_file": "frames/s024_enter_dark_floor.jpg",
+    "image_prompt": "Keep the exact dim secret mezzanine floor packed with heavy diagonal timber X-braces, thick octagonal ring beams, and dusty sunbeams from image 1. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 climbing up into the dimly lit wooden truss floor holding a glowing handheld oil lantern.",
+    "pad_after_sec": 0.22,
+    "narration": "Visitors climbing the steep stairs never even notice these dark, windowless intermediate chambers."
+  },
+  {
+    "id": "s025_x_braces_reveal",
+    "visual_type": "scene",
+    "master_plate": "m4_mezzanine_truss",
+    "use_character": false,
+    "image_file": "frames/s025_x_braces_reveal.jpg",
+    "image_prompt": "Keep the exact hidden wooden mezzanine interior from image 1 in warm clear light, emphasizing massive intersecting diagonal timber X-braces and heavy interlocking ring beams clamping vertical columns together in tight geometric triangles. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Each hidden floor is jammed wall-to-wall with massive diagonal X-braces and thick ring beams."
+  },
+  {
+    "id": "s026_belt_truss_physics",
+    "visual_type": "scene",
+    "master_plate": "m4_mezzanine_truss",
+    "use_character": true,
+    "image_file": "frames/s026_belt_truss_physics.jpg",
+    "image_prompt": "Keep the exact hidden diagonal X-brace timber mezzanine from image 1 in warm sunlit dust shafts. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing beside a giant angled diagonal timber strut pressing both palms against it to test its rock-solid rigidity.",
+    "pad_after_sec": 0.22,
+    "narration": "Modern skyscrapers call these belt trusses—stiffening rings that stop tall columns from buckling."
+  },
+  {
+    "id": "s027_rigid_vs_open",
+    "visual_type": "scene",
+    "master_plate": "m7_pagoda_seismic_cutaway",
+    "use_character": false,
+    "image_file": "frames/s027_rigid_vs_open.jpg",
+    "image_prompt": "Keep the exact vertical cross-section of the wooden pagoda from image 1 on warm parchment, contrasting the tall open airy Buddha hall floors (soft warm cream light) stacked cleanly atop the tight rigid criss-crossed mezzanine truss bands (rich muted bronze-ochre shading). Empty diagram with no characters and NO text.",
+    "pad_after_sec": 0.22,
+    "narration": "Open bright floors alternate with rigid truss rings—like stacked steel hoops tightening a barrel."
+  },
+  {
+    "id": "s028_octagon_geometry",
+    "visual_type": "scene",
+    "master_plate": "m1_pagoda_courtyard",
+    "use_character": false,
+    "image_file": "frames/s028_octagon_geometry.jpg",
+    "image_prompt": "Keep the exact monumental wooden pagoda from image 1 seen from a slightly elevated clear sunlit angle highlighting its balanced eight-sided octagonal geometry and eight symmetrical sweeping roof corners catching crisp afternoon wind cleanly. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Its footprint is an octagon, not a square—cutting fierce northern wind drag dramatically."
+  },
+  {
+    "id": "s029_why_octagon_quakes",
+    "visual_type": "scene",
+    "master_plate": "m5_upper_balcony_horizon",
+    "use_character": false,
+    "image_file": "frames/s029_why_octagon_quakes.jpg",
+    "image_prompt": "Keep the exact upper wooden pagoda eaves and distant Shanxi horizon from image 1 under brisk windy skies with pale wind streaks gliding smoothly around the angled octagonal roof eaves without snagging. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Better still, eight symmetrical sides resist earthquake waves equally from every compass direction."
+  },
+  {
+    "id": "s030_tube_in_tube",
+    "visual_type": "scene",
+    "master_plate": "m2_interior_buddha_hall",
+    "use_character": true,
+    "image_file": "frames/s030_tube_in_tube.jpg",
+    "image_prompt": "Keep the exact soaring octagonal ground-floor wooden hall, concentric outer and inner rings of giant red timber columns, and distant seated gilded Buddha from image 1 in warm clear light. Place STRICTLY ONE solitary stickman character (ONLY ONE single figure, NO second character anywhere in the hall) wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing alone in the right foreground corridor pointing with one arm toward the massive inner core timber pillars.",
+    "pad_after_sec": 0.22,
+    "narration": "Look closer at the columns: twenty-four outer pillars wrap eight giant inner core columns."
+  },
+  {
+    "id": "s031_thirty_two_columns",
+    "visual_type": "scene",
+    "master_plate": "m2_interior_buddha_hall",
+    "use_character": false,
+    "image_file": "frames/s031_thirty_two_columns.jpg",
+    "image_prompt": "Keep the exact octagonal timber hall from image 1, emphasizing the massive radial tie-beams bridging horizontally between the outer perimeter columns and the inner core columns overhead like spokes on a giant wooden wheel. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Radial timber beams lock both rings together into a classic tube-in-tube structural core."
+  },
+  {
+    "id": "s032_world_trade_parallel",
+    "visual_type": "scene",
+    "master_plate": "m7_pagoda_seismic_cutaway",
+    "use_character": false,
+    "image_file": "frames/s032_world_trade_parallel.jpg",
+    "image_prompt": "Keep the exact vertical architectural cross-section of the wooden pagoda from image 1 on pale parchment, emphasizing the continuous concentric outer sleeve of columns and strong central vertical core columns rising straight up through all nine levels. Empty diagram with no characters and NO text.",
+    "pad_after_sec": 0.22,
+    "narration": "Modern steel skyscrapers reinvented tube-in-tube frames nine centuries after Liao carpenters.",
+    "tts_text": "Modern steel skyscrapers reinvented tube-in-tube frames nine centuries after Lyow carpenters."
+  },
+  {
+    "id": "s033_stats_tube",
+    "visual_type": "scene_stats",
+    "master_plate": "m7_pagoda_seismic_cutaway",
+    "image_file": "frames/s032_world_trade_parallel.jpg",
+    "pad_after_sec": 0.22,
+    "stats_overlay": {
+      "top": "OCTAGONAL TUBE-IN-TUBE CORE",
+      "sub": "1056 AD STRUCTURAL SKELETON",
+      "items": [
+        { "num": "5 + 4", "label": "VISIBLE + HIDDEN FLOORS" },
+        { "num": "24 + 8", "label": "OUTER + INNER COLUMNS" },
+        { "num": "30.3 M", "label": "OCTAGONAL BASE WIDTH" }
+      ]
+    },
+    "narration": "Five public halls, four hidden truss belts, and thirty-two columns working as one."
+  },
+  {
+    "id": "s034_tapered_pyramid",
+    "visual_type": "scene",
+    "master_plate": "m1_pagoda_courtyard",
+    "use_character": false,
+    "image_file": "frames/s034_tapered_pyramid.jpg",
+    "image_prompt": "Keep the exact towering wooden pagoda from image 1 in crisp clear noon light, emphasizing how each ascending octagonal story narrows gracefully inward from its broad 30-meter base up toward the delicate tapered top roof and iron spire. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Each floor steps slightly narrower upward—lowering the center of gravity like a mountain."
+  },
+  {
+    "id": "s035_inward_lean_columns",
+    "visual_type": "scene",
+    "master_plate": "m2_interior_buddha_hall",
+    "use_character": true,
+    "image_file": "frames/s035_inward_lean_columns.jpg",
+    "image_prompt": "Keep the exact octagonal timber hall from image 1 in clear natural side light, highlighting the subtle intentional inward slant of the massive outer perimeter wooden pillars leaning gently toward the center core. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 holding a simple hanging string plumb line beside an outer wooden pillar to check its subtle inward lean.",
+    "pad_after_sec": 0.22,
+    "narration": "Outer columns even lean gently inward—a trick called entasis that channels gravity centrally."
+  },
+  {
+    "id": "s036_stone_platform",
+    "visual_type": "scene",
+    "master_plate": "m1_pagoda_courtyard",
+    "use_character": true,
+    "image_file": "frames/s036_stone_platform.jpg",
+    "image_prompt": "Keep the exact wooden pagoda courtyard from image 1 focused lower on the massive two-tiered heavy carved grey stone masonry foundation platform supporting the thick wooden pillars safely high above ground moisture. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 crouching beside the tall carved stone foundation inspecting the solid fitted stone blocks.",
+    "pad_after_sec": 0.22,
+    "narration": "Beneath the timber sits a four-meter double stone platform—keeping wood dry above groundwater."
+  },
+  {
+    "id": "s037_floating_column_bases",
+    "visual_type": "scene",
+    "master_plate": "m2_interior_buddha_hall",
+    "use_character": false,
+    "image_file": "frames/s037_floating_column_bases.jpg",
+    "image_prompt": "Keep the exact warm hand-drawn style of image 1, zoomed cleanly onto the bottom of a massive red-lacquered wooden pillar resting freely on top of a flat smooth carved stone pedestal drum with zero metal bolts or concrete anchoring it down. Empty close-up with no characters and NO text.",
+    "pad_after_sec": 0.22,
+    "narration": "Stranger still: those giant columns are not bolted to stone. They simply rest free."
+  },
+  {
+    "id": "s038_base_isolation",
+    "visual_type": "scene",
+    "master_plate": "m2_interior_buddha_hall",
+    "use_character": false,
+    "image_file": "frames/s038_base_isolation.jpg",
+    "image_prompt": "Keep the exact close-up view of the red wooden pillar resting on a smooth stone plinth from image 1, showing faint subtle dust vibration along the smooth stone seam as the wooden column shifts a hair horizontally without cracking. Empty close-up with no characters and NO text.",
+    "pad_after_sec": 0.22,
+    "narration": "When earthquakes jerk the ground sideways, friction lets columns slip slightly instead of snapping."
+  },
+  {
+    "id": "s039_ground_mud_walls",
+    "visual_type": "scene",
+    "master_plate": "m2_interior_buddha_hall",
+    "use_character": true,
+    "image_file": "frames/s039_ground_mud_walls.jpg",
+    "image_prompt": "Keep the exact ground-floor octagonal interior from image 1 in clear natural light, highlighting the thick sturdy plastered earthen-and-brick infill walls packed solidly between the perimeter wooden pillars. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing beside the thick earthen infill wall knocking his knuckle gently against its dense surface.",
+    "pad_after_sec": 0.22,
+    "narration": "And between outer columns, Liao builders packed thick clay-and-brick infill walls for shear stiffness.",
+    "tts_text": "And between outer columns, Lyow builders packed thick clay-and-brick infill walls for shear stiffness."
+  },
+  {
+    "id": "s040_remember_those_walls",
+    "visual_type": "scene",
+    "master_plate": "m2_interior_buddha_hall",
+    "use_character": false,
+    "image_file": "frames/s040_remember_those_walls.jpg",
+    "image_prompt": "Keep the exact ground-floor octagonal timber hall from image 1 in dramatic slanting afternoon sunlight casting bold shadows across the thick plastered mud-brick perimeter walls sandwiched neatly between the red timber pillars. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Remember those clay walls. Removing them centuries later nearly proved fatal."
+  },
+  {
+    "id": "s041_stacked_boxes",
+    "visual_type": "scene",
+    "master_plate": "m4_mezzanine_truss",
+    "use_character": false,
+    "image_file": "frames/s041_stacked_boxes.jpg",
+    "image_prompt": "Keep the exact hidden mezzanine timber framework from image 1, clearly showing how the upper story's vertical columns rest solidly upon heavy overlapping horizontal ring beams rather than running as one single unbroken 67-meter tree trunk. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "No tree grows sixty-seven meters straight, so every story sits independently atop the last."
+  },
+  {
+    "id": "s042_replaceable_parts",
+    "visual_type": "scene",
+    "master_plate": "m3_dougong_workshop",
+    "use_character": true,
+    "image_file": "frames/s042_replaceable_parts.jpg",
+    "image_prompt": "Keep the exact ancient timber workshop from image 1 in bright morning light, showing neatly sorted standardized notched larch beams and square wooden blocks lined up along the wooden workbench. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 measuring a carved larch beam with a bamboo ruler.",
+    "pad_after_sec": 0.22,
+    "narration": "Short floor columns hauled easily from Shanxi hills and swapped if rotted.",
+    "tts_text": "Short floor columns hauled easily from Shahn-shee hills and swapped if rotted.",
+    "tts_text": "Each story's columns were short enough to haul from Shahn-shee forests and swap if rotted."
+  },
+  {
+    "id": "s043_joint_problem",
+    "visual_type": "scene",
+    "master_plate": "m4_mezzanine_truss",
+    "use_character": false,
+    "image_file": "frames/s043_joint_problem.jpg",
+    "image_prompt": "Keep the exact dim timber truss interior from image 1 in tense atmospheric lighting, focused upward where massive horizontal roof beams meet the tops of vertical columns under heavy downward load. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Yet stacking nine loose wooden boxes begs one question: what stops sliding?"
+  },
+  {
+    "id": "s044_nails_fail",
+    "visual_type": "scene",
+    "master_plate": "m3_dougong_workshop",
+    "use_character": false,
+    "image_file": "frames/s044_nails_fail.jpg",
+    "image_prompt": "Keep the warm ink-illustration aesthetic of image 1, focused tightly on a test piece of dry wood on the workbench where a rusty bent iron nail has split a jagged crack straight along the wood grain under stress. Empty close-up with no characters and NO text.",
+    "pad_after_sec": 0.22,
+    "narration": "Iron nails rust, work loose as wood breathes, and split timber fibers during earthquakes."
+  },
+  {
+    "id": "s045_look_under_eaves",
+    "visual_type": "scene",
+    "master_plate": "m1_pagoda_courtyard",
+    "use_character": true,
+    "image_file": "frames/s045_look_under_eaves.jpg",
+    "image_prompt": "Keep the exact wooden pagoda courtyard from image 1, angled steeply upward looking right beneath the dramatic overhanging tiled eaves packed densely with rows of intricate blossoming layered wooden bracket clusters. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing below peering straight up under the bracket-filled eaves.",
+    "pad_after_sec": 0.22,
+    "narration": "Look right beneath every sweeping roof eave. You will spot clusters of wooden blossoms."
+  },
+  {
+    "id": "s046_act2_bridge",
+    "visual_type": "scene",
+    "master_plate": "m3_dougong_workshop",
+    "use_character": false,
+    "image_file": "frames/s046_act2_bridge.jpg",
+    "image_prompt": "Keep the exact timber workshop workbench from image 1 in crisp golden sunlight, showcasing one complete intricately assembled multi-tiered wooden dougong bracket cluster sitting proudly center-table surrounded by wood shavings and a wooden mallet. Empty scene with no characters and NO text.",
+    "pad_after_sec": 0.22,
+    "narration": "Those carved wooden puzzles—called dougong—were ancient China's greatest earthquake shock absorber.",
+    "tts_text": "Those carved wooden puzzles—called doh-gong—were ancient China's greatest earthquake shock absorber."
+  }
+]

@@ -1,0 +1,285 @@
+[
+  {
+    "id": "s120_chesterton_fence",
+    "visual_type": "scene",
+    "master_plate": "m2_interior_buddha_hall",
+    "use_character": true,
+    "image_file": "frames/s120_chesterton_fence.jpg",
+    "image_prompt": "Keep the exact octagonal timber hall and intact ground-floor clay infill walls from image 1 in serene golden afternoon light. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing thoughtfully in the center hall gesturing toward both the massive red timber pillars and the solid mud infill walls working together.",
+    "pad_after_sec": 0.22,
+    "badge": { "top": "ACT V  •  TIMELESS PHYSICS", "sub": "WHY FLEXIBILITY OUTLIVES BRUTE FORCE", "accent": "#2E8B6E" },
+    "music_cue": { "type": "bell", "midi": 53, "offset_sec": 0.05, "gain": 0.18 },
+    "narration": "Lesson one from 1935: never remove a wall before knowing its job."
+  },
+  {
+    "id": "s121_modern_base_isolation",
+    "visual_type": "scene",
+    "master_plate": "m7_pagoda_seismic_cutaway",
+    "use_character": false,
+    "image_file": "frames/s121_modern_base_isolation.jpg",
+    "image_prompt": "Keep the exact clean flat architectural cross-section of the wooden pagoda from image 1 on pale parchment, subtly illuminating three key modern engineering parallels inside the ancient tower: free-resting stone column bases at bottom, stacked friction bracket dampers at every eave, and hidden diagonal belt-truss mezzanines. Empty technical illustration with no characters and NO text.",
+    "pad_after_sec": 0.22,
+    "narration": "Modern seismic skyscrapers rely on three pillars: base isolation, friction dampers, and tube-in-tube cores."
+  },
+  {
+    "id": "s122_all_three_in_1056",
+    "visual_type": "scene",
+    "master_plate": "m3_dougong_workshop",
+    "use_character": false,
+    "image_file": "frames/s122_all_three_in_1056.jpg",
+    "image_prompt": "Keep the exact sunlit 1056 AD carpenter's workshop workbench from image 1, neatly displaying three master carpenter artifacts side by side: a carved pale larch mortise-and-tenon joint, a miniature tiered wooden dougong bracket cluster, and a bamboo compass square bathed in warm amber sunlight. Empty scene with no characters and NO text.",
+    "pad_after_sec": 0.22,
+    "narration": "Liao master carpenters combined all three using larch logs, chisels, and zero steel beams.",
+    "tts_text": "Lyow master carpenters combined all three using larch logs, chisels, and zero steel beams."
+  },
+  {
+    "id": "s123_bamboo_water_wood",
+    "visual_type": "scene",
+    "master_plate": "m6_shanxi_seismic_valley",
+    "use_character": false,
+    "image_file": "frames/s123_bamboo_water_wood.jpg",
+    "image_prompt": "Keep the exact sweeping northern Chinese valley and towering ancient wooden pagoda silhouette from image 1 in radiant golden sunset light with soft mist drifting peacefully over the surrounding mountain peaks. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Notice the hidden thread uniting ancient China's longest-lived engineering wonders."
+  },
+  {
+    "id": "s124_dujiangyan_echo",
+    "visual_type": "scene",
+    "master_plate": "m1_pagoda_courtyard",
+    "use_character": true,
+    "image_file": "frames/s124_dujiangyan_echo.jpg",
+    "image_prompt": "Keep the exact monumental wooden pagoda and stone courtyard from image 1 in warm glowing golden hour light, highlighting the graceful outward curve of the upturned tiled eaves against the glowing amber sky. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 walking slowly across the golden courtyard looking up in admiration.",
+    "pad_after_sec": 0.22,
+    "narration": "Just like Dujiangyan's damless river bends, Yingxian never tried to overpower nature rigidly.",
+    "tts_text": "Just like Doo-jyahng-yahn's damless river bends, Ying-shyen never tried to overpower nature rigidly."
+  },
+  {
+    "id": "s125_bend_dont_break",
+    "visual_type": "scene",
+    "master_plate": "m3_dougong_workshop",
+    "use_character": false,
+    "image_file": "frames/s125_bend_dont_break.jpg",
+    "image_prompt": "Keep the warm flat ink-illustration close-up aesthetic of image 1, focused tightly on a gleaming wooden dougong bracket cluster glowing in soft golden sunset light streaming through the workshop window, celebrating the timeless interlocking craftsmanship of wood-on-wood mortise joinery. Empty close-up with no characters and NO text.",
+    "pad_after_sec": 0.22,
+    "narration": "It bent with quakes, grounded lightning, and rerouted weight around battle scars."
+  },
+  {
+    "id": "s126_mass_timber_future",
+    "visual_type": "scene",
+    "master_plate": "m4_mezzanine_truss",
+    "use_character": false,
+    "image_file": "frames/s126_mass_timber_future.jpg",
+    "image_prompt": "Keep the exact soaring hidden timber truss gallery from image 1 bathed in crisp modern golden sunbeams illuminating the crisp diagonal X-braces and warm honey-toned larch beams that still inspire modern sustainable wooden architecture. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Today, architects designing low-carbon wooden skyscrapers still study Yingxian's joinery and damping ratios.",
+    "tts_text": "Today, architects designing low-carbon wooden skyscrapers still study Ying-shyen's joinery and damping ratios."
+  },
+  {
+    "id": "s127_no_concrete_waste",
+    "visual_type": "scene",
+    "master_plate": "m3_dougong_workshop",
+    "use_character": true,
+    "image_file": "frames/s127_no_concrete_waste.jpg",
+    "image_prompt": "Keep the exact sunlit timber workshop from image 1 in warm afternoon light, with a neatly stacked pile of freshly shaped notched wooden blocks ready to swap into a modular frame without glue or nails. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 sliding one smooth wooden tenon cleanly into its matching mortise slot with a satisfied smile.",
+    "pad_after_sec": 0.22,
+    "narration": "Modular nail-free joinery also let damaged beams swap out piece by piece."
+  },
+  {
+    "id": "s128_three_secrets_recap",
+    "visual_type": "scene_stats",
+    "master_plate": "m1_pagoda_courtyard",
+    "image_file": "frames/s124_dujiangyan_echo.jpg",
+    "pad_after_sec": 0.22,
+    "stats_overlay": {
+      "top": "THE 1056 AD ENGINEERING PLAYBOOK",
+      "sub": "HOW TIMBER OUTLASTED STONE & MORTAR",
+      "items": [
+        { "num": "TUBE CORE", "label": "4 HIDDEN X-BRACE BELTS" },
+        { "num": "DOUGONG", "label": "FRICTION SHOCK DAMPING" },
+        { "num": "SHEAR WALLS", "label": "VITAL TORSIONAL ARMOR" }
+      ]
+    },
+    "narration": "Tube trusses, sliding dougong dampers, and shear walls kept wood standing.",
+    "tts_text": "Tube trusses, sliding doh-gong dampers, and shear walls kept wood standing."
+  },
+  {
+    "id": "s129_swallows_under_eaves",
+    "visual_type": "scene",
+    "master_plate": "m5_upper_balcony_horizon",
+    "use_character": false,
+    "image_file": "frames/s129_swallows_under_eaves.jpg",
+    "image_prompt": "Keep the exact upper sweeping pagoda eaves overlooking the sunlit golden Shanxi valley from image 1, now alive with a graceful flock of small dark wild swifts wheeling joyfully through golden sunset skies around the ancient wooden eaves. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "music_cue": { "type": "harp", "offset_sec": 0.05, "gain": 0.16 },
+    "narration": "Every dusk, thousands of swifts circle its eaves eating wood-boring insects."
+  },
+  {
+    "id": "s130_nature_guardians",
+    "visual_type": "scene",
+    "master_plate": "m1_pagoda_courtyard",
+    "use_character": false,
+    "image_file": "frames/s130_nature_guardians.jpg",
+    "image_prompt": "Keep the exact monumental wooden pagoda in warm rosy golden twilight from image 1, with tiny silhouettes of swooping swifts circling gently high around the sweeping upper roofs and iron finial spire against a peaceful glowing sunset sky. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Even nature signed on as maintenance crew—protecting ancient timber for nine hundred seventy summers."
+  },
+  {
+    "id": "s131_buddha_inside",
+    "visual_type": "scene",
+    "master_plate": "m2_interior_buddha_hall",
+    "use_character": false,
+    "image_file": "frames/s131_buddha_inside.jpg",
+    "image_prompt": "Keep the exact serene octagonal ground-floor interior of the wooden pagoda from image 1 bathed in hushed warm golden dusk light, highlighting the tall tranquil gilded statue of Shakyamuni Buddha seated peacefully beneath the towering concentric timber columns. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Inside floor one, an eleven-meter gilded Buddha still sits under larch beams."
+  },
+  {
+    "id": "s132_empires_came_and_went",
+    "visual_type": "scene",
+    "master_plate": "m6_shanxi_seismic_valley",
+    "use_character": false,
+    "image_file": "frames/s132_empires_came_and_went.jpg",
+    "image_prompt": "Keep the exact wide sweeping northern Shanxi basin and tall wooden pagoda silhouette from image 1 at dramatic twilight, showing long glowing golden sun rays piercing soft layered clouds across the timeless valley where dynasties rose and faded. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Five dynasties—Liao, Jin, Yuan, Ming, and Qing—rose and vanished beneath it.",
+    "tts_text": "Five dynasties—Lyow, Jin, Yoo-ahn, Ming, and Ching—rose and vanished beneath it."
+  },
+  {
+    "id": "s133_still_ticking_clock",
+    "visual_type": "scene",
+    "master_plate": "m1_pagoda_courtyard",
+    "use_character": true,
+    "image_file": "frames/s133_still_ticking_clock.jpg",
+    "image_prompt": "Keep the exact monumental wooden pagoda and stone courtyard from image 1 in clear calm late-afternoon light, subtly emphasizing the slight aged lean of the upper stories standing gallantly against the sunset breeze. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing quietly in the yard placing a gentle hand on his chest in respect.",
+    "pad_after_sec": 0.22,
+    "narration": "Battered by time and error, it still stands guard over Shanxi.",
+    "tts_text": "Battered by time and error, it still stands guard over Shahn-shee."
+  },
+  {
+    "id": "s134_thousand_year_milestone",
+    "visual_type": "scene",
+    "master_plate": "m1_pagoda_courtyard",
+    "use_character": false,
+    "image_file": "frames/s134_thousand_year_milestone.jpg",
+    "image_prompt": "Keep the exact towering octagonal wooden pagoda from image 1 glowing radiantly in rich amber-gold sunset illumination with long dramatic shadows stretching neatly across the historic stone courtyard flags. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "In just thirty years, Yingxian Wooden Pagoda will cross its one-thousandth birthday in 2056.",
+    "tts_text": "In just thirty years, Ying-shyen Wooden Pagoda will cross its one-thousandth birthday in 2056."
+  },
+  {
+    "id": "s135_human_stewardship",
+    "visual_type": "scene",
+    "master_plate": "m2_interior_buddha_hall",
+    "use_character": true,
+    "image_file": "frames/s135_human_stewardship.jpg",
+    "image_prompt": "Keep the exact octagonal timber interior from image 1 in warm peaceful lamplight with subtle discreet modern monitoring sensors resting neatly beside the massive ancient red larch pillar. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 crouching beside the timber column carefully checking a small wooden level gauge.",
+    "pad_after_sec": 0.22,
+    "narration": "Reaching 2056 means respecting the physics its forgotten builders already mastered."
+  },
+  {
+    "id": "s136_anonymous_carpenters",
+    "visual_type": "scene",
+    "master_plate": "m3_dougong_workshop",
+    "use_character": false,
+    "image_file": "frames/s136_anonymous_carpenters.jpg",
+    "image_prompt": "Keep the exact quiet ancient timber workshop from image 1 bathed in warm nostalgic dusk sunlight streaming across an empty wooden workbench holding only a worn wooden mallet, steel chisel, and one finished carved wooden dougong block. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "History never recorded the chief architect's name. Only his wood-on-wood equations remain."
+  },
+  {
+    "id": "s137_compare_pisa",
+    "visual_type": "scene",
+    "master_plate": "m1_pagoda_courtyard",
+    "use_character": false,
+    "image_file": "frames/s137_compare_pisa.jpg",
+    "image_prompt": "Keep the exact towering monumental octagonal wooden pagoda from image 1 in majestic crisp golden light, framing its full 67-meter sweeping height from stone platform to tall iron spire cleanly centered against serene glowing autumn clouds. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Built a full century before Pisa's leaning marble tower, Yingxian rose taller—purely from trees.",
+    "tts_text": "Built a full century before Pisa's leaning marble tower, Ying-shyen rose taller—purely from trees."
+  },
+  {
+    "id": "s138_three_pillars_summary",
+    "visual_type": "scene",
+    "master_plate": "m7_pagoda_seismic_cutaway",
+    "use_character": false,
+    "image_file": "frames/s138_three_pillars_summary.jpg",
+    "image_prompt": "Keep the exact flat 2D vertical cross-section of the nine-level wooden pagoda from image 1 on warm golden parchment, looking serene, balanced, and illuminated with clean warm sunlight across its stone base, hidden truss bands, layered brackets, and iron spire. Empty diagram with no characters and NO text.",
+    "pad_after_sec": 0.22,
+    "narration": "No concrete. No welded steel. No nails in the skeleton—just geometry, friction, and gravity."
+  },
+  {
+    "id": "s139_viewer_question",
+    "visual_type": "scene",
+    "master_plate": "m5_upper_balcony_horizon",
+    "use_character": true,
+    "image_file": "frames/s139_viewer_question.jpg",
+    "image_prompt": "Keep the exact high pagoda gallery balcony overlooking the golden northern Shanxi plains from image 1 in warm sunset light. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 leaning thoughtfully on the carved wooden railing turning slightly toward the viewer with a curious friendly expression.",
+    "pad_after_sec": 0.22,
+    "narration": "If you led its rescue, would you brace it—or dismantle it?"
+  },
+  {
+    "id": "s140_final_stats",
+    "visual_type": "scene_stats",
+    "master_plate": "m6_shanxi_seismic_valley",
+    "image_file": "frames/s132_empires_came_and_went.jpg",
+    "pad_after_sec": 0.22,
+    "stats_overlay": {
+      "top": "YINGXIAN WOODEN PAGODA LEGACY",
+      "sub": "1056 AD  •  MILLENNIUM OF TIMBER PHYSICS",
+      "items": [
+        { "num": "67.31 M", "label": "TALLEST WOOD PAGODA" },
+        { "num": "9 LEVELS", "label": "5 VISIBLE + 4 HIDDEN" },
+        { "num": "2056 AD", "label": "1,000-YEAR MILESTONE" }
+      ]
+    },
+    "narration": "Sixty-seven meters tall, nine hidden-core levels, and counting down toward one thousand years."
+  },
+  {
+    "id": "s141_walk_into_dusk",
+    "visual_type": "scene",
+    "master_plate": "m1_pagoda_courtyard",
+    "use_character": true,
+    "image_file": "frames/s141_walk_into_dusk.jpg",
+    "image_prompt": "Keep the exact Fogong Temple stone courtyard and towering octagonal wooden pagoda from image 1 glowing warmly as evening lanterns ignite gently beneath the lower eaves against deep indigo-amber dusk skies. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 walking peacefully across the courtyard carrying a small walking staff.",
+    "pad_after_sec": 0.22,
+    "narration": "The strongest building isn't the stiffest—it is the one willing to bend."
+  },
+  {
+    "id": "s142_next_ep_tease",
+    "visual_type": "scene",
+    "master_plate": "m6_shanxi_seismic_valley",
+    "use_character": false,
+    "image_file": "frames/s142_next_ep_tease.jpg",
+    "image_prompt": "Keep the warm flat hand-drawn landscape aesthetic of image 1, transformed into a mysterious twilight view of a massive tree-covered flat-topped ancient pyramidal earthen burial mound rising silently above misty northern Chinese plains beneath dark dramatic clouds. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Next time: what scientific scans found inside China's sealed First Emperor tomb."
+  },
+  {
+    "id": "s143_quiet_silhouette",
+    "visual_type": "scene",
+    "master_plate": "m6_shanxi_seismic_valley",
+    "use_character": false,
+    "image_file": "frames/s143_quiet_silhouette.jpg",
+    "image_prompt": "Keep the exact sweeping northern Shanxi basin and towering Yingxian Wooden Pagoda silhouette from image 1 bathed in breathtaking glowing amber-and-teal twilight with the first faint evening stars appearing above the tall iron spire. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Across the Shanxi plains, nine hundred seventy years of larch still stands.",
+    "tts_text": "Across the Shahn-shee plains, nine hundred seventy years of larch still stands."
+  },
+  {
+    "id": "s144_finale_end",
+    "visual_type": "end_scene",
+    "master_plate": "m1_pagoda_courtyard",
+    "use_character": true,
+    "image_file": "frames/s144_finale_end.jpg",
+    "image_prompt": "Keep the exact monumental octagonal wooden pagoda rising proudly above its stone platform in warm glowing golden sunrise light from image 1, with sweeping clouds parting behind the iron spire. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing calmly on the left foreground courtyard gazing up at the sunlit timber masterpiece.",
+    "pad_after_sec": 1.10,
+    "badge": {
+      "top": "1056 AD  •  YINGXIAN, SHANXI",
+      "sub": "67.31 METERS  •  ZERO IRON NAILS",
+      "accent": "#D97736"
+    },
+    "end_footer": "BRONZE & JADE  •  ANCIENT ENGINEERING",
+    "music_cue": { "type": "bell", "midi": 50, "offset_sec": 0.05, "gain": 0.16 },
+    "narration": "Forty earthquakes and two hundred shells proved one timeless truth: geometry beats brute force."
+  }
+]

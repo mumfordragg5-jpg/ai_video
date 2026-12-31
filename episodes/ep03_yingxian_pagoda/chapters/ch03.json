@@ -1,0 +1,255 @@
+[
+  {
+    "id": "s047_dougong_intro",
+    "visual_type": "scene",
+    "master_plate": "m3_dougong_workshop",
+    "use_character": true,
+    "image_file": "frames/s047_dougong_workshop.jpg",
+    "image_prompt": "Keep the exact ancient carpenter's timber workshop and workbench from image 1 in warm bright daylight, with an intricately stacked multi-layer wooden bracket set centered on the bench. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing beside the bench carefully fitting a carved wooden cross-arm block into a square notched cap block.",
+    "pad_after_sec": 0.22,
+    "badge": { "top": "ACT II  •  THE WOODEN SHOCK ABSORBER", "sub": "54 TYPES OF DOUGONG & ZERO IRON NAILS", "accent": "#D97736" },
+    "music_cue": { "type": "bell", "midi": 55, "offset_sec": 0.05, "gain": 0.18 },
+    "narration": "Dougong means cap-block and bracket-arm—interlocking wooden pieces stacked like upside-down pyramids.",
+    "tts_text": "Doh-gong means cap-block and bracket-arm—interlocking wooden pieces stacked like upside-down pyramids."
+  },
+  {
+    "id": "s048_sunmao_carving",
+    "visual_type": "scene",
+    "master_plate": "m3_dougong_workshop",
+    "use_character": true,
+    "image_file": "frames/s048_sunmao_carving.jpg",
+    "image_prompt": "Keep the exact timber workshop workbench from image 1 in crisp daylight with curls of fresh pale wood shavings scattered around chisels and a wooden mallet. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 tapping a sharp chisel gently with a wooden mallet to carve a clean square mortise notch in a thick larch block.",
+    "pad_after_sec": 0.22,
+    "narration": "Every joint uses sunmao—precision mortise-and-tenon notches cut to lock tightly under gravity.",
+    "tts_text": "Every joint uses swen-mow—precision mortise-and-tenon notches cut to lock tightly under gravity."
+  },
+  {
+    "id": "s049_weight_tightens",
+    "visual_type": "scene",
+    "master_plate": "m3_dougong_workshop",
+    "use_character": false,
+    "image_file": "frames/s049_weight_tightens.jpg",
+    "image_prompt": "Keep the warm ink-illustration aesthetic of image 1, zoomed cleanly onto a stacked three-tier wooden dougong bracket cluster on the bench where heavy wooden roof rafters press downward evenly across layered notched wooden arms spreading the load outward smoothly. Empty close-up with no characters and NO text.",
+    "pad_after_sec": 0.22,
+    "narration": "The heavier the tiled roof pressing down, the tighter every wooden joint locks together."
+  },
+  {
+    "id": "s050_fifty_four_types",
+    "visual_type": "scene",
+    "master_plate": "m3_dougong_workshop",
+    "use_character": false,
+    "image_file": "frames/s050_fifty_four_types.jpg",
+    "image_prompt": "Keep the exact sunlit timber workshop from image 1, now displaying rows of six visibly different custom-shaped carved wooden dougong bracket variations arranged neatly across the long workbench—short corner brackets, sweeping multi-tiered eave brackets, and stout interior column brackets. Empty scene with no characters and NO text.",
+    "pad_after_sec": 0.22,
+    "narration": "Architects call Yingxian a living museum: it holds fifty-four distinct types of dougong.",
+    "tts_text": "Architects call Ying-shyen a living museum: it holds fifty-four distinct types of doh-gong."
+  },
+  {
+    "id": "s051_nearly_500_sets",
+    "visual_type": "scene",
+    "master_plate": "m2_interior_buddha_hall",
+    "use_character": false,
+    "image_file": "frames/s051_nearly_500_sets.jpg",
+    "image_prompt": "Keep the exact soaring octagonal wooden interior of the pagoda from image 1, angled upward toward the towering ring of deep reddish-brown carved wooden dougong bracket clusters lining every beam junction overhead like an intricate geometric forest. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Nearly five hundred bracket clusters ring the tower—custom-tuned for corners, walls, and interior beams."
+  },
+  {
+    "id": "s052_cantilever_umbrella",
+    "visual_type": "scene",
+    "master_plate": "m5_upper_balcony_horizon",
+    "use_character": false,
+    "image_file": "frames/s052_cantilever_umbrella.jpg",
+    "image_prompt": "Keep the exact upper pagoda eaves from image 1 during a passing grey rain shower, showing wide overhanging tiled eaves jutting far outward on stacked wooden dougong brackets so rainwater drips safely far clear of the wooden columns and walls below. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "First, those cantilevered brackets push deep eaves outward—shielding wooden walls from rain rot."
+  },
+  {
+    "id": "s053_load_spread",
+    "visual_type": "scene",
+    "master_plate": "m3_dougong_workshop",
+    "use_character": true,
+    "image_file": "frames/s053_load_spread.jpg",
+    "image_prompt": "Keep the exact timber workshop and solid wooden workbench from image 1 in crisp daylight, with a stacked wooden dougong bracket cluster resting center-table supporting a stout horizontal wooden beam laid evenly across its top. Place ONLY ONE normal full-size stickman character standing firmly on the floor BEHIND the wooden workbench (NOT standing on top of the blocks) wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 pressing both palms downward onto the horizontal beam to test how evenly the bracket spreads load.",
+    "pad_after_sec": 0.22,
+    "narration": "Second, they spread crushing roof tons gently across dozens of stacked timber contact pads."
+  },
+  {
+    "id": "s054_seismic_magic",
+    "visual_type": "scene",
+    "master_plate": "m3_dougong_workshop",
+    "use_character": false,
+    "image_file": "frames/s054_seismic_magic.jpg",
+    "image_prompt": "Keep the warm ink-illustration aesthetic of image 1, focused tightly on a multi-layered wooden dougong bracket set flexing slightly at a gentle angle with subtle warm friction lines glowing faintly where the interlocked wooden surfaces rub smoothly against each other without breaking. Empty close-up with no characters and NO text.",
+    "pad_after_sec": 0.22,
+    "narration": "Third—and most brilliant—they act as semi-rigid friction shock absorbers when earthquakes hit."
+  },
+  {
+    "id": "s055_rigid_vs_flex",
+    "visual_type": "scene",
+    "master_plate": "m6_shanxi_seismic_valley",
+    "use_character": false,
+    "image_file": "frames/s055_rigid_vs_flex.jpg",
+    "image_prompt": "Keep the exact Shanxi plain ink-illustration style of image 1 in cool overcast daylight, showing a stiff brittle grey brick watchtower on the left cracked cleanly in half while tall supple willow trees beside it bend gracefully with the shaking ground without snapping. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Rigid masonry tries to fight seismic force head-on. Once stress beats mortar, it shatters."
+  },
+  {
+    "id": "s056_friction_heat",
+    "visual_type": "scene",
+    "master_plate": "m3_dougong_workshop",
+    "use_character": true,
+    "image_file": "frames/s056_friction_heat.jpg",
+    "image_prompt": "Keep the exact wooden workshop from image 1 in warm clear light. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing beside the workbench briskly rubbing two flat wooden larch blocks together between his hands to demonstrate friction damping.",
+    "pad_after_sec": 0.22,
+    "narration": "Dougong joints allow tiny microscopic slips—turning violent earthquake energy into harmless friction heat.",
+    "tts_text": "Doh-gong joints allow tiny microscopic slips—turning violent earthquake energy into harmless friction heat."
+  },
+  {
+    "id": "s057_period_shift",
+    "visual_type": "scene",
+    "master_plate": "m1_pagoda_courtyard",
+    "use_character": false,
+    "image_file": "frames/s057_period_shift.jpg",
+    "image_prompt": "Keep the exact monumental wooden pagoda from image 1 under a dramatic windy dusk sky, subtly conveying graceful elastic stability as the towering eight-sided wooden pagoda stands steady above trembling courtyard pebbles. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Flexing also lengthens the tower's sway period, dodging the nastiest high-frequency quake waves."
+  },
+  {
+    "id": "s058_gravity_reset",
+    "visual_type": "scene",
+    "master_plate": "m2_interior_buddha_hall",
+    "use_character": false,
+    "image_file": "frames/s058_gravity_reset.jpg",
+    "image_prompt": "Keep the exact serene octagonal wooden Buddha hall from image 1 bathed in calm golden morning sunbeams filtering peacefully across the massive aligned red timber pillars and quiet stone floor after a storm has passed. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Once the ground calms, seven thousand tons of gravity gently settle the joints back."
+  },
+  {
+    "id": "s059_modular_manual",
+    "visual_type": "scene",
+    "master_plate": "m3_dougong_workshop",
+    "use_character": true,
+    "image_file": "frames/s059_modular_manual.jpg",
+    "image_prompt": "Keep the exact ancient timber workshop workbench from image 1 in warm afternoon light, showing an unrolled antique parchment architectural scroll with clean geometric bracket sketches (no readable letters) beside wooden measurement gauges. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 leaning over the bench comparing a carved wooden block to the scroll.",
+    "pad_after_sec": 0.22,
+    "narration": "Carpenters didn't eyeball these pieces—every dimension scaled off one standardized timber module."
+  },
+  {
+    "id": "s060_yingzao_fashi",
+    "visual_type": "scene",
+    "master_plate": "m3_dougong_workshop",
+    "use_character": false,
+    "image_file": "frames/s060_yingzao_fashi.jpg",
+    "image_prompt": "Keep the warm flat hand-drawn workbench style of image 1, focused on a neatly stitched stack of Song Dynasty bound building-manual booklets resting beside precision wooden joinery blocks and a brass carpenter's square in sunlit warmth. Empty tabletop scene with no characters and NO text.",
+    "pad_after_sec": 0.22,
+    "narration": "Forty-seven years later, Song engineers codified this exact modular system in Yingzao Fashi.",
+    "tts_text": "Forty-seven years later, Sohng engineers codified this exact modular system in Ying-dzow Fah-shur."
+  },
+  {
+    "id": "s061_larch_choice",
+    "visual_type": "scene",
+    "master_plate": "m6_shanxi_seismic_valley",
+    "use_character": false,
+    "image_file": "frames/s061_larch_choice.jpg",
+    "image_prompt": "Keep the exact northern Shanxi mountains from image 1 in crisp bright autumn sunlight, zoomed slightly closer onto dense high-altitude mountain groves of tall straight North China larch evergreens rising along rocky slopes. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Timber selection mattered too: dense North China larch packs natural resin that repels insects."
+  },
+  {
+    "id": "s062_dry_shanxi_air",
+    "visual_type": "scene",
+    "master_plate": "m5_upper_balcony_horizon",
+    "use_character": true,
+    "image_file": "frames/s062_dry_shanxi_air.jpg",
+    "image_prompt": "Keep the exact sunlit upper wooden pagoda gallery overlooking dry golden northern Shanxi hills from image 1 under a clear crisp pale-blue autumn sky. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 leaning lightly against a dry weathered timber railing enjoying the crisp arid mountain breeze.",
+    "pad_after_sec": 0.22,
+    "narration": "Combined with Shanxi's dry, cold mountain air, nine-hundred-year-old larch beams stayed bone-hard inside.",
+    "tts_text": "Combined with Shahn-shee's dry, cold mountain air, nine-hundred-year-old larch beams stayed bone-hard inside."
+  },
+  {
+    "id": "s063_elm_joints",
+    "visual_type": "scene",
+    "master_plate": "m3_dougong_workshop",
+    "use_character": false,
+    "image_file": "frames/s063_elm_joints.jpg",
+    "image_prompt": "Keep the warm hand-drawn workbench aesthetic of image 1, showing two contrasting wood grains side by side on the bench: long straight golden-red larch beams next to dense dark-grained tough elm wood blocks carved into tight interlocking wedges. Empty close-up with no characters and NO text.",
+    "pad_after_sec": 0.22,
+    "narration": "Where brackets faced the heaviest crushing shear, builders slipped in even denser elm wood."
+  },
+  {
+    "id": "s064_thousands_pieces",
+    "visual_type": "scene",
+    "master_plate": "m4_mezzanine_truss",
+    "use_character": false,
+    "image_file": "frames/s064_thousands_pieces.jpg",
+    "image_prompt": "Keep the exact dim hidden mezzanine interior from image 1 lit by dramatic golden sunbeams revealing the sheer density of hundreds of interlocking notched timber struts, collar beams, and stacked bracket blocks woven together like a three-dimensional wooden puzzle. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Altogether, tens of thousands of hand-cut wooden parts locked into one breathing seismic machine."
+  },
+  {
+    "id": "s065_modern_shake_test",
+    "visual_type": "scene",
+    "master_plate": "m3_dougong_workshop",
+    "use_character": true,
+    "image_file": "frames/s065_modern_shake_test.jpg",
+    "image_prompt": "Keep the clean flat hand-drawn studio aesthetic of image 1, showing a detailed tabletop scale wooden pagoda model resting on a sliding wooden testing tray on the workbench. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 pushing the sliding wooden base gently sideways while the stacked wooden model flexes calmly upright.",
+    "pad_after_sec": 0.22,
+    "narration": "Modern engineers built scale models on shake tables—and watched them survive magnitude nine simulations."
+  },
+  {
+    "id": "s066_watch_physics_intro",
+    "visual_type": "scene",
+    "master_plate": "m7_pagoda_seismic_cutaway",
+    "use_character": false,
+    "image_file": "frames/s066_watch_physics_intro.jpg",
+    "image_prompt": "Keep the exact vertical architectural cross-section of the nine-level wooden pagoda from image 1 on warm cream parchment, framed clearly and cleanly ready for seismic physics breakdown. Empty diagram with no characters and NO text.",
+    "pad_after_sec": 0.22,
+    "narration": "Watch what happens inside the entire nine-level skeleton when a major earthquake strikes."
+  },
+  {
+    "id": "s067_seismic_anim",
+    "visual_type": "diagram",
+    "master_plate": "m7_pagoda_seismic_cutaway",
+    "image_file": "masters/m7_pagoda_seismic_cutaway.jpg",
+    "custom_anim_script": "pipeline/render_pagoda_seismic_anim.cjs",
+    "pad_after_sec": 0.22,
+    "music_cue": { "type": "harp", "offset_sec": 0.05, "gain": 0.16 },
+    "narration": "Ground waves rock the stone base, while dougong joints and hidden X-braces absorb lateral shock.",
+    "tts_text": "Ground waves rock the stone base, while doh-gong joints and hidden X-braces absorb lateral shock."
+  },
+  {
+    "id": "s068_seismic_anim_cont",
+    "visual_type": "diagram_continuation",
+    "merged_into_prev": true,
+    "pad_after_sec": 0.22,
+    "narration": "Instead of snapping like rigid masonry, every wooden tier flexes smoothly and sheds energy through friction."
+  },
+  {
+    "id": "s069_dougong_stats",
+    "visual_type": "scene_stats",
+    "master_plate": "m7_pagoda_seismic_cutaway",
+    "image_file": "masters/m7_pagoda_seismic_cutaway.jpg",
+    "pad_after_sec": 0.22,
+    "stats_overlay": {
+      "top": "SEISMIC DAMPING ARCHITECTURE",
+      "sub": "PASSIVE FRICTION ENERGY DISSIPATION",
+      "items": [
+        { "num": "54 TYPES", "label": "DOUGONG BRACKETS" },
+        { "num": "~480 SETS", "label": "FRICTION DAMPERS" },
+        { "num": "40+ QUAKES", "label": "SURVIVED SINCE 1056" }
+      ]
+    },
+    "narration": "Fifty-four bracket types and nearly five hundred friction nodes turned rigid wood into springs."
+  },
+  {
+    "id": "s070_act3_bridge",
+    "visual_type": "scene",
+    "master_plate": "m1_pagoda_courtyard",
+    "use_character": false,
+    "image_file": "frames/s070_act3_bridge.jpg",
+    "image_prompt": "Keep the exact monumental wooden pagoda from image 1 under a dramatic dark electric storm sky with jagged bright bolts of white-cyan lightning flashing high in the storm clouds right above the tall dark iron pagoda spire. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Earthquakes were only threat one. Towering sixty-seven meters up invited something even deadlier: lightning."
+  }
+]

@@ -1,0 +1,264 @@
+[
+  {
+    "id": "s095_1935_demolition",
+    "visual_type": "scene",
+    "master_plate": "m2_interior_buddha_hall",
+    "use_character": true,
+    "image_file": "frames/s095_1935_demolition.jpg",
+    "image_prompt": "Keep the exact octagonal timber interior and massive red pillars from image 1 in dusty chaotic midday light, showing a jagged open hole hammered through the thick ancient clay-and-brick perimeter wall in the center background with crumbled mud bricks piled across the stone floor and a discarded iron pickaxe resting on the rubble. Place STRICTLY ONE solitary stickman character (ONLY ONE single figure, NO second or third character anywhere in the room) wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing alone in the left foreground holding both hands to his head in dismay looking at the ruined wall.",
+    "pad_after_sec": 0.22,
+    "badge": { "top": "ACT IV  •  THE 1935 MISTAKE", "sub": "HOW ONE RENOVATION NEARLY BROKE IT", "accent": "#B84A39" },
+    "music_cue": { "type": "bell", "midi": 50, "offset_sec": 0.05, "gain": 0.18 },
+    "narration": "In 1935, repair crews knocked out thick clay infill walls across the upper stories."
+  },
+  {
+    "id": "s096_why_they_did_it",
+    "visual_type": "scene",
+    "master_plate": "m5_upper_balcony_horizon",
+    "use_character": false,
+    "image_file": "frames/s096_why_they_did_it.jpg",
+    "image_prompt": "Keep the exact upper wooden pagoda gallery from image 1 in bright sunlit air, showing freshly installed airy openwork wooden lattice doors standing wide open to let bright breezy daylight flood inside for sightseeing views. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Their motive sounded innocent: install breezy lattice doors for light and views."
+  },
+  {
+    "id": "s097_diagonal_braces_cut",
+    "visual_type": "scene",
+    "master_plate": "m4_mezzanine_truss",
+    "use_character": false,
+    "image_file": "frames/s097_diagonal_braces_cut.jpg",
+    "image_prompt": "Keep the exact timber framework interior from image 1 in stark dim light, showing several angled diagonal wooden bracing struts sawed away and lying discarded on the timber floorboards leaving empty open rectangular gaps between vertical columns. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Worse, crews also stripped out key diagonal wooden braces that stood in the way."
+  },
+  {
+    "id": "s098_cardboard_box_analogy",
+    "visual_type": "scene",
+    "master_plate": "m3_dougong_workshop",
+    "use_character": true,
+    "image_file": "frames/s098_cardboard_box_analogy.jpg",
+    "image_prompt": "Keep the exact wooden workshop bench from image 1 in clear daylight, showing a simple small open-sided square wooden frame box on the bench slanting sideways into a tilted parallelogram under gentle hand pressure because it has no diagonal cross-brace. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 pushing gently on the top corner of the unbraced wooden frame demonstrating how easily it skews sideways.",
+    "pad_after_sec": 0.22,
+    "narration": "Push an open box missing its back—it folds sideways like cardboard."
+  },
+  {
+    "id": "s099_shear_walls_explained",
+    "visual_type": "scene",
+    "master_plate": "m2_interior_buddha_hall",
+    "use_character": false,
+    "image_file": "frames/s099_shear_walls_explained.jpg",
+    "image_prompt": "Keep the exact octagonal timber hall from image 1, contrasting a sturdy solid clay-brick infill panel locking two left red pillars rigidly vertical against an empty open bay on the right where bare vertical wooden pillars subtly begin to slant sideways. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Those 'ugly' clay walls were never mere decoration—they were engineered structural shear panels."
+  },
+  {
+    "id": "s100_torsion_begins",
+    "visual_type": "scene",
+    "master_plate": "m7_pagoda_seismic_cutaway",
+    "use_character": false,
+    "image_file": "frames/s100_torsion_begins.jpg",
+    "image_prompt": "Keep the exact vertical architectural cross-section of the nine-level wooden pagoda from image 1 on warm parchment, subtly showing the second-floor column band highlighted in muted terracotta-red warning tone tilting noticeably to the right under the heavy weight of the seven levels above it. Empty diagram with no characters and NO text.",
+    "pad_after_sec": 0.22,
+    "narration": "Once walls vanished, upper weight began twisting floor two out of line."
+  },
+  {
+    "id": "s101_why_second_floor",
+    "visual_type": "scene",
+    "master_plate": "m2_interior_buddha_hall",
+    "use_character": false,
+    "image_file": "frames/s101_why_second_floor.jpg",
+    "image_prompt": "Keep the exact octagonal timber interior from image 1, focused on the heavy solid ground-floor mud walls supporting the tall open unbraced second-story pillars directly overhead where intense rotational shear stress concentrates visibly at the joint line. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Floor one kept its mud walls, creating a sudden stiffness cliff above."
+  },
+  {
+    "id": "s102_soft_story_effect",
+    "visual_type": "scene",
+    "master_plate": "m4_mezzanine_truss",
+    "use_character": true,
+    "image_file": "frames/s102_soft_story_effect.jpg",
+    "image_prompt": "Keep the exact shadowy upper timber interior from image 1, clearly showing a row of massive dark-red wooden columns noticeably leaning diagonally out of vertical plumb with faint hairline timber splits along a compressed joint beam. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 holding a hanging brass plumb bob string next to a visibly slanted pillar looking alarmed.",
+    "pad_after_sec": 0.22,
+    "narration": "Structural engineers call this a soft-story weakness—all lateral twist dumped straight onto floor two."
+  },
+  {
+    "id": "s103_fifty_cm_lean",
+    "visual_type": "scene",
+    "master_plate": "m1_pagoda_courtyard",
+    "use_character": false,
+    "image_file": "frames/s103_fifty_cm_lean.jpg",
+    "image_prompt": "Keep the exact monumental wooden pagoda from image 1 in stark crisp overcast daylight, subtly revealing a distinct slight corkscrew lean and northeast tilt starting right above the second-floor eaves as the upper stories drift slightly off vertical center. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Over decades, key second-story columns tilted over fifty centimeters off plumb."
+  },
+  {
+    "id": "s104_dougong_crushed",
+    "visual_type": "scene",
+    "master_plate": "m3_dougong_workshop",
+    "use_character": false,
+    "image_file": "frames/s104_dougong_crushed.jpg",
+    "image_prompt": "Keep the warm hand-drawn close-up aesthetic of image 1, zoomed tightly onto an ancient dark weathered wooden dougong bracket cluster visibly twisted askew and compressed asymmetrically under uneven eccentric weight with fine wood cracks along one arm. Empty close-up with no characters and NO text.",
+    "pad_after_sec": 0.22,
+    "narration": "Once columns tilted, vertical gravity turned into relentless sideways torque—slowly crushing nearby brackets."
+  },
+  {
+    "id": "s105_1935_stats",
+    "visual_type": "scene_stats",
+    "master_plate": "m7_pagoda_seismic_cutaway",
+    "image_file": "frames/s100_torsion_begins.jpg",
+    "pad_after_sec": 0.22,
+    "stats_overlay": {
+      "top": "THE 1935 RENOVATION FALLOUT",
+      "sub": "UNINTENDED STRUCTURAL DAMAGE",
+      "items": [
+        { "num": "FLOOR 2", "label": "CRITICAL TORSION ZONE" },
+        { "num": ">50 CM", "label": "SEVERE COLUMN TILT" },
+        { "num": "NO WALLS", "label": "SHEAR STIFFNESS LOST" }
+      ]
+    },
+    "narration": "Forty quakes failed to bend it. One renovation damaged it worse."
+  },
+  {
+    "id": "s106_silent_creep",
+    "visual_type": "scene",
+    "master_plate": "m2_interior_buddha_hall",
+    "use_character": false,
+    "image_file": "frames/s106_silent_creep.jpg",
+    "image_prompt": "Keep the exact quiet dim octagonal timber interior from image 1 in soft moody grey daylight, showing subtle aged creaking joints and faint slanted beams overhead carrying immense silent gravity load year after year. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Wood also suffers slow creep—under constant angled force, beams gradually deform permanently over decades."
+  },
+  {
+    "id": "s107_1970s_1980s_quakes",
+    "visual_type": "scene",
+    "master_plate": "m6_shanxi_seismic_valley",
+    "use_character": false,
+    "image_file": "frames/s107_1970s_1980s_quakes.jpg",
+    "image_prompt": "Keep the exact Shanxi basin and tall distant wooden pagoda silhouette from image 1 under a pale dusty afternoon sky with subtle seismic dust trails along the foothills as late-twentieth-century regional tremors shake the plain. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "When 1976 and 1989 quakes struck, that weakened floor absorbed the strain."
+  },
+  {
+    "id": "s108_closed_upper_floors",
+    "visual_type": "scene",
+    "master_plate": "m2_interior_buddha_hall",
+    "use_character": true,
+    "image_file": "frames/s108_closed_upper_floors.jpg",
+    "image_prompt": "Keep the exact ground-floor octagonal wooden Buddha hall from image 1 in peaceful soft daylight, showing a neat dark wooden barrier rope stretched across the base of the steep ancient wooden staircase leading up to the second floor. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing respectfully before the roped-off staircase peering upward.",
+    "pad_after_sec": 0.22,
+    "narration": "Eventually, conservation officials closed all upper floors to visitors—limiting foot traffic to floor one."
+  },
+  {
+    "id": "s109_emergency_props",
+    "visual_type": "scene",
+    "master_plate": "m4_mezzanine_truss",
+    "use_character": false,
+    "image_file": "frames/s109_emergency_props.jpg",
+    "image_prompt": "Keep the exact dim ancient wooden interior framework from image 1, now showing neat discreet temporary dark-timber and subtle steel brace struts carefully wedged beneath sagging ancient beams to relieve overload without drilling into historic wood. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Temporary struts bought time while top engineers debated a rescue plan."
+  },
+  {
+    "id": "s110_why_so_hard_fix",
+    "visual_type": "scene",
+    "master_plate": "m3_dougong_workshop",
+    "use_character": true,
+    "image_file": "frames/s110_why_so_hard_fix.jpg",
+    "image_prompt": "Keep the exact timber workshop workbench from image 1 in clear thoughtful daylight, covered with architectural blueprints and a miniature wooden pagoda puzzle model with interlocking pieces slightly jammed together. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 scratching his head while examining the tightly interlocked wooden model.",
+    "pad_after_sec": 0.22,
+    "narration": "Here is the catch: how do you straighten a nine-hundred-seventy-year-old interlocking wooden jigsaw puzzle?"
+  },
+  {
+    "id": "s111_option1_luogang",
+    "visual_type": "scene",
+    "master_plate": "m7_pagoda_seismic_cutaway",
+    "use_character": false,
+    "image_file": "frames/s111_option1_luogang.jpg",
+    "image_prompt": "Keep the exact flat vertical architectural cutaway of the wooden pagoda from image 1 on pale cream parchment, visually illustrating the upper seven wooden stories slightly separated in clean exploded horizontal tiers hovering gently apart above floor two. Empty conceptual diagram with no characters and NO text.",
+    "pad_after_sec": 0.22,
+    "narration": "One drastic proposal—called luogang—meant taking every wooden beam apart and rebuilding from scratch.",
+    "tts_text": "One drastic proposal—called lwo-gahng—meant taking every wooden beam apart and rebuilding from scratch."
+  },
+  {
+    "id": "s112_luogang_risk",
+    "visual_type": "scene",
+    "master_plate": "m3_dougong_workshop",
+    "use_character": false,
+    "image_file": "frames/s112_luogang_risk.jpg",
+    "image_prompt": "Keep the warm hand-drawn close-up aesthetic of image 1, focused on two aged dark curved antique larch beams lying on the workbench whose nine-century-old mortise-and-tenon notches have warped slightly out of square so they will no longer slide neatly back together once separated. Empty close-up with no characters and NO text.",
+    "pad_after_sec": 0.22,
+    "narration": "The catch: after nine centuries of creep, separated joints might never refit."
+  },
+  {
+    "id": "s113_option2_lift_upper",
+    "visual_type": "scene",
+    "master_plate": "m1_pagoda_courtyard",
+    "use_character": false,
+    "image_file": "frames/s113_option2_lift_upper.jpg",
+    "image_prompt": "Keep the exact monumental wooden pagoda from image 1 in crisp daylight, surrounded symmetrically by a tall neat perimeter lattice of clean modern steel conservation scaffolding towers standing protectively around its octagonal base without touching the eaves. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Another plan proposed jacking the top five stories up to fix floor two."
+  },
+  {
+    "id": "s114_lift_risk",
+    "visual_type": "scene",
+    "master_plate": "m4_mezzanine_truss",
+    "use_character": false,
+    "image_file": "frames/s114_lift_risk.jpg",
+    "image_prompt": "Keep the exact complex hidden mezzanine timber puzzle from image 1 in dramatic moody shafts of light, emphasizing how tightly hundreds of crooked, dry, brittle ancient beams interlock unpredictably under delicate balanced friction. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Lifting thousands of tons of ancient brittle timber even millimeters risked shattering hidden joints."
+  },
+  {
+    "id": "s115_option3_insitu",
+    "visual_type": "scene",
+    "master_plate": "m2_interior_buddha_hall",
+    "use_character": true,
+    "image_file": "frames/s115_option3_insitu.jpg",
+    "image_prompt": "Keep the exact octagonal timber interior from image 1 in crisp bright modern inspection lighting, showing a compact tripod-mounted modern 3D laser scanner emitting subtle pale cyan survey lines smoothly across the towering red timber pillars and brackets. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing beside the laser tripod inspecting a tablet.",
+    "pad_after_sec": 0.22,
+    "narration": "Instead, modern conservationists turned to laser scanners, digital twins, and gentle in-situ stabilization."
+  },
+  {
+    "id": "s116_3d_laser_map",
+    "visual_type": "scene",
+    "master_plate": "m7_pagoda_seismic_cutaway",
+    "use_character": false,
+    "image_file": "frames/s116_3d_laser_map.jpg",
+    "image_prompt": "Keep the exact vertical architectural cross-section of the wooden pagoda from image 1, transformed into a crisp flat hand-drawn engineering blueprint overlay with fine glowing teal millimeter measurement grid lines mapping every column tilt and bracket alignment cleanly across all nine levels. Empty technical diagram with no characters and NO text.",
+    "pad_after_sec": 0.22,
+    "narration": "Millimeter laser scans mapped every single beam, crack, and tilt inside all nine floors."
+  },
+  {
+    "id": "s117_gentle_support",
+    "visual_type": "scene",
+    "master_plate": "m4_mezzanine_truss",
+    "use_character": false,
+    "image_file": "frames/s117_gentle_support.jpg",
+    "image_prompt": "Keep the exact hidden mezzanine timber framework from image 1 in warm clear light, showing sleek reversible adjustable support collars cradling weakened beam junctions gently without cutting or nailing into the original 1056 AD wood. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Today, reversible interior supports share dangerous loads while leaving the original Liao joinery untouched.",
+    "tts_text": "Today, reversible interior supports share dangerous loads while leaving the original Lyow joinery untouched."
+  },
+  {
+    "id": "s118_ironic_humility",
+    "visual_type": "scene",
+    "master_plate": "m1_pagoda_courtyard",
+    "use_character": true,
+    "image_file": "frames/s118_ironic_humility.jpg",
+    "image_prompt": "Keep the exact monumental wooden pagoda and stone courtyard from image 1 in calm warm late-afternoon sunlight. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing peacefully in the center courtyard looking up with quiet respect at the soaring 970-year-old structure.",
+    "pad_after_sec": 0.22,
+    "narration": "Even with supercomputers and finite-element software, modern engineers remain deeply humbled by this tower."
+  },
+  {
+    "id": "s119_act5_bridge",
+    "visual_type": "scene",
+    "master_plate": "m5_upper_balcony_horizon",
+    "use_character": false,
+    "image_file": "frames/s119_act5_bridge.jpg",
+    "image_prompt": "Keep the exact high pagoda gallery walkway overlooking the vast golden northern Shanxi plains from image 1 bathed in warm radiant late-afternoon sunlight stretching across the distant mountain ridges. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Because Yingxian Pagoda wasn't just lucky carpentry—it revealed a deeper engineering philosophy.",
+    "tts_text": "Because Ying-shyen Pagoda wasn't just lucky carpentry—it revealed a deeper engineering philosophy."
+  }
+]

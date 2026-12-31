@@ -1,0 +1,242 @@
+[
+  {
+    "id": "s001_hero_title",
+    "visual_type": "title_scene",
+    "master_plate": "m1_pagoda_courtyard",
+    "use_character": true,
+    "image_file": "frames/s001_hero_title.jpg",
+    "image_prompt": "Keep the exact monumental octagonal five-story Liao Dynasty wooden pagoda, sweeping tiled eaves, stone platform, and tall iron spire from image 1, transformed into a dramatic stormy earthquake twilight with dust clouds trembling along the courtyard stone slabs while the towering wooden pagoda stands proud and unshaken against brooding dark-teal clouds. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing in the lower center-left courtyard looking up in awe at the towering timber pagoda.",
+    "pad_after_sec": 0.30,
+    "title_overlay": {
+      "kicker": "BRONZE & JADE  •  ANCIENT ENGINEERING  •  1056 AD",
+      "title": "THE WOODEN SKYSCRAPER",
+      "subtitle": "970 YEARS  •  67.3 METERS  •  ZERO IRON NAILS"
+    },
+    "music_cue": { "type": "bell", "midi": 50, "offset_sec": 0.06, "gain": 0.22 },
+    "narration": "In 1305, a violent earthquake shook northern China nonstop for seven straight days."
+  },
+  {
+    "id": "s002_stone_collapsed",
+    "visual_type": "scene",
+    "master_plate": "m6_shanxi_seismic_valley",
+    "use_character": false,
+    "image_file": "frames/s002_stone_collapsed.jpg",
+    "image_prompt": "Keep the exact northern Shanxi valley, distant mountains, and tall wooden pagoda silhouette from image 1 under a hazy dust-choked dusk sky, showing low brick and stone village houses in the foreground cracked and collapsed into dusty rubble while the distant wooden pagoda remains completely upright. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Heavy brick walls cracked and stone temples collapsed into dust across the valley."
+  },
+  {
+    "id": "s003_wood_swayed",
+    "visual_type": "scene",
+    "master_plate": "m1_pagoda_courtyard",
+    "use_character": false,
+    "image_file": "frames/s003_wood_swayed.jpg",
+    "image_prompt": "Keep the exact towering octagonal wooden pagoda and stone courtyard from image 1 at dramatic dusty dusk, emphasizing the massive 67-meter wooden structure standing tall and calm as faint golden lantern lights glow beneath its sweeping dark eaves. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Yet one towering sixty-seven-meter building groaned, flexed like bamboo, and refused to fall."
+  },
+  {
+    "id": "s004_scale_stats",
+    "visual_type": "scene_stats",
+    "master_plate": "m1_pagoda_courtyard",
+    "image_file": "frames/s003_wood_swayed.jpg",
+    "pad_after_sec": 0.22,
+    "stats_overlay": {
+      "top": "YINGXIAN WOODEN PAGODA",
+      "sub": "COMPLETED 1056 AD  •  SHANXI, CHINA",
+      "items": [
+        { "num": "67.31 M", "label": "20-STORY HEIGHT" },
+        { "num": "970 YRS", "label": "STILL STANDING" },
+        { "num": "0 NAILS", "label": "ORIGINAL TIMBER FRAME" }
+      ]
+    },
+    "narration": "Meet the Yingxian Wooden Pagoda—built in 1056 AD from stacked logs alone.",
+    "tts_text": "Meet the Ying-shyen Wooden Pagoda—built in 1056 AD from stacked logs alone."
+  },
+  {
+    "id": "s005_tallest_surviving",
+    "visual_type": "scene",
+    "master_plate": "m5_upper_balcony_horizon",
+    "use_character": true,
+    "image_file": "frames/s005_tallest_surviving.jpg",
+    "image_prompt": "Keep the exact high wooden pagoda balcony on the left, sweeping curved dark tiled eaves, and vast northern Shanxi plains far below on the right from image 1 in crisp golden morning sunlight. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing INSIDE THE LEFT WOODEN BALCONY behind the carved timber railing, leaning his hands on the balcony railing while gazing out toward the distant tiny town far below on the right (NO figure standing out on the ground).",
+    "pad_after_sec": 0.22,
+    "narration": "It is the tallest and oldest surviving pure-timber multi-story pagoda on Earth."
+  },
+  {
+    "id": "s006_wood_paradox",
+    "visual_type": "scene",
+    "master_plate": "m3_dougong_workshop",
+    "use_character": true,
+    "image_file": "frames/s006_wood_paradox.jpg",
+    "image_prompt": "Keep the exact ancient timber workshop and wooden workbenches from image 1 in clear natural light, showing stacked pale larch logs and rough wooden joints on the table. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing at the bench holding a small notched wood block and looking puzzled.",
+    "pad_after_sec": 0.22,
+    "narration": "Think about how insane that sounds. Wood rots, burns, warps, and shrinks."
+  },
+  {
+    "id": "s007_modern_contrast",
+    "visual_type": "scene",
+    "master_plate": "m6_shanxi_seismic_valley",
+    "use_character": false,
+    "image_file": "frames/s007_modern_contrast.jpg",
+    "image_prompt": "Keep the exact Shanxi valley landscape and tall ancient wooden pagoda silhouette from image 1 under bright clear noon light, emphasizing the remarkable 20-story vertical height of the wooden tower towering cleanly above every surrounding low building on the flat plain. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Modern concrete towers often struggle past a century. This larch tower nears one thousand."
+  },
+  {
+    "id": "s008_zero_iron_nails",
+    "visual_type": "scene",
+    "master_plate": "m3_dougong_workshop",
+    "use_character": false,
+    "image_file": "frames/s008_zero_iron_nails.jpg",
+    "image_prompt": "Keep the warm ink-illustration aesthetic of image 1, zoomed cleanly onto two precisely carved pale larch timber pieces sliding together into a tight interlocking dovetail mortise-and-tenon joint resting on the wooden workbench, with zero metal nails or bolts anywhere. Empty close-up with no characters and NO text.",
+    "pad_after_sec": 0.22,
+    "narration": "Even stranger: its entire original timber skeleton used zero iron nails or bolts."
+  },
+  {
+    "id": "s009_forty_quakes",
+    "visual_type": "scene",
+    "master_plate": "m1_pagoda_courtyard",
+    "use_character": false,
+    "image_file": "frames/s009_forty_quakes.jpg",
+    "image_prompt": "Keep the exact octagonal wooden pagoda on its stone base from image 1 under a dramatic overcast steel-grey sky with subtle jagged crack lines rippling across the distant ground while the layered wooden roof tiers stay aligned and solid. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "badge": { "top": "1056 AD  •  LIAO DYNASTY", "sub": "FOGONG TEMPLE, NORTHERN SHANXI", "accent": "#B85A2B" },
+    "music_cue": { "type": "bell", "midi": 52, "offset_sec": 0.05, "gain": 0.18 },
+    "narration": "Over nine centuries, it rode out more than forty recorded earthquakes—including magnitude seven shocks."
+  },
+  {
+    "id": "s010_artillery_tease",
+    "visual_type": "scene",
+    "master_plate": "m1_pagoda_courtyard",
+    "use_character": false,
+    "image_file": "frames/s010_artillery_tease.jpg",
+    "image_prompt": "Keep the exact wooden pagoda and stone courtyard from image 1 in smoky dramatic 1920s overcast haze, showing tiny puffs of dark smoke and splintered wooden balcony panels scarred along its upper walls while the massive pagoda skeleton stands firmly upright. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "In 1926, warlord artillery even blasted it with over two hundred explosive shells."
+  },
+  {
+    "id": "s011_twisted_irony",
+    "visual_type": "scene",
+    "master_plate": "m2_interior_buddha_hall",
+    "use_character": true,
+    "image_file": "frames/s011_twisted_irony.jpg",
+    "image_prompt": "Keep the exact soaring octagonal wooden interior and massive red-lacquered larch columns from image 1 in moody slanting daylight, showing a subtle visible diagonal tilt in an upper wooden pillar shadow. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing on the floor staring closely up at the leaning heavy wooden column.",
+    "pad_after_sec": 0.22,
+    "narration": "Yet the one force that nearly brought it down was not earthquakes or cannons."
+  },
+  {
+    "id": "s012_human_mistake_hook",
+    "visual_type": "scene",
+    "master_plate": "m2_interior_buddha_hall",
+    "use_character": false,
+    "image_file": "frames/s012_human_mistake_hook.jpg",
+    "image_prompt": "Keep the exact octagonal timber hall from image 1, focusing on a bright empty doorway frame where a thick ancient mud-brick wall section has been knocked away, leaving rough stacked bricks on the floor and wide open breezes blowing through bare exposed columns. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "It was a well-meaning 1935 renovation that accidentally ripped out its secret armor."
+  },
+  {
+    "id": "s013_who_built_it",
+    "visual_type": "scene",
+    "master_plate": "m6_shanxi_seismic_valley",
+    "use_character": false,
+    "image_file": "frames/s013_who_built_it.jpg",
+    "image_prompt": "Keep the exact northern Shanxi valley and mountain horizon from image 1 bathed in crisp golden eleventh-century autumn light, showing the frontier Liao Dynasty town of Yingzhou nestled below rugged northern mountain passes. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "To understand why it survived—and why it tilts today—we start in 1056 AD."
+  },
+  {
+    "id": "s014_liao_border",
+    "visual_type": "scene",
+    "master_plate": "m6_shanxi_seismic_valley",
+    "use_character": true,
+    "image_file": "frames/s014_liao_border.jpg",
+    "image_prompt": "Keep the exact northern Shanxi frontier valley and distant mountains from image 1 under clear cool autumn skies. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing on a grassy foreground rise gesturing toward the flat strategic valley floor ahead.",
+    "pad_after_sec": 0.22,
+    "narration": "Northern Shanxi sat right on the tense border between the Liao and Song empires.",
+    "tts_text": "Northern Shahn-shee sat right on the tense border between the Lyow and Sohng empires."
+  },
+  {
+    "id": "s015_emperor_daozong",
+    "visual_type": "scene",
+    "master_plate": "m1_pagoda_courtyard",
+    "use_character": false,
+    "image_file": "frames/s015_emperor_daozong.jpg",
+    "image_prompt": "Keep the exact Fogong Temple courtyard and sweeping octagonal wooden pagoda from image 1 bathed in crisp auspicious golden sunrise light, showing fresh red-lacquered columns gleaming proudly on the freshly laid grey stone foundation platform. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Liao Emperor Daozong commissioned Fogong Temple's pagoda in his family's ancestral homeland.",
+    "tts_text": "Lyow Emperor Dow-dzong commissioned Fwo-gong Temple's pagoda in his family's ancestral homeland."
+  },
+  {
+    "id": "s016_dual_purpose",
+    "visual_type": "scene",
+    "master_plate": "m5_upper_balcony_horizon",
+    "use_character": true,
+    "image_file": "frames/s016_dual_purpose.jpg",
+    "image_prompt": "Keep the exact high wooden pagoda gallery balcony on the left overlooking the vast flat Shanxi plains on the right from image 1 in crisp clear autumn sunlight. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing clearly INSIDE THE LEFT WOODEN BALCONY right beside the carved railing, raising one hand above his eyes to scan the distant northern mountain horizon.",
+    "pad_after_sec": 0.22,
+    "narration": "It was both a sacred Buddhist monument and a sixty-seven-meter military watchtower."
+  },
+  {
+    "id": "s017_seismic_zone",
+    "visual_type": "scene",
+    "master_plate": "m6_shanxi_seismic_valley",
+    "use_character": false,
+    "image_file": "frames/s017_seismic_zone.jpg",
+    "image_prompt": "Keep the exact Shanxi valley and sharp jagged mountain ridges from image 1 under a moody overcast sky, highlighting dramatic raw rocky fault escarpments cutting diagonally across the dark distant foothills. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "There was one huge problem: Shanxi sits directly along an active seismic rift zone.",
+    "tts_text": "There was one huge problem: Shahn-shee sits directly along an active seismic rift zone."
+  },
+  {
+    "id": "s018_why_not_brick",
+    "visual_type": "scene",
+    "master_plate": "m1_pagoda_courtyard",
+    "use_character": true,
+    "image_file": "frames/s018_why_not_brick.jpg",
+    "image_prompt": "Keep the exact stone temple courtyard from image 1 in neutral daylight, showing a small stack of heavy grey masonry stone blocks beside a clean stack of long pale larch timber beams in the yard. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing between the stone and timber stacks tapping the wooden beam thoughtfully.",
+    "pad_after_sec": 0.22,
+    "narration": "Brick towers looked sturdy, yet rigid mortar snapped quickly whenever ground waves twisted sideways."
+  },
+  {
+    "id": "s019_timber_gamble",
+    "visual_type": "scene",
+    "master_plate": "m3_dougong_workshop",
+    "use_character": false,
+    "image_file": "frames/s019_timber_gamble.jpg",
+    "image_prompt": "Keep the exact 1056 AD timber workshop from image 1 in warm afternoon sunlight, filled with massive freshly planed reddish-golden North China larch tree trunks and neatly stacked notched structural beams ready for assembly. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Liao master carpenters bet on three thousand tons of tough North China larch timber.",
+    "tts_text": "Lyow master carpenters bet on three thousand tons of tough North China larch timber."
+  },
+  {
+    "id": "s020_weight_challenge",
+    "visual_type": "scene",
+    "master_plate": "m2_interior_buddha_hall",
+    "use_character": false,
+    "image_file": "frames/s020_weight_challenge.jpg",
+    "image_prompt": "Keep the exact towering ground-floor interior of the wooden pagoda from image 1, emphasizing the sheer monumental girth of the thick red-lacquered timber pillars rising high into the shadowy beamed ceiling carrying immense overhead roof weight. Empty scene with no characters.",
+    "pad_after_sec": 0.22,
+    "narration": "Including its base, walls, and statues, the finished tower weighed roughly seven thousand tons."
+  },
+  {
+    "id": "s021_skyscraper_question",
+    "visual_type": "scene",
+    "master_plate": "m7_pagoda_seismic_cutaway",
+    "use_character": false,
+    "image_file": "frames/s021_skyscraper_question.jpg",
+    "image_prompt": "Keep the exact clean flat architectural vertical cross-section of the nine-level wooden pagoda from image 1 on warm cream parchment, clearly showing the stone base, five wide eaves, four hidden mezzanine bands, and slender iron spire in crisp calm daylight. Empty diagram with no characters and NO text.",
+    "pad_after_sec": 0.22,
+    "narration": "Stacking wood twenty stories high without tipping required three breakthroughs hidden inside its walls."
+  },
+  {
+    "id": "s022_act1_bridge",
+    "visual_type": "scene",
+    "master_plate": "m1_pagoda_courtyard",
+    "use_character": true,
+    "image_file": "frames/s022_act1_bridge.jpg",
+    "image_prompt": "Keep the exact monumental octagonal wooden pagoda from image 1 in crisp bright daylight, showing its five stacked sweeping tiled roof tiers clearly countable from bottom to top. Place ONLY ONE single stickman character wearing the bronze-patterned conical hat with a central green jade Bi-disc emblem from image 2 standing in the courtyard pointing up and counting the five visible roof stories.",
+    "pad_after_sec": 0.22,
+    "narration": "Step outside and count the roofs: you see five stories. That is an illusion."
+  }
+]
